@@ -67,6 +67,13 @@ note). Answers stay on the device until the tester taps Share my feedback.
 | 26 | Make a Joyful Noise | Psalm 100 |
 | 27 | You Have Searched Me | Psalm 139:1–6 |
 | 28 | Trust in the LORD | Proverbs 3:5–6 |
+| 29 | Swords into Plowshares (draft) | Isaiah 2:2–4 |
+| 30 | The Call of Isaiah (draft) | Isaiah 6:1–3, 8 |
+| 31 | Unto Us a Child Is Born (draft) | Isaiah 9:6–7 |
+| 32 | Called by Name (draft) | Isaiah 43:1–3 |
+| 33 | A New Covenant (draft) | Jeremiah 31:31–33 |
+| 34 | The LORD’s Loving Devotion (draft) | Lamentations 3:22–24 |
+| 35 | Let Justice Roll (draft) | Amos 5:21–24 |
 
 New passages start as drafts (`"draft": true` in `content/sessions.json`).
 Drafts appear on the review page but not in the live app. After review,
