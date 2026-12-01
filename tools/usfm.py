@@ -23,6 +23,13 @@ PASSAGES = [
  ("strong-and-courageous","Be Strong and Courageous","06JOSBSB.usfm",1,[(7,9)]),
  ("samuel-hears","Samuel Hears His Name","091SABSB.usfm",3,[(8,10)]),
  ("elijah-on-the-mountain","Elijah on the Mountain","111KIBSB.usfm",19,[(11,13)]),
+ ("two-paths","Two Paths","19PSABSB.usfm",1,[(1,6)]),
+ ("work-of-your-fingers","The Work of Your Fingers","19PSABSB.usfm",8,[(3,9)]),
+ ("god-is-our-refuge","God Is Our Refuge","19PSABSB.usfm",46,[(1,3),(10,11)]),
+ ("clean-heart","Create in Me a Clean Heart","19PSABSB.usfm",51,[(10,12)]),
+ ("joyful-noise","Make a Joyful Noise","19PSABSB.usfm",100,[(1,5)]),
+ ("you-have-searched-me","You Have Searched Me","19PSABSB.usfm",139,[(1,6)]),
+ ("trust-in-the-lord","Trust in the LORD","20PROBSB.usfm",3,[(5,6)]),
 ]
 def chapter(path, c):
     t = open(path, encoding="utf-8").read()

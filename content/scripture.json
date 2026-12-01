@@ -1939,5 +1939,755 @@
     "Elijah Flees from Jezebel"
    ]
   ]
+ },
+ {
+  "id": "two-paths",
+  "title": "Two Paths",
+  "book": "19PSABSB.usfm",
+  "chapter": 1,
+  "ranges": [
+   [
+    1,
+    6
+   ]
+  ],
+  "verses": [
+   {
+    "v": 1,
+    "lines": [
+     [
+      1,
+      "Blessed is the man"
+     ],
+     [
+      2,
+      "who does not walk in the counsel of the wicked,"
+     ],
+     [
+      1,
+      "or set foot on the path of sinners,"
+     ],
+     [
+      2,
+      "or sit in the seat of mockers."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 2,
+    "lines": [
+     [
+      1,
+      "But his delight is in the Law of the LORD,"
+     ],
+     [
+      2,
+      "and on His law he meditates day and night."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 3,
+    "lines": [
+     [
+      1,
+      "He is like a tree planted by streams of water,"
+     ],
+     [
+      2,
+      "yielding its fruit in season,"
+     ],
+     [
+      1,
+      "whose leaf does not wither,"
+     ],
+     [
+      2,
+      "and who prospers in all he does."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 4,
+    "lines": [
+     [
+      1,
+      "Not so the wicked!"
+     ],
+     [
+      2,
+      "For they are like chaff driven off by the wind."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 5,
+    "lines": [
+     [
+      1,
+      "Therefore the wicked will not stand in the judgment,"
+     ],
+     [
+      2,
+      "nor sinners in the assembly of the righteous."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 6,
+    "lines": [
+     [
+      1,
+      "For the LORD guards the path of the righteous,"
+     ],
+     [
+      2,
+      "but the way of the wicked will perish."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "",
+   "after": ""
+  },
+  "headings": [
+   [
+    null,
+    "BOOK I"
+   ],
+   [
+    null,
+    "The Two Paths"
+   ],
+   [
+    null,
+    "(Matthew 5:3–12; Luke 6:20–23)"
+   ]
+  ]
+ },
+ {
+  "id": "work-of-your-fingers",
+  "title": "The Work of Your Fingers",
+  "book": "19PSABSB.usfm",
+  "chapter": 8,
+  "ranges": [
+   [
+    3,
+    9
+   ]
+  ],
+  "verses": [
+   {
+    "v": 3,
+    "lines": [
+     [
+      1,
+      "When I behold Your heavens,"
+     ],
+     [
+      2,
+      "the work of Your fingers,"
+     ],
+     [
+      1,
+      "the moon and the stars,"
+     ],
+     [
+      2,
+      "which You have set in place—"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 4,
+    "lines": [
+     [
+      1,
+      "what is man that You are mindful of him,"
+     ],
+     [
+      2,
+      "or the son of man that You care for him?"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 5,
+    "lines": [
+     [
+      1,
+      "You made him a little lower than the angels;"
+     ],
+     [
+      2,
+      "You crowned him with glory and honor."
+     ]
+    ],
+    "notes": [
+     "Or than God or than the heavenly beings; see also LXX."
+    ]
+   },
+   {
+    "v": 6,
+    "lines": [
+     [
+      1,
+      "You made him ruler of the works of Your hands;"
+     ],
+     [
+      2,
+      "You have placed everything under his feet:"
+     ]
+    ],
+    "notes": [
+     "Cited in \\+xt 1 Corinthians 15:27\\+xt* and \\+xt Hebrews 2:6–8\\+xt*"
+    ]
+   },
+   {
+    "v": 7,
+    "lines": [
+     [
+      1,
+      "all sheep and oxen,"
+     ],
+     [
+      2,
+      "and even the beasts of the field,"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 8,
+    "lines": [
+     [
+      1,
+      "the birds of the air and the fish of the sea,"
+     ],
+     [
+      2,
+      "all that swim the paths of the seas."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 9,
+    "lines": [
+     [
+      1,
+      "O LORD, our Lord,"
+     ],
+     [
+      2,
+      "how majestic is Your name in all the earth!"
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "From the mouths of children and infants You have ordained praise on account of Your adversaries, to silence the enemy and avenger.",
+   "after": ""
+  },
+  "headings": [
+   [
+    null,
+    "How Majestic Is Your Name!"
+   ],
+   [
+    null,
+    "For the choirmaster. According to Gittith.\\f + \\fr 8:0 \\ft Gittith is probably a musical or liturgical term; here and in Psalms 81 and 84.\\f* A Psalm of David."
+   ]
+  ]
+ },
+ {
+  "id": "god-is-our-refuge",
+  "title": "God Is Our Refuge",
+  "book": "19PSABSB.usfm",
+  "chapter": 46,
+  "ranges": [
+   [
+    1,
+    3
+   ],
+   [
+    10,
+    11
+   ]
+  ],
+  "verses": [
+   {
+    "v": 1,
+    "lines": [
+     [
+      1,
+      "God is our refuge and strength,"
+     ],
+     [
+      2,
+      "an ever-present help in times of trouble."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 2,
+    "lines": [
+     [
+      1,
+      "Therefore we will not fear,"
+     ],
+     [
+      2,
+      "though the earth is transformed"
+     ],
+     [
+      1,
+      "and the mountains are toppled"
+     ],
+     [
+      2,
+      "into the depths of the seas,"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 3,
+    "lines": [
+     [
+      1,
+      "though their waters roar and foam"
+     ],
+     [
+      2,
+      "and the mountains quake in the surge."
+     ],
+     [
+      1,
+      "Selah"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 10,
+    "lines": [
+     [
+      1,
+      "“Be still and know that I am God;"
+     ],
+     [
+      2,
+      "I will be exalted among the nations,"
+     ],
+     [
+      2,
+      "I will be exalted over the earth.”"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 11,
+    "lines": [
+     [
+      1,
+      "The LORD of Hosts is with us;"
+     ],
+     [
+      2,
+      "the God of Jacob is our fortress."
+     ],
+     [
+      1,
+      "Selah"
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "",
+   "after": ""
+  },
+  "headings": [
+   [
+    null,
+    "God Is Our Refuge and Strength"
+   ],
+   [
+    null,
+    "(2 Kings 18:13–16; 2 Chronicles 32:1–8)"
+   ],
+   [
+    null,
+    "For the choirmaster. Of the sons of Korah. According to Alamoth.\\f + \\fr 46:0 \\ft Alamoth is probably a musical or liturgical term; here and in \\+xt 1 Chronicles 15:20\\+xt*.\\f* A song."
+   ]
+  ]
+ },
+ {
+  "id": "clean-heart",
+  "title": "Create in Me a Clean Heart",
+  "book": "19PSABSB.usfm",
+  "chapter": 51,
+  "ranges": [
+   [
+    10,
+    12
+   ]
+  ],
+  "verses": [
+   {
+    "v": 10,
+    "lines": [
+     [
+      1,
+      "Create in me a clean heart, O God,"
+     ],
+     [
+      2,
+      "and renew a right spirit within me."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 11,
+    "lines": [
+     [
+      1,
+      "Cast me not away from Your presence;"
+     ],
+     [
+      2,
+      "take not Your Holy Spirit from me."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 12,
+    "lines": [
+     [
+      1,
+      "Restore to me the joy of Your salvation,"
+     ],
+     [
+      2,
+      "and sustain me with a willing spirit."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "Hide Your face from my sins and blot out all my iniquities.",
+   "after": "Then I will teach transgressors Your ways, and sinners will return to You."
+  },
+  "headings": [
+   [
+    null,
+    "Create in Me a Clean Heart, O God"
+   ],
+   [
+    null,
+    "(2 Samuel 12:1–12)"
+   ],
+   [
+    null,
+    "For the choirmaster. A Psalm of David. When Nathan the prophet came to him after his adultery with Bathsheba."
+   ]
+  ]
+ },
+ {
+  "id": "joyful-noise",
+  "title": "Make a Joyful Noise",
+  "book": "19PSABSB.usfm",
+  "chapter": 100,
+  "ranges": [
+   [
+    1,
+    5
+   ]
+  ],
+  "verses": [
+   {
+    "v": 1,
+    "lines": [
+     [
+      1,
+      "Make a joyful noise to the LORD,"
+     ],
+     [
+      2,
+      "all the earth."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 2,
+    "lines": [
+     [
+      1,
+      "Serve the LORD with gladness;"
+     ],
+     [
+      2,
+      "come into His presence with joyful songs."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 3,
+    "lines": [
+     [
+      1,
+      "Know that the LORD is God."
+     ],
+     [
+      2,
+      "It is He who made us, and we are His;"
+     ],
+     [
+      2,
+      "we are His people, and the sheep of His pasture."
+     ]
+    ],
+    "notes": [
+     "Or and not we ourselves"
+    ]
+   },
+   {
+    "v": 4,
+    "lines": [
+     [
+      1,
+      "Enter His gates with thanksgiving"
+     ],
+     [
+      2,
+      "and His courts with praise;"
+     ],
+     [
+      2,
+      "give thanks to Him and bless His name."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 5,
+    "lines": [
+     [
+      1,
+      "For the LORD is good,"
+     ],
+     [
+      2,
+      "and His loving devotion endures forever;"
+     ],
+     [
+      2,
+      "His faithfulness continues to all generations."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "",
+   "after": ""
+  },
+  "headings": [
+   [
+    null,
+    "Make a Joyful Noise"
+   ],
+   [
+    null,
+    "(Psalms 66:1–20)"
+   ],
+   [
+    null,
+    "A Psalm of thanksgiving."
+   ]
+  ]
+ },
+ {
+  "id": "you-have-searched-me",
+  "title": "You Have Searched Me",
+  "book": "19PSABSB.usfm",
+  "chapter": 139,
+  "ranges": [
+   [
+    1,
+    6
+   ]
+  ],
+  "verses": [
+   {
+    "v": 1,
+    "lines": [
+     [
+      1,
+      "O LORD, You have searched me"
+     ],
+     [
+      2,
+      "and known me."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 2,
+    "lines": [
+     [
+      1,
+      "You know when I sit and when I rise;"
+     ],
+     [
+      2,
+      "You understand my thoughts from afar."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 3,
+    "lines": [
+     [
+      1,
+      "You search out my path and my lying down;"
+     ],
+     [
+      2,
+      "You are aware of all my ways."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 4,
+    "lines": [
+     [
+      1,
+      "Even before a word is on my tongue,"
+     ],
+     [
+      2,
+      "You know all about it, O LORD."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 5,
+    "lines": [
+     [
+      1,
+      "You hem me in behind and before;"
+     ],
+     [
+      2,
+      "You have laid Your hand upon me."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 6,
+    "lines": [
+     [
+      1,
+      "Such knowledge is too wonderful for me,"
+     ],
+     [
+      2,
+      "too lofty for me to attain."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "",
+   "after": "Where can I go to escape Your Spirit? Where can I flee from Your presence?"
+  },
+  "headings": [
+   [
+    null,
+    "You Have Searched Me and Known Me"
+   ],
+   [
+    null,
+    "For the choirmaster. A Psalm of David."
+   ]
+  ]
+ },
+ {
+  "id": "trust-in-the-lord",
+  "title": "Trust in the LORD",
+  "book": "20PROBSB.usfm",
+  "chapter": 3,
+  "ranges": [
+   [
+    5,
+    6
+   ]
+  ],
+  "verses": [
+   {
+    "v": 5,
+    "lines": [
+     [
+      1,
+      "Trust in the LORD with all your heart,"
+     ],
+     [
+      2,
+      "and lean not on your own understanding;"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 6,
+    "lines": [
+     [
+      1,
+      "in all your ways acknowledge Him,"
+     ],
+     [
+      2,
+      "and He will make your paths straight."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "Then you will find favor and high regard in the sight of God and man.",
+   "after": "Be not wise in your own eyes; fear the LORD and turn away from evil."
+  },
+  "headings": [
+   [
+    null,
+    "Trust in the LORD with All Your Heart"
+   ]
+  ]
  }
 ]
