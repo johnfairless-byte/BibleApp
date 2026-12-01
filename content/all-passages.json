@@ -6122,7 +6122,7 @@
   {
    "id": "two-paths",
    "week": 22,
-   "draft": true,
+   "draft": false,
    "title": "Two Paths",
    "ref": "Psalm 1",
    "leadIn": null,
@@ -6235,19 +6235,31 @@
      "id": "two-paths/note/1",
      "phrase": "Blessed is the man",
      "text": "“Blessed” here is an exclamation, close to “Oh, the happiness of…!” The word for “man” can simply mean a person; the psalm describes anyone who chooses this path.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "two-paths/note/2",
      "phrase": "who does not walk… or set foot… or sit",
      "text": "Watch the verbs: walk, then stand (the BSB’s “set foot”), then sit. Drifting toward the wrong company often happens in just that order: passing by, lingering, settling in.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "two-paths/note/3",
      "phrase": "his delight is in the Law of the LORD",
      "text": "“Law” is torah, which also means instruction or teaching. The point is delight, not duty: this is someone who loves God’s teaching.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "two-paths/note/4",
@@ -6255,7 +6267,11 @@
      "text": "This is the same Hebrew verb as in Joshua 1:8 (week 19): to murmur the words under your breath. Learning scripture by heart is part of what Psalm 1 describes.",
      "sources": [
       "Joshua 1:8"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "two-paths/note/5",
@@ -6263,16 +6279,25 @@
      "text": "A tree doesn’t make its own water; it is planted where water is. Jeremiah uses the same picture for the one who trusts in the LORD (Jeremiah 17:7–8).",
      "sources": [
       "Jeremiah 17:7–8"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "two-paths/note/6",
      "phrase": "For the LORD guards the path of the righteous",
      "kind": "care",
-     "text": "Where the BSB has “guards,” the Hebrew says the LORD “knows” the path of the righteous. This psalm’s tidy contrast is not the Bible’s only word: another psalm admits, “I envied the arrogant when I saw the prosperity of the wicked” (Psalm 73:3). Life is messier than two paths, and the Psalms say so.",
+     "text": "Where the BSB has “guards,” the Hebrew says the LORD “knows” the path of the righteous. This psalm’s tidy contrast is not the Bible’s only word: another psalm admits, “I envied the arrogant when I saw the prosperity of the wicked” (Psalm 73:3). Life is messier than two paths, and the Psalms leave room for consideration.",
      "sources": [
       "Psalm 73:3"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01",
+      "note": "Reviewer's rewording applied."
+     }
     }
    ],
    "check": [
@@ -6285,7 +6310,11 @@
       "speaking, to listening, to praying"
      ],
      "answer": 0,
-     "explain": "Walk, set foot (stand), sit: a slow drift from passing by to settling in."
+     "explain": "Walk, set foot (stand), sit: a slow drift from passing by to settling in.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "two-paths/check/2",
@@ -6296,7 +6325,11 @@
       "a court of law"
      ],
      "answer": 0,
-     "explain": "The psalm delights in God’s teaching, not in rules for their own sake."
+     "explain": "The psalm delights in God’s teaching, not in rules for their own sake.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "cloze": [
@@ -6307,7 +6340,11 @@
      "distractors": [
       "company",
       "house"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "two-paths/cloze/2",
@@ -6316,7 +6353,11 @@
      "distractors": [
       "house",
       "word"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "two-paths/cloze/3",
@@ -6325,7 +6366,11 @@
      "distractors": [
       "vine",
       "seed"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "two-paths/cloze/4",
@@ -6334,7 +6379,11 @@
      "distractors": [
       "dust",
       "smoke"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "two-paths/cloze/5",
@@ -6343,7 +6392,11 @@
      "distractors": [
       "house",
       "hearts"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "order": {
@@ -6357,30 +6410,46 @@
      "Not so the wicked!",
      "For the LORD guards the path of the righteous",
      "but the way of the wicked will perish"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-01"
+    }
    },
    "carry": [
     {
      "id": "two-paths/carry/1",
      "line": "his delight is in the Law of the LORD",
-     "question": "What part of God’s teaching do I actually delight in?"
+     "question": "What part of God’s teaching do I actually delight in?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "two-paths/carry/2",
      "line": "like a tree planted by streams of water",
-     "question": "Where do I go to be watered when I’m running dry?"
+     "question": "Where do I go to be watered when I’m running dry?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "two-paths/carry/3",
      "line": "yielding its fruit in season",
-     "question": "What fruit might take patience to grow in me this season?"
+     "question": "What fruit might take patience to grow in me this season?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ]
   },
   {
    "id": "work-of-your-fingers",
    "week": 23,
-   "draft": true,
+   "draft": false,
    "title": "The Work of Your Fingers",
    "ref": "Psalm 8:3–9",
    "leadIn": null,
@@ -6503,13 +6572,21 @@
      "id": "work-of-your-fingers/note/1",
      "phrase": "When I behold Your heavens, the work of Your fingers",
      "text": "The heavens are not God’s heavy labor but the work of God’s fingers: fine handwork. Even the vast night sky is small in God’s hands.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "work-of-your-fingers/note/2",
      "phrase": "what is man that You are mindful of him",
      "text": "“Man” here translates a word for mortal humankind, and “son of man” simply means a human being. The question is for every person: next to the stars, why would God notice me?",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "work-of-your-fingers/note/3",
@@ -6517,7 +6594,11 @@
      "text": "The Hebrew can be read “a little lower than God,” as the BSB footnote notes; the ancient Greek translation read “angels.” Either way, humans are placed near the top and crowned “with glory and honor.”",
      "sources": [
       "BSB footnote on Psalm 8:5"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "work-of-your-fingers/note/4",
@@ -6525,7 +6606,11 @@
      "text": "This echoes Genesis 1 (week 15): people are given rule over creation. In the image of the God who made it, that rule means care, not plunder.",
      "sources": [
       "Genesis 1:26–28"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "work-of-your-fingers/note/5",
@@ -6533,7 +6618,11 @@
      "text": "The psalm ends exactly where it began. Human dignity is wrapped inside praise of God: we matter because God is mindful of us.",
      "sources": [
       "Psalm 8:1"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "work-of-your-fingers/note/6",
@@ -6542,7 +6631,11 @@
      "text": "Hebrews quotes this psalm and reads it as pointing to Jesus (Hebrews 2:6–8, noted in the BSB footnote). That is a Christian reading. In the psalm itself, the subject is every human being, frail and mortal, yet crowned with glory.",
      "sources": [
       "Hebrews 2:6–8"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "check": [
@@ -6555,7 +6648,11 @@
       "With a list of enemies"
      ],
      "answer": 0,
-     "explain": "“O LORD, our Lord, how majestic is Your name in all the earth!” frames the whole psalm."
+     "explain": "“O LORD, our Lord, how majestic is Your name in all the earth!” frames the whole psalm.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "work-of-your-fingers/check/2",
@@ -6566,7 +6663,11 @@
       "equal to the stars"
      ],
      "answer": 0,
-     "explain": "The BSB footnote gives “than God” and “than the heavenly beings.”"
+     "explain": "The BSB footnote gives “than God” and “than the heavenly beings.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "cloze": [
@@ -6577,7 +6678,11 @@
      "distractors": [
       "glory",
       "words"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "work-of-your-fingers/cloze/2",
@@ -6586,7 +6691,11 @@
      "distractors": [
       "sun",
       "clouds"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "work-of-your-fingers/cloze/3",
@@ -6595,7 +6704,11 @@
      "distractors": [
       "proud",
       "fond"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "work-of-your-fingers/cloze/4",
@@ -6604,7 +6717,11 @@
      "distractors": [
       "power",
       "praise"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "work-of-your-fingers/cloze/5",
@@ -6613,7 +6730,11 @@
      "distractors": [
       "glory",
       "love"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "order": {
@@ -6627,30 +6748,46 @@
      "You crowned him with glory and honor",
      "You made him ruler of the works of Your hands",
      "how majestic is Your name in all the earth!"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-01"
+    }
    },
    "carry": [
     {
      "id": "work-of-your-fingers/carry/1",
      "line": "When I behold Your heavens",
-     "question": "When could I step outside tonight and look up?"
+     "question": "When could I step outside tonight and look up?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "work-of-your-fingers/carry/2",
      "line": "what is man that You are mindful of him",
-     "question": "Who might need to know today that God is mindful of them?"
+     "question": "Who might need to know today that God is mindful of them?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "work-of-your-fingers/carry/3",
      "line": "how majestic is Your name in all the earth!",
-     "question": "Where did I see something majestic today?"
+     "question": "Where did I see something majestic today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ]
   },
   {
    "id": "god-is-our-refuge",
    "week": 24,
-   "draft": true,
+   "draft": false,
    "title": "God Is Our Refuge",
    "ref": "Psalm 46:1–3, 10–11",
    "leadIn": null,
@@ -6753,25 +6890,41 @@
      "id": "god-is-our-refuge/note/1",
      "phrase": "God is our refuge and strength",
      "text": "A refuge is a place to run to; strength is what holds when you get there. The psalm starts with God, before it mentions any trouble.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "god-is-our-refuge/note/2",
      "phrase": "an ever-present help in times of trouble",
      "text": "The Hebrew says something like “a help in troubles, found very much”: when trouble comes, God is readily found.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "god-is-our-refuge/note/3",
      "phrase": "though the earth is transformed and the mountains are toppled",
      "text": "Mountains were the picture of what never moves. Even if they fall into the sea, the psalm says, we will not fear.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "god-is-our-refuge/note/4",
      "phrase": "Selah",
      "text": "No one knows for sure what “Selah” means. It is probably a musical mark, perhaps a pause. Many readers treat it as an invitation to stop and let the words sink in.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "god-is-our-refuge/note/5",
@@ -6779,7 +6932,11 @@
      "text": "The verb means to let go, to drop your hands, to relax your grip. Just before, God “makes wars to cease” and “breaks the bow” (Psalm 46:9), so this may first be a command to the warring nations: stop. It is also an invitation to anyone anxious: let go, and know.",
      "sources": [
       "Psalm 46:9"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "god-is-our-refuge/note/6",
@@ -6788,7 +6945,11 @@
      "text": "“Be still” is sometimes used to tell people to stop asking questions or to hurry through grief. In this psalm, stillness is trust in the God who ends wars, not silence in the face of harm. The refrain comes twice (Psalm 46:7, 11): whatever shakes, God is with us.",
      "sources": [
       "Psalm 46:7"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "check": [
@@ -6801,7 +6962,11 @@
       "to stop thinking"
      ],
      "answer": 0,
-     "explain": "It is the language of dropping your hands: stop striving, and know."
+     "explain": "It is the language of dropping your hands: stop striving, and know.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "god-is-our-refuge/check/2",
@@ -6812,7 +6977,11 @@
       "The name of a singer"
      ],
      "answer": 0,
-     "explain": "Its exact meaning is uncertain. Many readers pause there."
+     "explain": "Its exact meaning is uncertain. Many readers pause there.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "cloze": [
@@ -6823,7 +6992,11 @@
      "distractors": [
       "shield",
       "song"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "god-is-our-refuge/cloze/2",
@@ -6832,7 +7005,11 @@
      "distractors": [
       "friend",
       "light"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "god-is-our-refuge/cloze/3",
@@ -6841,7 +7018,11 @@
      "distractors": [
       "fall",
       "fail"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "god-is-our-refuge/cloze/4",
@@ -6850,7 +7031,11 @@
      "distractors": [
       "see",
       "trust"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "god-is-our-refuge/cloze/5",
@@ -6859,7 +7044,11 @@
      "distractors": [
       "shepherd",
       "father"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "order": {
@@ -6879,24 +7068,36 @@
     {
      "id": "god-is-our-refuge/carry/1",
      "line": "Be still and know that I am God",
-     "question": "What could I let go of, even for one minute, today?"
+     "question": "What could I let go of, even for one minute, today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "god-is-our-refuge/carry/2",
      "line": "an ever-present help in times of trouble",
-     "question": "Where do I need help right now, and could I ask for it?"
+     "question": "Where do I need help right now, and could I ask for it?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "god-is-our-refuge/carry/3",
      "line": "The LORD of Hosts is with us",
-     "question": "Who could I remind today that they aren’t alone?"
+     "question": "Who could I remind today that they aren’t alone?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ]
   },
   {
    "id": "clean-heart",
    "week": 25,
-   "draft": true,
+   "draft": false,
    "title": "Create in Me a Clean Heart",
    "ref": "Psalm 51:10–12",
    "leadIn": null,
@@ -6950,34 +7151,55 @@
     {
      "id": "clean-heart/note/1",
      "phrase": "Create in me a clean heart, O God",
-     "text": "“Create” is the same Hebrew verb as in Genesis 1, where God created humankind (week 15). A new heart is something only God can make, not a self-improvement project.",
+     "text": "“Create” is the same Hebrew verb as in Genesis 1, where God created humankind (week 15). A new heart is something God empowers within us; it is not merely a self-improvement project.",
      "sources": [
       "Genesis 1:27"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01",
+      "note": "Reviewer's rewording applied."
+     }
     },
     {
      "id": "clean-heart/note/2",
      "phrase": "and renew a right spirit within me",
      "text": "“Right” is literally steady or steadfast. The prayer is for a spirit that holds firm, not one that wavers.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "clean-heart/note/3",
      "phrase": "Cast me not away from Your presence",
      "text": "The deepest fear here is not punishment but distance from God. The prayer asks to stay near.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "clean-heart/note/4",
      "phrase": "take not Your Holy Spirit from me",
      "text": "In Hebrew, “the spirit of Your holiness.” Christians read this in light of the Holy Spirit; the psalm itself prays to keep God’s holy presence close.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "clean-heart/note/5",
      "phrase": "Restore to me the joy of Your salvation",
      "text": "David does not ask to have his innocence back, but his joy. Forgiveness is meant to lead somewhere: to gladness, and to a willing spirit.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "clean-heart/note/6",
@@ -6987,7 +7209,11 @@
      "sources": [
       "2 Samuel 11:4, 15",
       "2 Samuel 12:7, 13"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "check": [
@@ -7000,7 +7226,11 @@
       "the building of the temple"
      ],
      "answer": 0,
-     "explain": "In this form the verb always has God as its subject: a new heart is God’s work."
+     "explain": "In this form the verb always has God as its subject: a new heart is God’s work.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "clean-heart/check/2",
@@ -7011,7 +7241,11 @@
       "His reputation"
      ],
      "answer": 0,
-     "explain": "“Restore to me the joy of Your salvation.”"
+     "explain": "“Restore to me the joy of Your salvation.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "cloze": [
@@ -7022,7 +7256,11 @@
      "distractors": [
       "mind",
       "life"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "clean-heart/cloze/2",
@@ -7031,7 +7269,11 @@
      "distractors": [
       "mind",
       "path"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "clean-heart/cloze/3",
@@ -7040,7 +7282,11 @@
      "distractors": [
       "people",
       "house"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "clean-heart/cloze/4",
@@ -7049,7 +7295,11 @@
      "distractors": [
       "hope",
       "peace"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "clean-heart/cloze/5",
@@ -7058,7 +7308,11 @@
      "distractors": [
       "humble",
       "gentle"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "order": {
@@ -7070,30 +7324,46 @@
      "take not Your Holy Spirit from me",
      "Restore to me the joy of Your salvation",
      "and sustain me with a willing spirit"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-01"
+    }
    },
    "carry": [
     {
      "id": "clean-heart/carry/1",
      "line": "Create in me a clean heart, O God",
-     "question": "What do I need God to make new in me, rather than fix myself?"
+     "question": "What do I need God to make new in me, rather than fix myself?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "clean-heart/carry/2",
      "line": "Restore to me the joy of Your salvation",
-     "question": "Where has my joy gone quiet, and what might bring it back?"
+     "question": "Where has my joy gone quiet, and what might bring it back?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "clean-heart/carry/3",
      "line": "sustain me with a willing spirit",
-     "question": "What am I willing to do today that I’ve been resisting?"
+     "question": "What am I willing to do today that I’ve been resisting?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ]
   },
   {
    "id": "joyful-noise",
    "week": 26,
-   "draft": true,
+   "draft": false,
    "title": "Make a Joyful Noise",
    "ref": "Psalm 100",
    "leadIn": null,
@@ -7190,13 +7460,21 @@
      "id": "joyful-noise/note/1",
      "phrase": "Make a joyful noise to the LORD",
      "text": "The verb means to shout for joy, like a crowd greeting a king. A noise, not a performance: anyone can join.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "joyful-noise/note/2",
      "phrase": "all the earth",
      "text": "The invitation is not only for Israel but for every land. The psalm’s horizon is the whole world.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "joyful-noise/note/3",
@@ -7204,7 +7482,11 @@
      "text": "“Know” is the same verb as “Be still and know” (Psalm 46:10, week 24). Here it means to recognize, deep down, who God is.",
      "sources": [
       "Psalm 46:10"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "joyful-noise/note/4",
@@ -7212,13 +7494,21 @@
      "text": "Two ancient readings of this line survive: “we are His” and, as the BSB footnote gives, “not we ourselves.” Both say the same thing from different sides: we did not make ourselves, and we belong to the One who did.",
      "sources": [
       "BSB footnote on Psalm 100:3"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "joyful-noise/note/5",
      "phrase": "we are His people, and the sheep of His pasture",
      "text": "The shepherd picture returns from Psalm 23 (week 2). Belonging to God is not a burden but a place in the flock.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "joyful-noise/note/6",
@@ -7228,7 +7518,11 @@
      "sources": [
       "Psalm 23:6",
       "Micah 6:8"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "check": [
@@ -7241,7 +7535,11 @@
       "to play a harp"
      ],
      "answer": 0,
-     "explain": "It is the glad shout of a crowd, open to anyone."
+     "explain": "It is the glad shout of a crowd, open to anyone.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "joyful-noise/check/2",
@@ -7252,7 +7550,11 @@
       "Only the choir"
      ],
      "answer": 0,
-     "explain": "“Make a joyful noise to the LORD, all the earth.”"
+     "explain": "“Make a joyful noise to the LORD, all the earth.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "cloze": [
@@ -7263,7 +7565,11 @@
      "distractors": [
       "song",
       "sound"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "joyful-noise/cloze/2",
@@ -7272,7 +7578,11 @@
      "distractors": [
       "reverence",
       "patience"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "joyful-noise/cloze/3",
@@ -7281,7 +7591,11 @@
      "distractors": [
       "singing",
       "offerings"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "joyful-noise/cloze/4",
@@ -7290,7 +7604,11 @@
      "distractors": [
       "great",
       "near"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "joyful-noise/cloze/5",
@@ -7299,7 +7617,11 @@
      "distractors": [
       "nations",
       "people"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "order": {
@@ -7313,30 +7635,46 @@
      "give thanks to Him and bless His name",
      "For the LORD is good",
      "His faithfulness continues to all generations"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-01"
+    }
    },
    "carry": [
     {
      "id": "joyful-noise/carry/1",
      "line": "Serve the LORD with gladness",
-     "question": "What ordinary task could I do gladly today?"
+     "question": "What ordinary task could I do gladly today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "joyful-noise/carry/2",
      "line": "It is He who made us, and we are His",
-     "question": "Where do I need to remember whose I am?"
+     "question": "Where do I need to remember whose I am?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "joyful-noise/carry/3",
      "line": "Enter His gates with thanksgiving",
-     "question": "What three things could I give thanks for right now?"
+     "question": "What three things could I give thanks for right now?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ]
   },
   {
    "id": "you-have-searched-me",
    "week": 27,
-   "draft": true,
+   "draft": false,
    "title": "You Have Searched Me",
    "ref": "Psalm 139:1–6",
    "leadIn": null,
@@ -7433,13 +7771,21 @@
      "id": "you-have-searched-me/note/1",
      "phrase": "O LORD, You have searched me and known me",
      "text": "“Searched” means examined thoroughly, the way you would search out something hidden. “Known” is the verb that has threaded through these weeks: in Psalm 1, Psalm 46, and Psalm 100.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "you-have-searched-me/note/2",
      "phrase": "You know when I sit and when I rise",
      "text": "Sitting and rising, walking and lying down: the psalm walks through an ordinary day. God is present in the plain hours, not only the dramatic ones.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "you-have-searched-me/note/3",
@@ -7447,28 +7793,45 @@
      "text": "God knows what we will say before we say it. That can be humbling, and also freeing: prayer doesn’t need perfect words. Jesus says the same: “your Father knows what you need before you ask Him” (Matthew 6:8).",
      "sources": [
       "Matthew 6:8"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "you-have-searched-me/note/4",
      "phrase": "You hem me in behind and before",
      "text": "The verb means to enclose: God surrounds the psalmist on every side, with a hand laid on him.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "you-have-searched-me/note/5",
      "phrase": "Such knowledge is too wonderful for me",
      "text": "The psalm doesn’t try to explain God’s knowing. This section ends in wonder, admitting it is “too lofty for me to attain.”",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "you-have-searched-me/note/6",
      "phrase": "You have laid Your hand upon me",
      "kind": "care",
-     "text": "Being fully known can feel frightening, especially for anyone who has been watched or controlled by another person. The knowing in this psalm is the opposite of surveillance: it comes with care and is met with wonder. Later the psalm turns harsh, asking God to slay the wicked (Psalm 139:19–22); honest prayer in the Psalms includes anger, too.",
+     "text": "Being fully known can feel frightening, especially for anyone who has been watched or controlled by another person. The knowing in this psalm is the opposite of surveillance: it comes with care and is met with wonder. Later the psalm turns harsh, asking God to slay the wicked (Psalm 139:19–22); honest prayer in the Psalms includes admitting things like anger, too.",
      "sources": [
       "Psalm 139:19–22"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01",
+      "note": "Reviewer's rewording applied."
+     }
     }
    ],
    "check": [
@@ -7481,7 +7844,11 @@
       "forgotten"
      ],
      "answer": 0,
-     "explain": "The same verb is used for searching something out completely."
+     "explain": "The same verb is used for searching something out completely.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "you-have-searched-me/check/2",
@@ -7492,7 +7859,11 @@
       "With a list of excuses"
      ],
      "answer": 0,
-     "explain": "The section ends in wonder, not dread."
+     "explain": "The section ends in wonder, not dread.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "cloze": [
@@ -7503,7 +7874,11 @@
      "distractors": [
       "blessed",
       "called"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "you-have-searched-me/cloze/2",
@@ -7512,7 +7887,11 @@
      "distractors": [
       "sleep",
       "speak"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "you-have-searched-me/cloze/3",
@@ -7521,7 +7900,11 @@
      "distractors": [
       "song",
       "prayer"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "you-have-searched-me/cloze/4",
@@ -7530,7 +7913,11 @@
      "distractors": [
       "beside",
       "below"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "you-have-searched-me/cloze/5",
@@ -7539,7 +7926,11 @@
      "distractors": [
       "difficult",
       "heavy"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "order": {
@@ -7553,30 +7944,47 @@
      "You hem me in behind and before",
      "You have laid Your hand upon me",
      "Such knowledge is too wonderful for me"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-01"
+    }
    },
    "carry": [
     {
      "id": "you-have-searched-me/carry/1",
      "line": "You have searched me and known me",
-     "question": "What would I want God to know about my day, if I said it out loud?"
+     "question": "What would I want God to know about my day, if I said it out loud?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "you-have-searched-me/carry/2",
      "line": "You know when I sit and when I rise",
-     "question": "Where in an ordinary hour today could I remember I’m known?"
+     "question": "Where in an ordinary hour today could I remember I’m known?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "you-have-searched-me/carry/3",
      "line": "Such knowledge is too wonderful for me",
-     "question": "What about God can I leave as wonder instead of a puzzle?"
+     "question": "What about God can I leave as wonder instead of trying to puzzle it out?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01",
+      "note": "Reviewer's rewording applied."
+     }
     }
    ]
   },
   {
    "id": "trust-in-the-lord",
    "week": 28,
-   "draft": true,
+   "draft": false,
    "title": "Trust in the LORD",
    "ref": "Proverbs 3:5–6",
    "leadIn": null,
@@ -7617,31 +8025,51 @@
      "id": "trust-in-the-lord/note/1",
      "phrase": "Trust in the LORD with all your heart",
      "text": "In Hebrew, the heart is not just feeling; it is the center of a person, where thinking and choosing happen. Trust with all of it.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "trust-in-the-lord/note/2",
      "phrase": "and lean not on your own understanding",
      "text": "“Lean” is itself a word for trusting or relying on. The question is what you put your weight on.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "trust-in-the-lord/note/3",
      "phrase": "in all your ways acknowledge Him",
      "text": "“Acknowledge” is the Hebrew verb “know”: know God in all your ways. It is the same verb that has threaded through these weeks, in Psalm 1, Psalm 46, Psalm 100, and Psalm 139.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "trust-in-the-lord/note/4",
      "phrase": "and He will make your paths straight",
      "text": "The verb means to make straight or level, like a road cleared for travel. It is a promise of guidance, not of a life without turns.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "trust-in-the-lord/note/5",
      "phrase": "in all your ways",
      "text": "Not only in religious matters: work, family, money, and rest are all “ways” in which God can be known.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "trust-in-the-lord/note/6",
@@ -7650,7 +8078,11 @@
      "text": "This is not a warning against thinking or learning; a few verses later Proverbs calls blessed “the man who acquires understanding” (Proverbs 3:13). Nor is it a reason to avoid good counsel, medical care, or help for the mind. It warns against trusting only yourself.",
      "sources": [
       "Proverbs 3:13"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "check": [
@@ -7663,7 +8095,11 @@
       "fear Him"
      ],
      "answer": 0,
-     "explain": "The same verb as “Be still and know” and “You have searched me and known me.”"
+     "explain": "The same verb as “Be still and know” and “You have searched me and known me.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "trust-in-the-lord/check/2",
@@ -7674,7 +8110,11 @@
       "It never mentions understanding"
      ],
      "answer": 0,
-     "explain": "Proverbs 3:13. The warning is against trusting only yourself."
+     "explain": "Proverbs 3:13. The warning is against trusting only yourself.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "cloze": [
@@ -7685,7 +8125,11 @@
      "distractors": [
       "Spirit",
       "Word"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "trust-in-the-lord/cloze/2",
@@ -7694,7 +8138,11 @@
      "distractors": [
       "strength",
       "mind"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "trust-in-the-lord/cloze/3",
@@ -7703,7 +8151,11 @@
      "distractors": [
       "strength",
       "plans"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "trust-in-the-lord/cloze/4",
@@ -7712,7 +8164,11 @@
      "distractors": [
       "follow",
       "worship"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "trust-in-the-lord/cloze/5",
@@ -7721,7 +8177,11 @@
      "distractors": [
       "smooth",
       "bright"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "order": {
@@ -7735,23 +8195,39 @@
      "acknowledge Him",
      "and He will make",
      "your paths straight"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-01"
+    }
    },
    "carry": [
     {
      "id": "trust-in-the-lord/carry/1",
      "line": "Trust in the LORD with all your heart",
-     "question": "What am I carrying today that I could trust to God?"
+     "question": "What am I carrying today that I could trust to God?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "trust-in-the-lord/carry/2",
      "line": "in all your ways acknowledge Him",
-     "question": "Which of my ways today could include God?"
+     "question": "Which of my ways today could include God?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "trust-in-the-lord/carry/3",
      "line": "He will make your paths straight",
-     "question": "Where do I need guidance for the next step, not the whole road?"
+     "question": "Where do I need guidance for the next step, not the whole road?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ]
   }

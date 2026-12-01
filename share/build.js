@@ -40,12 +40,21 @@ function decodeSlice(img, x0, x1) {
   const NUMBER = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve', 'Thirteen', 'Fourteen',
     'Fifteen', 'Sixteen', 'Seventeen', 'Eighteen', 'Nineteen', 'Twenty', 'Twenty-one', 'Twenty-two', 'Twenty-three', 'Twenty-four', 'Twenty-five',
     'Twenty-six', 'Twenty-seven', 'Twenty-eight'];
-  const items = live.map(p => `<li><span class="n">${p.week}</span><span><span class="t">${esc(p.title)}</span><span class="r">${esc(p.ref)}</span></span></li>`).join('');
-  const rows = Math.ceil(live.length / 2);
+  // Passages grouped by section of the year: each section's name, its weeks, and its titles in one flowing line.
+  const SECTIONS = [[1, 14, 'Foundations'], [15, 21, 'God and Israel'], [22, 28, 'Psalms and wisdom'], [29, 35, 'The prophets’ hope'],
+    [36, 44, 'The Gospels'], [45, 52, 'The church and the hope ahead']];
+  const groups = SECTIONS.map(([a, z, name]) => {
+    const ps = live.filter(p => p.week >= a && p.week <= z);
+    if (!ps.length) return '';
+    const weeks = ps.length === 1 ? `week ${ps[0].week}` : `weeks ${ps[0].week}–${ps.at(-1).week}`;
+    return `<div class="grp"><p class="gh">${esc(name)} <span>· ${weeks}</span></p><p class="gt">${ps.map(p => `<span>${esc(p.title)}</span>`).join('<i>·</i> ')}</p></div>`;
+  }).join('');
+  const unplaced = live.filter(p => !SECTIONS.some(([a, z]) => p.week >= a && p.week <= z));
+  if (unplaced.length) throw new Error('No handout section for week ' + unplaced.map(p => p.week).join(', '));
   const browser = await chromium.launch();
   for (const job of JOBS) {
     const html = fs.readFileSync(path.join(DIR, job.src), 'utf8').replace('<!--QR-->', svg)
-      .replace('<ol class="plist"><!--PASSAGES--></ol>', `<ol class="plist" style="--rows:${rows}">${items}</ol>`)
+      .replace('<!--PASSAGES-->', groups)
       .replace('<!--COUNT-->', NUMBER[live.length] || String(live.length));
     const tmp = path.join(DIR, '.built-' + job.src);
     fs.writeFileSync(tmp, html);

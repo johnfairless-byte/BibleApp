@@ -2846,7 +2846,6 @@
  {
   "id": "two-paths",
   "week": 22,
-  "draft": true,
   "title": "Two Paths",
   "ref": "Psalm 1",
   "settle": "Psalm 1 stands first in the book of Psalms, like a doorway. It sets out two ways to live and asks which one we will walk.",
@@ -2883,7 +2882,7 @@
    {
     "phrase": "For the LORD guards the path of the righteous",
     "kind": "care",
-    "text": "Where the BSB has “guards,” the Hebrew says the LORD “knows” the path of the righteous. This psalm’s tidy contrast is not the Bible’s only word: another psalm admits, “I envied the arrogant when I saw the prosperity of the wicked” (Psalm 73:3). Life is messier than two paths, and the Psalms say so.",
+    "text": "Where the BSB has “guards,” the Hebrew says the LORD “knows” the path of the righteous. This psalm’s tidy contrast is not the Bible’s only word: another psalm admits, “I envied the arrogant when I saw the prosperity of the wicked” (Psalm 73:3). Life is messier than two paths, and the Psalms leave room for consideration.",
     "sources": [
      "Psalm 73:3"
     ]
@@ -2981,7 +2980,6 @@
  {
   "id": "work-of-your-fingers",
   "week": 23,
-  "draft": true,
   "title": "The Work of Your Fingers",
   "ref": "Psalm 8:3–9",
   "settle": "Psalm 8 begins and ends with the same line: “O LORD, our Lord, how majestic is Your name in all the earth!” (Psalm 8:1, 9). In between, the psalmist looks up at the night sky.",
@@ -3118,7 +3116,6 @@
  {
   "id": "god-is-our-refuge",
   "week": 24,
-  "draft": true,
   "title": "God Is Our Refuge",
   "ref": "Psalm 46:1–3, 10–11",
   "superscription": "For the choirmaster. Of the sons of Korah. According to Alamoth. A song.",
@@ -3252,14 +3249,13 @@
  {
   "id": "clean-heart",
   "week": 25,
-  "draft": true,
   "title": "Create in Me a Clean Heart",
   "ref": "Psalm 51:10–12",
   "settle": "The heading of Psalm 51 ties it to King David after the prophet Nathan confronted him over Bathsheba. Just before these verses he prays, “blot out all my iniquities” (Psalm 51:9).",
   "notes": [
    {
     "phrase": "Create in me a clean heart, O God",
-    "text": "“Create” is the same Hebrew verb as in Genesis 1, where God created humankind (week 15). A new heart is something only God can make, not a self-improvement project.",
+    "text": "“Create” is the same Hebrew verb as in Genesis 1, where God created humankind (week 15). A new heart is something God empowers within us; it is not merely a self-improvement project.",
     "sources": [
      "Genesis 1:27"
     ]
@@ -3384,7 +3380,6 @@
  {
   "id": "joyful-noise",
   "week": 26,
-  "draft": true,
   "title": "Make a Joyful Noise",
   "ref": "Psalm 100",
   "superscription": "A Psalm of thanksgiving.",
@@ -3521,7 +3516,6 @@
  {
   "id": "you-have-searched-me",
   "week": 27,
-  "draft": true,
   "title": "You Have Searched Me",
   "ref": "Psalm 139:1–6",
   "superscription": "For the choirmaster. A Psalm of David.",
@@ -3557,7 +3551,7 @@
    {
     "phrase": "You have laid Your hand upon me",
     "kind": "care",
-    "text": "Being fully known can feel frightening, especially for anyone who has been watched or controlled by another person. The knowing in this psalm is the opposite of surveillance: it comes with care and is met with wonder. Later the psalm turns harsh, asking God to slay the wicked (Psalm 139:19–22); honest prayer in the Psalms includes anger, too.",
+    "text": "Being fully known can feel frightening, especially for anyone who has been watched or controlled by another person. The knowing in this psalm is the opposite of surveillance: it comes with care and is met with wonder. Later the psalm turns harsh, asking God to slay the wicked (Psalm 139:19–22); honest prayer in the Psalms includes admitting things like anger, too.",
     "sources": [
      "Psalm 139:19–22"
     ]
@@ -3648,14 +3642,13 @@
    },
    {
     "line": "Such knowledge is too wonderful for me",
-    "question": "What about God can I leave as wonder instead of a puzzle?"
+    "question": "What about God can I leave as wonder instead of trying to puzzle it out?"
    }
   ]
  },
  {
   "id": "trust-in-the-lord",
   "week": 28,
-  "draft": true,
   "title": "Trust in the LORD",
   "ref": "Proverbs 3:5–6",
   "settle": "Proverbs is a book of wisdom, much of it framed as a parent’s teaching to a child: “do not forget my teaching” (Proverbs 3:1). These two verses are among its best known.",

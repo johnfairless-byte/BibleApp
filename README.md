@@ -60,13 +60,13 @@ note). Answers stay on the device until the tester taps Share my feedback.
 | 19 | Be Strong and Courageous | Joshua 1:7–9 |
 | 20 | Samuel Hears His Name | 1 Samuel 3:8–10 |
 | 21 | Elijah on the Mountain | 1 Kings 19:11–13 |
-| 22 | Two Paths (draft) | Psalm 1 |
-| 23 | The Work of Your Fingers (draft) | Psalm 8:3–9 |
-| 24 | God Is Our Refuge (draft) | Psalm 46:1–3, 10–11 |
-| 25 | Create in Me a Clean Heart (draft) | Psalm 51:10–12 |
-| 26 | Make a Joyful Noise (draft) | Psalm 100 |
-| 27 | You Have Searched Me (draft) | Psalm 139:1–6 |
-| 28 | Trust in the LORD (draft) | Proverbs 3:5–6 |
+| 22 | Two Paths | Psalm 1 |
+| 23 | The Work of Your Fingers | Psalm 8:3–9 |
+| 24 | God Is Our Refuge | Psalm 46:1–3, 10–11 |
+| 25 | Create in Me a Clean Heart | Psalm 51:10–12 |
+| 26 | Make a Joyful Noise | Psalm 100 |
+| 27 | You Have Searched Me | Psalm 139:1–6 |
+| 28 | Trust in the LORD | Proverbs 3:5–6 |
 
 New passages start as drafts (`"draft": true` in `content/sessions.json`).
 Drafts appear on the review page but not in the live app. After review,
@@ -163,8 +163,9 @@ copies pick up the update.
   bulletins and slides. Use the SVG for print at any size.
 
 The passage lists in both handouts are filled in from `app/passages.json` when
-the handouts are built, so rebuild them after publishing new passages. The
-half-page card lists titles only. To change anything else in a handout, edit
+the handouts are built, so rebuild them after publishing new passages. Both
+handouts group the titles by section of the year (Foundations, God and Israel,
+Psalms and wisdom, and so on); the sections are set in `share/build.js`. To change anything else in a handout, edit
 `share/handout.html` or `share/handout-half.html`, then rebuild. The build checks that every card fits and that each printed QR
 code scans to the app.
 

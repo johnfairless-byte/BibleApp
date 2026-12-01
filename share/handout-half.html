@@ -46,6 +46,12 @@ footer b{color:var(--ink);font-weight:600}
 .plist .n{font:600 8pt Figtree;color:var(--gold)}
 .plist .t{display:block;font:500 10pt/1.15 "EB Garamond",serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .plist .r{display:none}
+.groups{display:grid;gap:5pt;border-top:.75pt solid var(--line);padding-top:5pt}
+.grp .gh{margin:0;font:600 8.2pt Figtree;color:var(--ink)}
+.grp .gh span{font-weight:400;color:var(--mute)}
+.grp .gt{margin:1pt 0 0;font:500 9.6pt/1.28 "EB Garamond",serif}
+.grp .gt span{white-space:nowrap}
+.grp .gt i{font-style:normal;color:var(--gold);padding:0 2.5pt}
 </style>
 </head>
 <body>
@@ -73,7 +79,7 @@ footer b{color:var(--ink);font-weight:600}
   <p class="session">Settle, read, understand, check, recall, put the phrases in order, and carry one line into your day. Each passage comes back on day 1, day 3, and day 7, a little harder each time.</p>
 
   <h2><!--COUNT--> passages, one a week</h2>
-  <ol class="plist"><!--PASSAGES--></ol>
+  <div class="groups"><!--PASSAGES--></div>
 
   <footer>
     <span><b>Free.</b> No account, no ads, and no tracking. Your progress stays on your phone.</span>
