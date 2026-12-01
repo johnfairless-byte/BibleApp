@@ -185,13 +185,14 @@ document.addEventListener('click', async e => {
   if (b.dataset.bulkno) { bulk = null; render(); return; }
   if (b.dataset.bulkyes) {
     const pid = b.dataset.bulkyes; bulk = null;
-    for (const it of items.filter(it => it.p.id === pid && st(it) === 'pending')) await write(it.x.id, {status: 'approved', comment: ''});
+    for (const it of items.filter(it => it.p.id === pid && st(it) === 'pending')) await write(it.x.id, {status: 'approved', comment: (reviews[key(it.x.id)] || {}).comment || ''});
     return;
   }
   if (b.dataset.set && db && canWrite) {
     const id = b.dataset.id, s = b.dataset.set, prev = reviews[key(id)] || {};
     if (s !== 'approved') open[id] = true; else delete open[id];
-    await write(id, {status: s, comment: s === 'approved' ? '' : (prev.comment || '')});
+    // Keep any note when approving, so a typed suggestion is never thrown away.
+    await write(id, {status: s, comment: prev.comment || ''});
   }
 });
 document.addEventListener('submit', async e => {
