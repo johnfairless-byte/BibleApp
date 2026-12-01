@@ -6,11 +6,18 @@ The audience is in the United States. Everything learners or reviewers read
 (notes, quiz items, app screens, the review page, the README) uses US English:
 
 - US spelling: honor, favor, behavior, color, center, gray, canceled, practiced, toward.
-- US words: "waiting line" or "line", not "queue".
+- US words: "waiting line" or "line," not "queue."
 - US punctuation: commas and periods go inside closing quotation marks
   (“Our,” not “my”). Colons and semicolons stay outside.
+- Serial comma in every list of three or more: “day 1, day 3, and day 7.”
 
 Scripture is quoted exactly as the BSB prints it and is never edited.
+
+## Design rules
+
+- No countdown or clock anywhere in a session. The seven-minute length is a
+  design budget for the content, not something shown to learners. Progress is
+  shown only as the step bar, which moves when the learner moves on.
 
 ## Content rules
 

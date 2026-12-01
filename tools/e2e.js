@@ -10,11 +10,23 @@ let fails = 0;
 const ok = (c, m) => { if (!c) { fails++; console.log('  FAIL', m); } };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
+// No clock anywhere: no m:ss readout, and the step bar marks the current step.
+async function noClock(page, where) {
+  // Scripture references like "Matthew 5:1–2" are not times; drop them before looking for m:ss.
+  const text = (await page.locator('#app').innerText()).replace(/[A-Za-z]+\.? \d+:\d+/g, '');
+  ok(!/\b\d{1,2}:\d{2}\b/.test(text), `${where}: no time readout`);
+  ok(await page.locator('.dial').count() === 0, `${where}: no dial`);
+}
+async function stepIs(page, n, where) {
+  ok(await page.locator('.steps li.done').count() === n - 1 && await page.locator('.steps li.now').count() === 1, `${where}: step bar shows step ${n}`);
+}
 async function walk(page, p, mode) {
   const click = sel => page.locator(sel).first().click();
+  await stepIs(page, 1, p.id); await noClock(page, p.id + ' settle');
   await click('[data-a=next]');                       // settle
   ok(await page.locator('.scr').count() === 1, `${p.id}: read shows text`);
   await click('[data-a=next]');                       // read
+  await stepIs(page, 3, p.id);
   for (let i = 0; i < p.notes.length - 1; i++) {
     ok((await page.locator('.card .ph').textContent()) === p.notes[i].phrase, `${p.id}: note ${i + 1}`);
     await click('[data-a=card]');
@@ -94,7 +106,8 @@ async function walk(page, p, mode) {
   await page.locator('[data-a=next]').click();
   await sleep(2200);
   await page.reload();
-  ok((await page.locator('[data-a=resume]').textContent()).includes('left'), 'reload offers resume');
+  ok((await page.locator('[data-a=resume]').textContent()).includes('Pick up'), 'reload offers resume');
+  await noClock(page, 'home with resume');
   await page.locator('[data-a=resume]').click();
   ok((await page.locator('.stage-name').textContent()) === 'Read', 'resumes at the same step');
 

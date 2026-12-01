@@ -3,10 +3,12 @@
 An installable mobile web app for learning key scripture passages by heart in
 seven-minute sessions, using the Berean Standard Bible (BSB).
 
-Each session has seven steps: settle (0:30), read (1:00), understand (1:45),
-check (0:45), recall (1:15), order (0:45) and carry (1:00). Each passage comes
-back on day 1, day 3 and day 7, and recall gets harder each time: three choices,
-then five, then typing the word. After that come refresher sessions.
+Each session has seven steps, sized to take about seven minutes in all: settle
+(about 0:30), read (1:00), understand (1:45), check (0:45), recall (1:15),
+order (0:45), and carry (1:00). The app shows no clock; a quiet step bar shows
+where you are. Each passage comes back on day 1, day 3, and day 7, and recall
+gets harder each time: three choices, then five, then typing the word. After
+that come refresher sessions.
 
 ## The seven passages
 
@@ -24,7 +26,7 @@ then five, then typing the word. After that come refresher sessions.
 
 ```
 app/                  the deployable app (static files, no build step needed to serve)
-  index.html          page shell, manifest and icon links
+  index.html          page shell, with links to the manifest and icons
   app.js              sessions, spaced review, offline storage of progress
   app.css             styles (light and dark)
   sw.js               offline cache
@@ -36,7 +38,7 @@ content/
   review.json         optional: review decisions by item id, attached at build
 review/template.html  the quiz review page (review.html is generated)
 tools/
-  usfm.py             extracts passages, poetry lines and footnotes from BSB USFM
+  usfm.py             extracts passages, poetry lines, and footnotes from BSB USFM
   ref.py              looks up any BSB verse, used to check cross-references
   words.py            pulls word-level data (STEPBible TAGNT/TAHOT) for the passages
   build.py            merges text and sessions, validates every quiz item against the text
@@ -48,7 +50,7 @@ tools/
 ## Common tasks
 
 Rebuild after editing `content/sessions.json`. The build fails if any blank,
-ordering phrase or line to carry doesn't match the BSB text, or if a wrong
+ordering phrase, or line to carry doesn't match the BSB text, or if a wrong
 choice would also fit the verse.
 
 ```bash

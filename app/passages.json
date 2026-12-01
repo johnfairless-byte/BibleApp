@@ -87,11 +87,16 @@
     {
      "id": "lords-prayer/note/1",
      "phrase": "Our Father in heaven",
-     "text": "“Our,” not “my”: the prayer is plural from its first word, so even prayed alone it is prayed with others. Jesus’ own prayer, “Abba, Father” (Mark 14:36), shows how close this address is. Scripture also uses a mother’s love for God: “As a mother comforts her son, so will I comfort you” (Isaiah 66:13).",
+     "text": "“Our,” not “my”: the prayer is plural from its first word, so even prayed alone it is prayed with others. Jesus’ own prayer, “Abba, Father” (Mark 14:36), shows how close this address to a parent is. Scripture also uses a mother’s love for God: “As a mother comforts her son, so will I comfort you” (Isaiah 66:13).",
      "sources": [
       "Mark 14:36",
       "Isaiah 66:13"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01",
+      "note": "Reviewer's rewrite applied verbatim."
+     }
     },
     {
      "id": "lords-prayer/note/2",
@@ -99,13 +104,21 @@
      "text": "In Greek this is a request, not a statement: may Your name be treated as holy. Ezekiel pictures God showing “the holiness of My great name” to the nations (Ezekiel 36:23). The prayer starts with God’s honor before our needs.",
      "sources": [
       "Ezekiel 36:23"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "lords-prayer/note/3",
      "phrase": "Your kingdom come, Your will be done",
      "text": "Two short requests with one horizon: “on earth as it is in heaven.” The prayer asks for God’s ways to be lived here, among people and in the world, not only hoped for later.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "lords-prayer/note/4",
@@ -113,7 +126,11 @@
      "text": "The word translated “daily,” epiousios, is almost unknown outside this prayer, and its meaning is debated: bread for today, the bread we need, or bread for tomorrow. It recalls the manna, when people gathered “enough for that day” (Exodus 16:4).",
      "sources": [
       "Exodus 16:4"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "lords-prayer/note/5",
@@ -122,7 +139,11 @@
      "sources": [
       "Luke 11:4",
       "Matthew 6:14–15"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "lords-prayer/note/6",
@@ -132,7 +153,11 @@
      "sources": [
       "1 Chronicles 29:11",
       "BSB footnote on Matthew 6:13"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "check": [
@@ -223,22 +248,38 @@
     {
      "id": "lords-prayer/carry/1",
      "line": "Give us this day our daily bread",
-     "question": "What is enough for today, and can I leave tomorrow for tomorrow?"
+     "question": "What is enough for today, and can I leave tomorrow for tomorrow?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "lords-prayer/carry/2",
      "line": "as we also have forgiven our debtors",
-     "question": "Is there a debt, large or small, I could release today?"
+     "question": "Is there a debt, large or small, I could release today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "lords-prayer/carry/3",
      "line": "Your will be done, on earth as it is in heaven",
-     "question": "Where could I help heaven’s ways be lived on earth today?"
+     "question": "Where could I help heaven’s ways be lived on earth today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "lords-prayer/carry/4",
      "line": "hallowed be Your name",
-     "question": "Where might I notice something holy in an ordinary hour?"
+     "question": "Where might I notice something holy in an ordinary hour?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ]
   },
@@ -377,21 +418,34 @@
      "text": "“LORD” in capitals stands for God’s personal name in Hebrew, which many Jewish and Christian readers do not say aloud out of reverence. Ezekiel pictures God as the shepherd who tends the flock when human leaders fail: “I will tend My flock” (Ezekiel 34:15).",
      "sources": [
       "Ezekiel 34:15"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "psalm-23/note/2",
      "phrase": "He restores my soul",
      "text": "“Soul” translates nephesh, a word for the whole living self, breath and life, not only an inner spirit. The line can be heard as: He brings me back to life.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "psalm-23/note/3",
      "phrase": "the valley of the shadow of death",
-     "text": "One Hebrew word, tsalmavet, lies behind “the shadow of death”; it can also mean “deep darkness,” as the BSB footnote says. The psalm does not promise a way around the valley, but company in it: “for You are with me.”",
+     "text": "One Hebrew word, tsalmavet, lies behind “the shadow of death”; it can also mean “deep darkness,” as the BSB footnote says. The psalm does not promise a way around the valley, but company in and through it: “for You are with me.”",
      "sources": [
       "BSB footnote on Psalm 23:4"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01",
+      "note": "Reviewer's rewrite applied verbatim."
+     }
     },
     {
      "id": "psalm-23/note/4",
@@ -399,22 +453,35 @@
      "text": "The scene moves from pasture to a host’s table. Oil on the head and a full cup were signs of honored welcome (compare Luke 7:46). Trouble is not removed; the guest is honored in the middle of it.",
      "sources": [
       "Luke 7:46"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "psalm-23/note/5",
      "phrase": "goodness and mercy will follow me",
      "text": "“Follow” is stronger in Hebrew: the verb means to pursue, a word often used of enemies giving chase. Here it is goodness and hesed, God’s faithful, covenant love, that chase the psalmist down.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "psalm-23/note/6",
      "phrase": "I will dwell in the house of the LORD forever",
      "kind": "care",
-     "text": "As the Hebrew is vowelled, the verb reads “I will return”; ancient translators read “I will dwell.” “Forever” is literally “for a length of days” (BSB footnote). This psalm is often read at funerals, so for anyone grieving, the valley line may land with weight.",
+     "text": "As the Hebrew is marked, the verb reads “I will return”; ancient translators read “I will dwell.” “Forever” is literally “for a length of days” (BSB footnote). This psalm is often read at funerals, so for anyone grieving, the valley line may land with weight.",
      "sources": [
       "BSB footnote on Psalm 23:6"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01",
+      "note": "Reviewer's rewrite applied verbatim."
+     }
     }
    ],
    "check": [
@@ -427,7 +494,11 @@
       "watch over"
      ],
      "answer": 0,
-     "explain": "It is a chasing word. Goodness and faithful love pursue the psalmist."
+     "explain": "It is a chasing word. Goodness and faithful love pursue the psalmist.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "psalm-23/check/2",
@@ -438,7 +509,11 @@
       "That it will be short"
      ],
      "answer": 0,
-     "explain": "The valley is not avoided. God is present in it."
+     "explain": "The valley is not avoided. God is present in it.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "cloze": [
@@ -449,7 +524,11 @@
      "distractors": [
       "keeper",
       "light"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "psalm-23/cloze/2",
@@ -458,7 +537,11 @@
      "distractors": [
       "strength",
       "hope"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "psalm-23/cloze/3",
@@ -467,7 +550,11 @@
      "distractors": [
       "foe",
       "harm"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "psalm-23/cloze/4",
@@ -476,7 +563,11 @@
      "distractors": [
       "wine",
       "water"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "psalm-23/cloze/5",
@@ -485,7 +576,11 @@
      "distractors": [
       "peace",
       "glory"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "order": {
@@ -505,22 +600,38 @@
     {
      "id": "psalm-23/carry/1",
      "line": "I shall not want",
-     "question": "What do I already have enough of today?"
+     "question": "What do I already have enough of today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "psalm-23/carry/2",
      "line": "He leads me beside quiet waters",
-     "question": "Where could I find five quiet minutes later today?"
+     "question": "Where could I find five quiet minutes later today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "psalm-23/carry/3",
      "line": "for You are with me",
-     "question": "Who could I keep company in a hard place this week?"
+     "question": "Who could I keep company in a hard place this week?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "psalm-23/carry/4",
      "line": "my cup overflows",
-     "question": "What has overflowed for me lately that I haven’t noticed?"
+     "question": "What has overflowed for me lately that I haven’t noticed?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ]
   },
@@ -531,7 +642,7 @@
    "ref": "Matthew 5:3–10",
    "leadIn": null,
    "superscription": null,
-   "settle": "Jesus went up the mountain, sat down and began to teach (Matthew 5:1–2). These blessings open the Sermon on the Mount. Luke has a shorter set, spoken directly: “Blessed are you who are poor” (Luke 6:20).",
+   "settle": "Jesus went up the mountain, sat down, and began to teach (Matthew 5:1–2). These blessings open the Sermon on the Mount. Luke has a shorter set, spoken directly: “Blessed are you who are poor” (Luke 6:20).",
    "verses": [
     {
      "v": 3,
@@ -655,13 +766,21 @@
      "text": "“Blessed” (makarioi) announces a state, not a reward to be earned: these people are already in a good place with God. Luke names the poor plainly (Luke 6:20); Matthew’s “in spirit” widens the circle to all who know their need, without canceling Luke’s.",
      "sources": [
       "Luke 6:20"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "beatitudes/note/2",
      "phrase": "Blessed are those who mourn",
      "text": "This blessing does not tell mourners to cheer up. It promises that they will be comforted, and it names grief as a place where God is near.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "beatitudes/note/3",
@@ -670,19 +789,31 @@
      "sources": [
       "BSB footnote on Matthew 5:5",
       "Psalm 37:11"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "beatitudes/note/4",
      "phrase": "hunger and thirst for righteousness",
      "text": "The Greek word for righteousness also carries the sense of justice, of things being put right. To hunger for it is to want the world, and ourselves, set right as badly as we want food and water.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "beatitudes/note/5",
      "phrase": "Blessed are the peacemakers",
      "text": "Not peacekeepers who avoid conflict, but peacemakers who do the work of reconciliation. “Sons of God” translates a Greek plural that is often rendered “children of God,” and the promise is for all who make peace.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "beatitudes/note/6",
@@ -692,7 +823,11 @@
      "sources": [
       "Matthew 5:44",
       "Matthew 5:11–12"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "check": [
@@ -705,7 +840,11 @@
       "“The humble of heart”"
      ],
      "answer": 0,
-     "explain": "Luke 6:20: “Blessed are you who are poor, for yours is the kingdom of God.”"
+     "explain": "Luke 6:20: “Blessed are you who are poor, for yours is the kingdom of God.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "beatitudes/check/2",
@@ -716,7 +855,11 @@
       "A wish for good luck"
      ],
      "answer": 0,
-     "explain": "The beatitudes describe God’s favor toward people the world overlooks."
+     "explain": "The beatitudes describe God’s favor toward people the world overlooks.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "cloze": [
@@ -727,7 +870,11 @@
      "distractors": [
       "wait",
       "pray"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "beatitudes/cloze/2",
@@ -736,7 +883,11 @@
      "distractors": [
       "kingdom",
       "heavens"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "beatitudes/cloze/3",
@@ -745,7 +896,11 @@
      "distractors": [
       "favor",
       "grace"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "beatitudes/cloze/4",
@@ -754,7 +909,11 @@
      "distractors": [
       "light",
       "glory"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "beatitudes/cloze/5",
@@ -763,7 +922,11 @@
      "distractors": [
       "faithful",
       "humble"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "order": {
@@ -783,22 +946,38 @@
     {
      "id": "beatitudes/carry/1",
      "line": "Blessed are those who mourn",
-     "question": "Who do I know who is grieving, and how could I be near them?"
+     "question": "Who do I know who is grieving, and how could I be near them?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "beatitudes/carry/2",
      "line": "Blessed are the merciful",
-     "question": "Where could I choose mercy over being right today?"
+     "question": "Where could I choose mercy over being right today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "beatitudes/carry/3",
      "line": "Blessed are the peacemakers",
-     "question": "Is there one small piece of peace I could make today?"
+     "question": "Is there one small piece of peace I could make today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "beatitudes/carry/4",
      "line": "hunger and thirst for righteousness",
-     "question": "What injustice, near or far, do I most want set right?"
+     "question": "What injustice, near or far, do I most want set right?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ]
   },
@@ -859,7 +1038,11 @@
      "id": "priestly-blessing/note/1",
      "phrase": "May the LORD bless you",
      "text": "In Hebrew, “you” is singular throughout, though the blessing is spoken over the whole people. Each person is blessed individually, within the community.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "priestly-blessing/note/2",
@@ -867,7 +1050,11 @@
      "text": "“Keep” is a guarding word: a watchman keeping a city, a shepherd keeping a flock. The same verb runs through Psalm 121: “The LORD is your keeper” (Psalm 121:5).",
      "sources": [
       "Psalm 121:5"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "priestly-blessing/note/3",
@@ -875,7 +1062,11 @@
      "text": "A shining face is a face turned toward you in favor, like a smile. Israel’s psalms pray for it: “cause Your face to shine upon us” (Psalm 80:3).",
      "sources": [
       "Psalm 80:3"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "priestly-blessing/note/4",
@@ -883,13 +1074,21 @@
      "text": "Grace is kindness that is given, not earned. God describes God’s own self the same way: “compassionate and gracious” (Exodus 34:6).",
      "sources": [
       "Exodus 34:6"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "priestly-blessing/note/5",
      "phrase": "lift up His countenance toward you and give you peace",
      "text": "“Countenance” is again “face”: God turns toward you. “Peace” is shalom, which means more than quiet: wholeness, health, everything being as it should be.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "priestly-blessing/note/6",
@@ -898,7 +1097,11 @@
      "text": "The next verse says the blessing puts God’s name on the people (Numbers 6:27). This blessing belongs first to Israel and is still spoken in Jewish worship. Christians who use it are borrowing a gift, not replacing its first owners.",
      "sources": [
       "Numbers 6:27"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "check": [
@@ -911,7 +1114,11 @@
       "hand"
      ],
      "answer": 0,
-     "explain": "Verses 25 and 26 both speak of God’s face turned toward you."
+     "explain": "Verses 25 and 26 both speak of God’s face turned toward you.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "priestly-blessing/check/2",
@@ -922,7 +1129,11 @@
       "only the end of a war"
      ],
      "answer": 0,
-     "explain": "Shalom is peace in the fullest sense: well-being for the whole person and community."
+     "explain": "Shalom is peace in the fullest sense: well-being for the whole person and community.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "cloze": [
@@ -933,7 +1144,11 @@
      "distractors": [
       "guide",
       "hold"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "priestly-blessing/cloze/2",
@@ -942,7 +1157,11 @@
      "distractors": [
       "light",
       "love"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "priestly-blessing/cloze/3",
@@ -951,7 +1170,11 @@
      "distractors": [
       "faithful",
       "merciful"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "priestly-blessing/cloze/4",
@@ -960,7 +1183,11 @@
      "distractors": [
       "banner",
       "hand"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "priestly-blessing/cloze/5",
@@ -969,7 +1196,11 @@
      "distractors": [
       "rest",
       "life"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "order": {
@@ -987,17 +1218,29 @@
     {
      "id": "priestly-blessing/carry/1",
      "line": "May the LORD bless you and keep you",
-     "question": "Who could I quietly bless today, in words or in kindness?"
+     "question": "Who could I quietly bless today, in words or in kindness?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "priestly-blessing/carry/2",
      "line": "cause His face to shine upon you",
-     "question": "Who might need to see a kind face from me today?"
+     "question": "Who might need to see a kind face from me today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "priestly-blessing/carry/3",
      "line": "and give you peace",
-     "question": "What would wholeness look like in one corner of my life?"
+     "question": "What would wholeness look like in one corner of my life?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ]
   },
@@ -1082,19 +1325,31 @@
      "id": "micah-6/note/1",
      "phrase": "With what shall I come before the LORD",
      "text": "The questions escalate: year-old calves, then thousands of rams, then rivers of oil. The speaker tries to reach God by giving more and more.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "micah-6/note/2",
      "phrase": "Shall I present my firstborn",
      "text": "The questions reach the unthinkable: offering a child. The excess is the point. No gift could buy what God asks, and the answer that follows is simpler and harder.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "micah-6/note/3",
      "phrase": "He has shown you, O man",
      "text": "“O man” is adam, the word for a human being of any sex; it can be translated “O mortal” or “O humankind.” And the answer is not new or secret: it has already been shown.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "micah-6/note/4",
@@ -1102,7 +1357,11 @@
      "text": "Justice is mishpat: fair dealing, right judgment, and protection for people with no one to speak for them. Amos wants it to “roll on like a river” (Amos 5:24).",
      "sources": [
       "Amos 5:24"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "micah-6/note/5",
@@ -1110,16 +1369,25 @@
      "text": "“Mercy” is hesed, the steadfast, loyal love God shows to the covenant people. Micah asks us not only to do it but to love it. Hosea says the same: “I desire mercy, not sacrifice” (Hosea 6:6).",
      "sources": [
       "Hosea 6:6"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "micah-6/note/6",
      "phrase": "and to walk humbly with your God",
      "kind": "care",
-     "text": "“Humbly” translates a rare word meaning modestly or attentively. This verse is sometimes read as Christian ethics set against Jewish ritual, which misreads it. Micah is Israel’s own prophet, and the Torah already asks the same (Deuteronomy 10:12). The prophets challenge worship without justice, not worship itself.",
+     "text": "“Humbly” translates a rare word meaning modestly or attentively. The Torah (Jewish scripture) already asks the same (Deuteronomy 10:12). The prophets challenge worship without justice, not worship itself.",
      "sources": [
       "Deuteronomy 10:12"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01",
+      "note": "Reviewer's rewrite applied verbatim."
+     }
     }
    ],
    "check": [
@@ -1132,7 +1400,11 @@
       "Sacrifice, obey, worship"
      ],
      "answer": 0,
-     "explain": "Justice, loyal love, and a humble walk with God."
+     "explain": "Justice, loyal love, and a humble walk with God.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "micah-6/check/2",
@@ -1143,7 +1415,11 @@
       "a priest"
      ],
      "answer": 0,
-     "explain": "Adam is the ordinary word for a human being. The question is put to everyone."
+     "explain": "Adam is the ordinary word for a human being. The question is put to everyone.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "cloze": [
@@ -1154,7 +1430,11 @@
      "distractors": [
       "prayers",
       "songs"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "micah-6/cloze/2",
@@ -1163,7 +1443,11 @@
      "distractors": [
       "silver",
       "flock"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "micah-6/cloze/3",
@@ -1172,7 +1456,11 @@
      "distractors": [
       "holy",
       "true"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "micah-6/cloze/4",
@@ -1181,7 +1469,11 @@
      "distractors": [
       "wisely",
       "boldly"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "micah-6/cloze/5",
@@ -1190,7 +1482,11 @@
      "distractors": [
       "gladly",
       "daily"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "order": {
@@ -1204,23 +1500,39 @@
      "to act justly",
      "to love mercy",
      "to walk humbly with your God"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-01"
+    }
    },
    "carry": [
     {
      "id": "micah-6/carry/1",
      "line": "to act justly",
-     "question": "What is one fair thing I can do today, especially for someone with less power?"
+     "question": "What is one fair thing I can do today, especially for someone with less power?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "micah-6/carry/2",
      "line": "to love mercy",
-     "question": "Who needs my loyalty and kindness, not my judgment?"
+     "question": "Who needs my loyalty and kindness, not my judgment?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "micah-6/carry/3",
      "line": "to walk humbly with your God",
-     "question": "What would it mean to walk at God’s pace today?"
+     "question": "What would it mean to walk at God’s pace today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ]
   },
@@ -1289,7 +1601,11 @@
      "id": "love-is-patient/note/1",
      "phrase": "Love is patient, love is kind",
      "text": "In Greek these are verbs: love waits patiently, love acts kindly. Paul describes love by what it does, not by how it feels.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "love-is-patient/note/2",
@@ -1297,34 +1613,54 @@
      "text": "These were the Corinthian church’s own troubles. Its members competed over whose spiritual gifts mattered most. Paul has just promised to show them “the most excellent way” (1 Corinthians 12:31).",
      "sources": [
       "1 Corinthians 12:31"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "love-is-patient/note/3",
      "phrase": "it keeps no account of wrongs",
      "text": "“Keeps account” is a bookkeeper’s word: to count, to reckon. Love does not keep a running ledger of other people’s failures.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "love-is-patient/note/4",
      "phrase": "Love takes no pleasure in evil, but rejoices in the truth",
      "text": "Love is not the same as niceness. It cares about what is true and right, and it is not glad when others go wrong.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "love-is-patient/note/5",
      "phrase": "It bears all things… endures all things",
      "kind": "care",
      "text": "These words describe love’s strength, not a duty to put up with harm. They have sometimes been used to keep people in abusive relationships, which misuses them. Love that “takes no pleasure in evil” does not ask anyone to stay unsafe.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "love-is-patient/note/6",
      "phrase": "Love never fails",
-     "text": "Verse 8 continues: prophecies, tongues and knowledge will pass, but love remains. The chapter ends: “faith, hope, and love; but the greatest of these is love” (1 Corinthians 13:13).",
+     "text": "Verse 8 continues: prophecies, tongues, and knowledge will pass, but love remains. The chapter ends: “faith, hope, and love; but the greatest of these is love” (1 Corinthians 13:13).",
      "sources": [
       "1 Corinthians 13:13"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "check": [
@@ -1337,7 +1673,11 @@
       "Paul’s own family"
      ],
      "answer": 0,
-     "explain": "Paul was writing to a congregation torn by quarrels (1 Corinthians 1:10–11)."
+     "explain": "Paul was writing to a congregation torn by quarrels (1 Corinthians 1:10–11).",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "love-is-patient/check/2",
@@ -1348,7 +1688,11 @@
       "farming"
      ],
      "answer": 0,
-     "explain": "The verb means to count or reckon. Love does not keep a ledger."
+     "explain": "The verb means to count or reckon. Love does not keep a ledger.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "cloze": [
@@ -1359,7 +1703,11 @@
      "distractors": [
       "gentle",
       "wise"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "love-is-patient/cloze/2",
@@ -1368,7 +1716,11 @@
      "distractors": [
       "complain",
       "judge"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "love-is-patient/cloze/3",
@@ -1377,7 +1729,11 @@
      "distractors": [
       "debts",
       "sins"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "love-is-patient/cloze/4",
@@ -1386,7 +1742,11 @@
      "distractors": [
       "light",
       "good"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "love-is-patient/cloze/5",
@@ -1395,7 +1755,11 @@
      "distractors": [
       "ends",
       "tires"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "order": {
@@ -1409,23 +1773,39 @@
      "rejoices in the truth",
      "It bears all things",
      "Love never fails"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-01"
+    }
    },
    "carry": [
     {
      "id": "love-is-patient/carry/1",
      "line": "Love is patient",
-     "question": "Where will my patience be tested today, and how could I wait well?"
+     "question": "Where will my patience be tested today, and how could I wait well?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "love-is-patient/carry/2",
      "line": "it keeps no account of wrongs",
-     "question": "Is there a ledger I have been keeping that I could close?"
+     "question": "Is there a ledger I have been keeping that I could close?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "love-is-patient/carry/3",
      "line": "rejoices in the truth",
-     "question": "Where could I be both truthful and kind today?"
+     "question": "Where could I be both truthful and kind today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ]
   },
@@ -1511,19 +1891,31 @@
      "text": "The opening echoes Genesis 1:1. “Word” is logos: speech, reason, the meaning behind things. In Genesis, God speaks and light begins (Genesis 1:3); John names that creative Word.",
      "sources": [
       "Genesis 1:1–3"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "the-word/note/2",
      "phrase": "the Word was with God, and the Word was God",
      "text": "John holds two things together: the Word is with God, and the Word is God. Christians have reflected on this line for centuries, and it is one of the roots of the doctrine of the Trinity.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "the-word/note/3",
      "phrase": "In Him was life, and that life was the light of men",
      "text": "Life and light come together. The Greek word behind “men” means human beings, all people, not only males.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "the-word/note/4",
@@ -1531,7 +1923,11 @@
      "text": "The verb can mean to overcome or to grasp, as in understand. The BSB footnote gives “comprehended.” Both may be meant: the darkness neither defeats the light nor fully understands it.",
      "sources": [
       "BSB footnote on John 1:5"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "the-word/note/5",
@@ -1540,7 +1936,11 @@
      "sources": [
       "BSB footnote on John 1:14",
       "Exodus 40:34"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "the-word/note/6",
@@ -1550,7 +1950,11 @@
      "sources": [
       "John 1:17",
       "Exodus 34:6"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "check": [
@@ -1563,7 +1967,11 @@
       "Psalms"
      ],
      "answer": 0,
-     "explain": "“In the beginning” is how Genesis 1:1 opens."
+     "explain": "“In the beginning” is how Genesis 1:1 opens.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "the-word/check/2",
@@ -1574,7 +1982,11 @@
       "bought a house"
      ],
      "answer": 0,
-     "explain": "The BSB footnote gives “tabernacled among us,” recalling the tent of meeting in the wilderness."
+     "explain": "The BSB footnote gives “tabernacled among us,” recalling the tent of meeting in the wilderness.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "cloze": [
@@ -1585,7 +1997,11 @@
      "distractors": [
       "Light",
       "Spirit"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "the-word/cloze/2",
@@ -1594,7 +2010,11 @@
      "distractors": [
       "known",
       "given"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "the-word/cloze/3",
@@ -1603,7 +2023,11 @@
      "distractors": [
       "hope",
       "breath"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "the-word/cloze/4",
@@ -1612,7 +2036,11 @@
      "distractors": [
       "seen",
       "hidden"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "the-word/cloze/5",
@@ -1621,7 +2049,11 @@
      "distractors": [
       "light",
       "king"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ],
    "order": {
@@ -1635,23 +2067,39 @@
      "The Light shines in the darkness",
      "The Word became flesh",
      "full of grace and truth"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-01"
+    }
    },
    "carry": [
     {
      "id": "the-word/carry/1",
      "line": "The Light shines in the darkness",
-     "question": "Where have I seen a light that the darkness did not put out?"
+     "question": "Where have I seen a light that the darkness did not put out?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "the-word/carry/2",
      "line": "made His dwelling among us",
-     "question": "Where might God be close in the ordinary places of my day?"
+     "question": "Where might God be close in the ordinary places of my day?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     },
     {
      "id": "the-word/carry/3",
      "line": "full of grace and truth",
-     "question": "Could I offer grace and truth together in one conversation today?"
+     "question": "Could I offer grace and truth together in one conversation today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
     }
    ]
   }

@@ -1,17 +1,16 @@
 'use strict';
 (() => {
 const STAGES = [
-  {k: 'settle', n: 'Settle',     s: 30,  sub: 'Arrive and breathe'},
-  {k: 'read',   n: 'Read',       s: 60,  sub: 'The whole passage, slowly'},
-  {k: 'learn',  n: 'Understand', s: 105, sub: 'Six phrases, six notes'},
-  {k: 'check',  n: 'Check',      s: 45,  sub: 'Two quick questions'},
-  {k: 'recall', n: 'Recall',     s: 75,  sub: 'Fill the missing word'},
-  {k: 'order',  n: 'Order',      s: 45,  sub: 'Rebuild the passage'},
-  {k: 'carry',  n: 'Carry',      s: 60,  sub: 'One line for today'}
+  {k: 'settle', n: 'Settle',     sub: 'Arrive and breathe'},
+  {k: 'read',   n: 'Read',       sub: 'The whole passage, slowly'},
+  {k: 'learn',  n: 'Understand', sub: 'Six phrases, six notes'},
+  {k: 'check',  n: 'Check',      sub: 'Two quick questions'},
+  {k: 'recall', n: 'Recall',     sub: 'Fill the missing word'},
+  {k: 'order',  n: 'Order',      sub: 'Rebuild the passage'},
+  {k: 'carry',  n: 'Carry',      sub: 'One line for today'}
 ];
-const TOTAL = STAGES.reduce((a, x) => a + x.s, 0);
 const STORE = 'sevenminutes.v1';
-// Days until the next session after the 1st, 2nd, 3rd and later sessions: day 1, day 3, day 7, then refreshers.
+// Days until the next session after the 1st, 2nd, 3rd, and later sessions: day 1, day 3, day 7, then refreshers.
 const INTERVALS = [2, 4, 21, 60];
 const LABELS = ['First reading', 'Day 3 review', 'Day 7 review', 'Refresher'];
 const RECALL_MODE = ['Choose the missing word', 'Choose from five', 'Type the missing word'];
@@ -20,7 +19,7 @@ let DATA = null, P = {};
 let store = load();
 let s = store.active || null;
 let view = 'home';
-let tick = null, installEvt = null, confirmReset = false;
+let installEvt = null, confirmReset = false;
 
 function load() {
   try { return JSON.parse(localStorage.getItem(STORE)) || {progress: {}}; } catch (e) { return {progress: {}}; }
@@ -60,20 +59,12 @@ function pickToday() {
   return due[0] || DATA.passages.find(p => !count(p.id)) || null;
 }
 
-function fmt(sec) { sec = Math.max(0, Math.round(sec)); return Math.floor(sec / 60) + ':' + String(sec % 60).padStart(2, '0'); }
-function stageStart(i) { return STAGES.slice(0, i).reduce((a, x) => a + x.s, 0); }
-function dial(el, stage) {
-  const R = 42, C = 2 * Math.PI * R, gap = 1.8;
-  let off = 0, h = '';
-  STAGES.forEach((x, i) => {
-    const len = x.s / TOTAL * C, f = Math.min(1, Math.max(0, (el - stageStart(i)) / x.s));
-    h += `<circle cx="50" cy="50" r="${R}" fill="none" stroke="var(--line)" stroke-width="9" stroke-dasharray="${len - gap} ${C}" stroke-dashoffset="${-off}"/>`;
-    if (f > 0) h += `<circle cx="50" cy="50" r="${R}" fill="none" stroke="${i === stage ? 'var(--gold)' : 'var(--lap)'}" stroke-width="9" stroke-dasharray="${Math.max(0, (len - gap) * f)} ${C}" stroke-dashoffset="${-off}"/>`;
-    off += len;
-  });
-  return `<div class="dial"><svg viewBox="0 0 100 100" aria-hidden="true">${h}</svg><div class="t" aria-label="${fmt(TOTAL - el)} left">${fmt(TOTAL - el)}</div></div>`;
+// Where the learner is in the session. It moves only when they move on; there is no clock.
+function steps(current) {
+  const n = Math.min(current + 1, STAGES.length);
+  return `<ol class="steps" aria-label="Step ${n} of ${STAGES.length}">${STAGES.map((x, i) =>
+    `<li class="${i < current ? 'done' : i === current ? 'now' : ''}"></li>`).join('')}</ol>`;
 }
-function due() { return s && s.stage < STAGES.length && s.el >= stageStart(s.stage) + STAGES[s.stage].s; }
 
 function textHTML(p) {
   let h = '', prev = null;
@@ -105,17 +96,18 @@ function homeView() {
   let card;
   if (resumable) {
     const p = P[s.pid];
-    card = `<div class="today-top">${dial(s.el, s.stage)}<div><div class="kicker">${label(s.n)} · paused at ${STAGES[s.stage].n}</div><h1 class="ptitle">${esc(p.title)}</h1><div class="pref">${esc(p.ref)}</div></div></div>
-      <button class="btn wide" data-a="resume">Resume · ${fmt(TOTAL - s.el)} left</button>`;
+    card = `<div><div class="kicker">${label(s.n)} · stopped at ${STAGES[s.stage].n}</div><h1 class="ptitle">${esc(p.title)}</h1><div class="pref">${esc(p.ref)}</div></div>
+      ${steps(s.stage)}
+      <button class="btn wide" data-a="resume">Pick up where you left off</button>`;
   } else if (doneToday) {
     const p = P[store.today.pid];
     card = `<div><div class="kicker">Done for today</div><h1 class="ptitle">${esc(p.title)}</h1><div class="pref">${esc(p.ref)}</div></div>
       <div class="carryline"><q>${esc(store.today.line)}</q><p>${esc(store.today.question)}</p></div>` +
       (pick ? `<button class="ghost" data-a="start" data-p="${pick.id}">Another session: ${esc(pick.title)}</button>` : '');
   } else if (pick) {
-    card = `<div class="today-top">${dial(0, -1)}<div><div class="kicker">${label(count(pick.id))} · 7 minutes</div><h1 class="ptitle">${esc(pick.title)}</h1><div class="pref">${esc(pick.ref)}</div></div></div>
+    card = `<div><div class="kicker">${label(count(pick.id))} · about 7 minutes</div><h1 class="ptitle">${esc(pick.title)}</h1><div class="pref">${esc(pick.ref)}</div></div>
       <p class="preview">${preview(pick)}</p>
-      <button class="btn wide" data-a="start" data-p="${pick.id}">Begin · 7 min</button>`;
+      <button class="btn wide" data-a="start" data-p="${pick.id}">Begin</button>`;
   } else {
     const next = DATA.passages.map(p => nextDue(p.id)).filter(Boolean).sort()[0];
     card = `<div><div class="kicker">All caught up</div><h1 class="ptitle">Nothing due today</h1><div class="pref">Next review ${next ? when(next) : 'soon'}. Any passage below can be practiced anytime.</div></div>`;
@@ -137,7 +129,7 @@ function homeView() {
     <section class="today">${card}</section>
     ${install}
     <h2>Seven passages</h2><ul class="track">${rows}</ul>
-    <p class="foot-note">Each passage is practiced on day 1, day 3 and day 7, with harder recall each time. Progress stays on this device.</p>`;
+    <p class="foot-note">Each passage is practiced on day 1, day 3, and day 7, with harder recall each time. Progress stays on this device.</p>`;
 }
 
 function aboutView() {
@@ -162,17 +154,17 @@ function begin(pid) {
     const others = shuffle(answers.filter((a, j) => j !== i && a !== c.answer && !c.distractors.includes(a))).slice(0, 2);
     return shuffle([c.answer, ...c.distractors, ...others]);
   });
-  s = {pid, n, date: today(), stage: 0, el: 0, run: true, card: 0, ck: 0, ckPick: null, ckOk: 0,
+  s = {pid, n, date: today(), stage: 0, card: 0, ck: 0, ckPick: null, ckOk: 0,
        cl: 0, clOk: 0, clTries: 0, opts, ord: [], ordMiss: 0, shuffled: shuffle(p.order.phrases.map((_, i) => i)), pick: -1};
-  view = 'session'; startClock(); save(); render();
+  view = 'session'; save(); render();
 }
 function header() {
   const x = STAGES[s.stage];
-  return `<div class="top">${dial(s.el, s.stage)}<div><div class="stage-sub">Step ${s.stage + 1} of 7 · ${x.sub}</div><div class="stage-name">${x.n}</div></div></div>`;
+  return `${steps(s.stage)}<div class="top"><div><div class="stage-sub">Step ${s.stage + 1} of 7 · ${x.sub}</div><div class="stage-name">${x.n}</div></div></div>`;
 }
 function foot(label, canNext = true, action = 'next') {
-  return `<div class="foot"><button class="ghost" data-a="pause">${s.run ? 'Pause' : 'Resume'}</button>` +
-    (canNext ? `<button class="btn${due() ? ' due' : ''}" data-a="${action}">${label || 'Next'}</button>` : '') + '</div>';
+  return `<div class="foot"><span></span>` +
+    (canNext ? `<button class="btn" data-a="${action}">${label || 'Next'}</button>` : '') + '</div>';
 }
 function sessionView() {
   const p = P[s.pid], k = STAGES[s.stage].k;
@@ -183,7 +175,7 @@ function sessionView() {
     const note = p.notes[s.card], care = note.kind === 'care';
     b = `<div class="card${care ? ' care' : ''}">${care ? '<p class="tag">Reading with care</p>' : ''}<p class="ph">${esc(note.phrase)}</p><p>${esc(note.text)}</p>${note.sources && note.sources.length ? `<p class="src">${note.sources.map(esc).join(' · ')}</p>` : ''}</div>
       <div class="dots">${p.notes.map((_, i) => `<i class="${i === s.card ? 'on' : ''}"></i>`).join('')}</div>
-      <div class="foot"><button class="ghost" data-a="prev" ${s.card ? '' : 'disabled'}>Back</button><button class="btn${due() ? ' due' : ''}" data-a="${s.card < p.notes.length - 1 ? 'card' : 'next'}">${s.card < p.notes.length - 1 ? 'Next phrase' : 'Continue'}</button></div>`;
+      <div class="foot"><button class="ghost" data-a="prev" ${s.card ? '' : 'disabled'}>Back</button><button class="btn" data-a="${s.card < p.notes.length - 1 ? 'card' : 'next'}">${s.card < p.notes.length - 1 ? 'Next phrase' : 'Continue'}</button></div>`;
   }
   if (k === 'check') {
     const c = p.check[s.ck];
@@ -227,7 +219,7 @@ function sessionView() {
 function doneView() {
   const r = store.lastResult, p = P[r.pid];
   const nd = nextDue(p.id);
-  return `<div class="top">${dial(TOTAL, -1)}<div><div class="stage-sub">${label(r.n)} complete · ${fmt(r.el)}</div><div class="stage-name">${esc(p.title)}</div></div></div>
+  return `${steps(STAGES.length)}<div class="top"><div><div class="stage-sub">${label(r.n)} complete</div><div class="stage-name">${esc(p.title)}</div></div></div>
   <div class="body done"><div class="big">${r.clOk}/${p.cloze.length}</div><div class="score">words recalled first try · ${r.ckOk}/${p.check.length} questions${r.ordMiss ? ` · ${r.ordMiss} ordering slip${r.ordMiss > 1 ? 's' : ''}` : ' · order perfect'}</div>
   <div class="takeaway">“${esc(r.line)}”</div><p class="hint">Your line for today.${nd ? ` Next session with this passage ${when(nd)}.` : ''}</p>
   <div class="foot" style="justify-content:center"><button class="btn" data-a="home">Done</button></div></div>`;
@@ -242,16 +234,6 @@ function render() {
   if (inp) inp.focus({preventScroll: true});
 }
 function advance() { s.stage++; s.card = 0; save(); render(); window.scrollTo(0, 0); }
-function startClock() {
-  clearInterval(tick);
-  tick = setInterval(() => {
-    if (!s || !s.run || view !== 'session') return;
-    s.el = Math.min(s.el + 1, TOTAL + 900);
-    const d = $('.dial'); if (d) d.outerHTML = dial(s.el, s.stage);
-    const n = $('.foot .btn'); if (n) n.classList.toggle('due', due());
-    if (s.el % 5 === 0) save();
-  }, 1000);
-}
 function finish() {
   const p = P[s.pid], t = today();
   const pr = store.progress[s.pid] || {done: []};
@@ -259,8 +241,8 @@ function finish() {
   store.progress[s.pid] = pr;
   const c = p.carry[s.pick];
   store.today = {date: t, pid: s.pid, line: c.line, question: c.question};
-  store.lastResult = {pid: s.pid, n: s.n, el: s.el, clOk: s.clOk, ckOk: s.ckOk, ordMiss: s.ordMiss, line: c.line};
-  s = null; clearInterval(tick); view = 'done'; save(); render();
+  store.lastResult = {pid: s.pid, n: s.n, clOk: s.clOk, ckOk: s.ckOk, ordMiss: s.ordMiss, line: c.line};
+  s = null; view = 'done'; save(); render();
 }
 function shake(el) { el.classList.remove('bad'); void el.offsetWidth; el.classList.add('bad'); }
 const clean = w => w.toLowerCase().replace(/[^a-z]/g, '');
@@ -270,7 +252,7 @@ document.addEventListener('click', e => {
   if (!t || !DATA) return;
   const a = t.dataset.a;
   if (a === 'start') { begin(t.dataset.p); return; }
-  if (a === 'resume') { view = 'session'; s.run = true; startClock(); save(); render(); return; }
+  if (a === 'resume') { view = 'session'; render(); return; }
   if (a === 'home') { view = 'home'; confirmReset = false; render(); return; }
   if (a === 'about') { view = 'about'; render(); return; }
   if (a === 'reset') { confirmReset = true; render(); return; }
@@ -279,7 +261,6 @@ document.addEventListener('click', e => {
   if (a === 'install' && installEvt) { installEvt.prompt(); installEvt.userChoice.finally(() => { installEvt = null; render(); }); return; }
   if (!s) return;
   const p = P[s.pid];
-  if (a === 'pause') { s.run = !s.run; t.textContent = s.run ? 'Pause' : 'Resume'; save(); return; }
   if (a === 'next') {
     if (STAGES[s.stage].k === 'recall' && s.cl < p.cloze.length) { s.cl++; s.clTries = 0; save(); render(); return; }
     if (STAGES[s.stage].k === 'order' && s.ord.length < p.order.phrases.length) { s.ordMiss += p.order.phrases.length - s.ord.length; s.ord = p.order.phrases.map((_, i) => i); save(); render(); return; }
@@ -318,10 +299,6 @@ document.addEventListener('submit', e => {
     if (first) { const v = inp.value; render(); const n = $('#cloze-in'); n.value = v; shake(n); } else shake(inp);
   }
 });
-// If the learner's number is called, pause and keep their place.
-document.addEventListener('visibilitychange', () => {
-  if (document.hidden && s && s.run) { s.run = false; save(); if (view === 'session') render(); }
-});
 window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; if (view === 'home') render(); });
 
 if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
@@ -330,7 +307,6 @@ if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
 fetch('passages.json').then(r => r.json()).then(d => {
   DATA = d; d.passages.forEach(p => { P[p.id] = p; });
   if (s && (!P[s.pid] || s.date !== today())) s = null;
-  if (s) s.run = false;
   render();
 }).catch(() => { $('#app').innerHTML = '<p class="loading">Couldn’t load the passages. Check your connection and reopen the app.</p>'; });
 })();
