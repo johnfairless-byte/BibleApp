@@ -45,11 +45,11 @@ aside{background:var(--lapsoft);border-radius:14pt;padding:16pt 15pt 14pt;align-
 .then{font-size:10.5pt;margin:10pt 0 0;border-top:1pt solid #c9d2f3;padding-top:9pt}
 footer{display:grid;gap:2pt;border-top:1pt solid var(--line);padding-top:9pt;font-size:9.5pt;color:var(--mute)}
 footer b{color:var(--ink);font-weight:600}
-.plist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat(7,auto);column-gap:12pt;border-top:.75pt solid var(--line)}
-.plist li{display:grid;grid-template-columns:.2in 1fr;gap:3pt;align-items:baseline;padding:3.2pt 0;border-bottom:.75pt solid var(--line)}
+.plist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat(var(--rows,7),auto);column-gap:12pt;border-top:.75pt solid var(--line)}
+.plist li{display:grid;grid-template-columns:.2in 1fr;gap:3pt;align-items:baseline;padding:1.7pt 0;border-bottom:.75pt solid var(--line)}
 .plist .n{font:600 9.5pt Figtree;color:var(--gold)}
-.plist .t{display:block;font:500 11.5pt/1.15 "EB Garamond",serif;white-space:nowrap}
-.plist .r{display:block;font-size:9pt;color:var(--mute)}
+.plist .t{display:block;font:500 11pt/1.1 "EB Garamond",serif;white-space:nowrap}
+.plist .r{display:block;font-size:8.5pt;line-height:1.2;color:var(--mute)}
 </style>
 </head>
 <body>
@@ -77,23 +77,8 @@ footer b{color:var(--ink);font-weight:600}
         <p class="note">Each passage comes back on day 1, day 3, and day 7, a little harder each time, so it stays with you.</p>
       </section>
       <section>
-        <h2>Fourteen passages, one a week</h2>
-        <ol class="plist">
-    <li><span class="n">1</span><span><span class="t">The Lord’s Prayer</span><span class="r">Matthew 6:9–13</span></span></li>
-    <li><span class="n">2</span><span><span class="t">The Shepherd Psalm</span><span class="r">Psalm 23</span></span></li>
-    <li><span class="n">3</span><span><span class="t">The Beatitudes</span><span class="r">Matthew 5:3–10</span></span></li>
-    <li><span class="n">4</span><span><span class="t">The Priestly Blessing</span><span class="r">Numbers 6:24–26</span></span></li>
-    <li><span class="n">5</span><span><span class="t">What the Lord Requires</span><span class="r">Micah 6:6–8</span></span></li>
-    <li><span class="n">6</span><span><span class="t">Love Is Patient</span><span class="r">1 Corinthians 13:4–8</span></span></li>
-    <li><span class="n">7</span><span><span class="t">The Word Became Flesh</span><span class="r">John 1:1–5, 14</span></span></li>
-    <li><span class="n">8</span><span><span class="t">I Lift Up My Eyes</span><span class="r">Psalm 121</span></span></li>
-    <li><span class="n">9</span><span><span class="t">Where You Go, I Will Go</span><span class="r">Ruth 1:16–17</span></span></li>
-    <li><span class="n">10</span><span><span class="t">A Time for Everything</span><span class="r">Ecclesiastes 3:1–8</span></span></li>
-    <li><span class="n">11</span><span><span class="t">Wings Like Eagles</span><span class="r">Isaiah 40:28–31</span></span></li>
-    <li><span class="n">12</span><span><span class="t">Good News to the Poor</span><span class="r">Luke 4:16–21</span></span></li>
-    <li><span class="n">13</span><span><span class="t">Nothing Can Separate Us</span><span class="r">Romans 8:38–39</span></span></li>
-    <li><span class="n">14</span><span><span class="t">The Fruit of the Spirit</span><span class="r">Galatians 5:22–23</span></span></li>
-  </ol>
+        <h2><!--COUNT--> passages, one a week</h2>
+        <ol class="plist"><!--PASSAGES--></ol>
       </section>
     </div>
 

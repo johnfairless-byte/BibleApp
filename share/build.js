@@ -34,9 +34,19 @@ function decodeSlice(img, x0, x1) {
   const soloHit = decodeSlice(solo, 0, solo.width);
   console.log(`biblelearn-qr.png: QR ${soloHit === URL ? 'scans to the app' : 'FAILED: ' + soloHit}`);
   let failed = soloHit !== URL;
+  // The passage list comes from the live app, so the handouts never drift from it.
+  const live = JSON.parse(fs.readFileSync(path.join(DIR, '../app/passages.json'), 'utf8')).passages;
+  const esc = t => String(t).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+  const NUMBER = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve', 'Thirteen', 'Fourteen',
+    'Fifteen', 'Sixteen', 'Seventeen', 'Eighteen', 'Nineteen', 'Twenty', 'Twenty-one', 'Twenty-two', 'Twenty-three', 'Twenty-four', 'Twenty-five',
+    'Twenty-six', 'Twenty-seven', 'Twenty-eight'];
+  const items = live.map(p => `<li><span class="n">${p.week}</span><span><span class="t">${esc(p.title)}</span><span class="r">${esc(p.ref)}</span></span></li>`).join('');
+  const rows = Math.ceil(live.length / 2);
   const browser = await chromium.launch();
   for (const job of JOBS) {
-    const html = fs.readFileSync(path.join(DIR, job.src), 'utf8').replace('<!--QR-->', svg);
+    const html = fs.readFileSync(path.join(DIR, job.src), 'utf8').replace('<!--QR-->', svg)
+      .replace('<ol class="plist"><!--PASSAGES--></ol>', `<ol class="plist" style="--rows:${rows}">${items}</ol>`)
+      .replace('<!--COUNT-->', NUMBER[live.length] || String(live.length));
     const tmp = path.join(DIR, '.built-' + job.src);
     fs.writeFileSync(tmp, html);
     const page = await browser.newPage({viewport: {width: job.width, height: job.height}, deviceScaleFactor: 2});

@@ -143,6 +143,210 @@
   "status": "approved",
   "reviewed": "2026-12-01"
  },
+ "burning-bush/carry/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "burning-bush/carry/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "burning-bush/carry/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "burning-bush/check/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "burning-bush/check/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "burning-bush/cloze/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "burning-bush/cloze/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "burning-bush/cloze/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "burning-bush/cloze/4": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "burning-bush/cloze/5": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "burning-bush/note/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "burning-bush/note/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "burning-bush/note/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "burning-bush/note/4": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "burning-bush/note/5": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "burning-bush/note/6": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "burning-bush/order/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "call-of-abram/carry/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "call-of-abram/carry/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "call-of-abram/carry/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "call-of-abram/check/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "call-of-abram/check/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "call-of-abram/cloze/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "call-of-abram/cloze/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "call-of-abram/cloze/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "call-of-abram/cloze/4": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "call-of-abram/cloze/5": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "call-of-abram/note/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "call-of-abram/note/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "call-of-abram/note/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "call-of-abram/note/4": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "call-of-abram/note/5": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "call-of-abram/note/6": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "call-of-abram/order/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "elijah-on-the-mountain/carry/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "elijah-on-the-mountain/carry/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "elijah-on-the-mountain/carry/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "elijah-on-the-mountain/check/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "elijah-on-the-mountain/check/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "elijah-on-the-mountain/cloze/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "elijah-on-the-mountain/cloze/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "elijah-on-the-mountain/cloze/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "elijah-on-the-mountain/cloze/4": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "elijah-on-the-mountain/cloze/5": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "elijah-on-the-mountain/note/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "elijah-on-the-mountain/note/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "elijah-on-the-mountain/note/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "elijah-on-the-mountain/note/4": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "elijah-on-the-mountain/note/5": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "elijah-on-the-mountain/note/6": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "elijah-on-the-mountain/order/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
  "fruit-of-the-spirit/carry/1": {
   "status": "approved",
   "reviewed": "2026-12-01"
@@ -276,6 +480,142 @@
   "reviewed": "2026-12-01"
  },
  "good-news-to-the-poor/order/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "hear-o-israel/carry/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "hear-o-israel/carry/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "hear-o-israel/carry/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "hear-o-israel/check/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "hear-o-israel/check/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "hear-o-israel/cloze/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "hear-o-israel/cloze/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "hear-o-israel/cloze/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "hear-o-israel/cloze/4": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "hear-o-israel/cloze/5": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "hear-o-israel/note/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "hear-o-israel/note/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "hear-o-israel/note/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "hear-o-israel/note/4": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "hear-o-israel/note/5": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "hear-o-israel/note/6": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "hear-o-israel/order/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "in-gods-image/carry/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "in-gods-image/carry/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "in-gods-image/carry/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "in-gods-image/check/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "in-gods-image/check/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "in-gods-image/cloze/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "in-gods-image/cloze/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "in-gods-image/cloze/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "in-gods-image/cloze/4": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "in-gods-image/cloze/5": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "in-gods-image/note/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "in-gods-image/note/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "in-gods-image/note/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "in-gods-image/note/4": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "in-gods-image/note/5": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "in-gods-image/note/6": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "in-gods-image/order/1": {
   "status": "approved",
   "reviewed": "2026-12-01"
  },
@@ -832,6 +1172,142 @@
   "reviewed": "2026-12-01"
  },
  "ruth-1/order/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "samuel-hears/carry/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "samuel-hears/carry/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "samuel-hears/carry/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "samuel-hears/check/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "samuel-hears/check/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "samuel-hears/cloze/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "samuel-hears/cloze/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "samuel-hears/cloze/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "samuel-hears/cloze/4": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "samuel-hears/cloze/5": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "samuel-hears/note/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "samuel-hears/note/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "samuel-hears/note/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "samuel-hears/note/4": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "samuel-hears/note/5": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "samuel-hears/note/6": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "samuel-hears/order/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "strong-and-courageous/carry/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "strong-and-courageous/carry/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "strong-and-courageous/carry/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "strong-and-courageous/check/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "strong-and-courageous/check/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "strong-and-courageous/cloze/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "strong-and-courageous/cloze/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "strong-and-courageous/cloze/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "strong-and-courageous/cloze/4": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "strong-and-courageous/cloze/5": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "strong-and-courageous/note/1": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "strong-and-courageous/note/2": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "strong-and-courageous/note/3": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "strong-and-courageous/note/4": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "strong-and-courageous/note/5": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "strong-and-courageous/note/6": {
+  "status": "approved",
+  "reviewed": "2026-12-01"
+ },
+ "strong-and-courageous/order/1": {
   "status": "approved",
   "reviewed": "2026-12-01"
  },

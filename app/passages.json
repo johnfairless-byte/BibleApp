@@ -4231,6 +4231,1893 @@
      }
     }
    ]
+  },
+  {
+   "id": "in-gods-image",
+   "week": 15,
+   "draft": false,
+   "title": "In God’s Image",
+   "ref": "Genesis 1:26–28",
+   "leadIn": null,
+   "superscription": null,
+   "settle": "Genesis 1 tells of creation in a series of days, each ending with God seeing that it was good (Genesis 1:25). Then comes the creature made in God’s image.",
+   "verses": [
+    {
+     "v": 26,
+     "lines": [
+      [
+       0,
+       "Then God said, “Let Us make man in Our image, after Our likeness, to rule over the fish of the sea and the birds of the air, over the livestock, and over all the earth itself and every creature that crawls upon it.”"
+      ]
+     ],
+     "notes": [
+      "MT; Syriac and over all the beasts of the earth"
+     ]
+    },
+    {
+     "v": 27,
+     "lines": [
+      [
+       1,
+       "So God created man in His own image;"
+      ],
+      [
+       2,
+       "in the image of God He created him;"
+      ],
+      [
+       2,
+       "male and female He created them."
+      ]
+     ],
+     "notes": [
+      "Cited in Matthew 19:4 and Mark 10:6"
+     ]
+    },
+    {
+     "v": 28,
+     "lines": [
+      [
+       0,
+       "God blessed them and said to them, “Be fruitful and multiply, and fill the earth and subdue it; rule over the fish of the sea and the birds of the air and every creature that crawls upon the earth.”"
+      ]
+     ],
+     "notes": []
+    }
+   ],
+   "notes": [
+    {
+     "id": "in-gods-image/note/1",
+     "phrase": "Let Us make man",
+     "text": "“Man” here is adam, the word for humankind, not one male person. The plural “Us” has been read in several ways: God speaking with a heavenly court, a royal “we,” or, for many Christians, a hint of the Trinity. The text itself does not say which.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "in-gods-image/note/2",
+     "phrase": "in Our image, after Our likeness",
+     "text": "The Hebrew word for “image” was also used for statues of gods. In a world full of carved images, Genesis says the living image of God is every human being.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "in-gods-image/note/3",
+     "phrase": "So God created man in His own image",
+     "text": "Verse 27 shifts into poetry, and the verb “created” comes three times, as if to underline it. Human dignity is the first thing said about people.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "in-gods-image/note/4",
+     "phrase": "male and female He created them",
+     "text": "Both are made in God’s image, equally and together. Jesus quotes this line in His own teaching (Matthew 19:4).",
+     "sources": [
+      "Matthew 19:4"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "in-gods-image/note/5",
+     "phrase": "God blessed them",
+     "text": "The first words God speaks to people are a blessing: be fruitful, fill the earth. Everything said about ruling rests on that blessing.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "in-gods-image/note/6",
+     "phrase": "fill the earth and subdue it",
+     "kind": "care",
+     "text": "“Subdue” is a strong word, and these lines have been used to justify exploiting the earth. The next chapter frames the task differently: God places the human in the garden “to cultivate and keep it” (Genesis 2:15). To rule in God’s image is to care for creation as God does.",
+     "sources": [
+      "Genesis 2:15"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "check": [
+    {
+     "id": "in-gods-image/check/1",
+     "q": "The Hebrew word translated “man” in this passage means…",
+     "options": [
+      "humankind",
+      "a husband",
+      "a ruler"
+     ],
+     "answer": 0,
+     "explain": "Adam is the word for humankind; verse 27 goes on, “male and female He created them.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "in-gods-image/check/2",
+     "q": "Who is made in God’s image?",
+     "options": [
+      "Male and female alike",
+      "Only the first man",
+      "Only rulers and kings"
+     ],
+     "answer": 0,
+     "explain": "Every human being bears God’s image, equally and together.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "cloze": [
+    {
+     "id": "in-gods-image/cloze/1",
+     "text": "Let Us make man in Our ___,",
+     "answer": "image",
+     "distractors": [
+      "name",
+      "house"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "in-gods-image/cloze/2",
+     "text": "in the image of ___ He created him;",
+     "answer": "God",
+     "distractors": [
+      "heaven",
+      "love"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "in-gods-image/cloze/3",
+     "text": "male and ___ He created them.",
+     "answer": "female",
+     "distractors": [
+      "family",
+      "children"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "in-gods-image/cloze/4",
+     "text": "God ___ them and said to them,",
+     "answer": "blessed",
+     "distractors": [
+      "called",
+      "gathered"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "in-gods-image/cloze/5",
+     "text": "Be fruitful and ___,",
+     "answer": "multiply",
+     "distractors": [
+      "prosper",
+      "rejoice"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "order": {
+    "id": "in-gods-image/order/1",
+    "phrases": [
+     "Then God said",
+     "Let Us make man in Our image",
+     "after Our likeness",
+     "So God created man in His own image",
+     "in the image of God He created him",
+     "male and female He created them",
+     "God blessed them",
+     "Be fruitful and multiply"
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-01"
+    }
+   },
+   "carry": [
+    {
+     "id": "in-gods-image/carry/1",
+     "line": "in the image of God He created him",
+     "question": "Whom will I meet today who carries God’s image, and how will I treat them?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "in-gods-image/carry/2",
+     "line": "God blessed them",
+     "question": "What blessing have I received that I could pass on today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "in-gods-image/carry/3",
+     "line": "Let Us make man in Our image",
+     "question": "How might I reflect God’s care in one ordinary task today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ]
+  },
+  {
+   "id": "call-of-abram",
+   "week": 16,
+   "draft": false,
+   "title": "The Call of Abram",
+   "ref": "Genesis 12:1–3",
+   "leadIn": null,
+   "superscription": null,
+   "settle": "Abram’s family set out from Ur toward Canaan but settled partway, in Haran (Genesis 11:31). Now God speaks to him there.",
+   "verses": [
+    {
+     "v": 1,
+     "lines": [
+      [
+       0,
+       "Then the LORD said to Abram, “Leave your country, your kindred, and your fatherʼs household, and go to the land I will show you."
+      ]
+     ],
+     "notes": [
+      "Cited in Acts 7:3"
+     ]
+    },
+    {
+     "v": 2,
+     "lines": [
+      [
+       1,
+       "I will make you into a great nation,"
+      ],
+      [
+       2,
+       "and I will bless you;"
+      ],
+      [
+       1,
+       "I will make your name great,"
+      ],
+      [
+       2,
+       "so that you will be a blessing."
+      ]
+     ],
+     "notes": []
+    },
+    {
+     "v": 3,
+     "lines": [
+      [
+       1,
+       "I will bless those who bless you"
+      ],
+      [
+       2,
+       "and curse those who curse you;"
+      ],
+      [
+       1,
+       "and all the families of the earth"
+      ],
+      [
+       2,
+       "will be blessed through you.”"
+      ]
+     ],
+     "notes": [
+      "See Galatians 3:8"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "id": "call-of-abram/note/1",
+     "phrase": "Leave your country, your kindred, and your father’s household",
+     "text": "The call narrows step by step: country, then clan, then family home. Each is harder to leave than the last. The opening command can be read in Hebrew as “go for yourself.”",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "call-of-abram/note/2",
+     "phrase": "to the land I will show you",
+     "text": "Abram is not told where he is going. Hebrews remembers this as faith: he “obeyed and went, without knowing where he was going” (Hebrews 11:8).",
+     "sources": [
+      "Hebrews 11:8"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "call-of-abram/note/3",
+     "phrase": "I will bless you",
+     "text": "The word “bless” comes five times in these two verses. Whatever else this call means, its center is blessing.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "call-of-abram/note/4",
+     "phrase": "so that you will be a blessing",
+     "text": "Abram is blessed in order to bless. The gift is not meant to stop with him.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "call-of-abram/note/5",
+     "phrase": "and curse those who curse you",
+     "text": "The English uses “curse” twice, but the Hebrew has two different words: the first means to treat with contempt, the second is a true curse. Notice too that “those who bless” is plural, while the one who shows contempt is singular.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "call-of-abram/note/6",
+     "phrase": "all the families of the earth will be blessed through you",
+     "kind": "care",
+     "text": "This promise has sometimes been read as God favoring one people over others. Its last line points the other way: the blessing is for all the families of the earth. Paul hears in it good news for every nation (Galatians 3:8).",
+     "sources": [
+      "Galatians 3:8"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "check": [
+    {
+     "id": "call-of-abram/check/1",
+     "q": "Did God tell Abram where he was going?",
+     "options": [
+      "No, only “the land I will show you”",
+      "Yes, to Egypt",
+      "Yes, to Jerusalem"
+     ],
+     "answer": 0,
+     "explain": "Abram set out without knowing where he was going (Hebrews 11:8).",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "call-of-abram/check/2",
+     "q": "Who will be blessed through Abram?",
+     "options": [
+      "All the families of the earth",
+      "Only his own descendants",
+      "Only those who live in the land"
+     ],
+     "answer": 0,
+     "explain": "The promise reaches past Abram’s family to everyone.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "cloze": [
+    {
+     "id": "call-of-abram/cloze/1",
+     "text": "Leave your ___, your kindred,",
+     "answer": "country",
+     "distractors": [
+      "city",
+      "people"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "call-of-abram/cloze/2",
+     "text": "and go to the ___ I will show you.",
+     "answer": "land",
+     "distractors": [
+      "place",
+      "city"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "call-of-abram/cloze/3",
+     "text": "I will make you into a great ___,",
+     "answer": "nation",
+     "distractors": [
+      "leader",
+      "people"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "call-of-abram/cloze/4",
+     "text": "so that you will be a ___.",
+     "answer": "blessing",
+     "distractors": [
+      "light",
+      "servant"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "call-of-abram/cloze/5",
+     "text": "and all the ___ of the earth",
+     "answer": "families",
+     "distractors": [
+      "nations",
+      "peoples"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "order": {
+    "id": "call-of-abram/order/1",
+    "phrases": [
+     "Leave your country",
+     "your kindred",
+     "and your fatherʼs household",
+     "and go to the land I will show you",
+     "I will make you into a great nation",
+     "and I will bless you",
+     "I will make your name great",
+     "will be blessed through you"
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-01"
+    }
+   },
+   "carry": [
+    {
+     "id": "call-of-abram/carry/1",
+     "line": "go to the land I will show you",
+     "question": "What next step could I take today without knowing the whole road?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "call-of-abram/carry/2",
+     "line": "so that you will be a blessing",
+     "question": "How could I pass on a blessing to someone today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "call-of-abram/carry/3",
+     "line": "all the families of the earth will be blessed through you",
+     "question": "Who outside my usual circle could I wish well today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ]
+  },
+  {
+   "id": "burning-bush",
+   "week": 17,
+   "draft": false,
+   "title": "God’s Name at the Burning Bush",
+   "ref": "Exodus 3:13–15",
+   "leadIn": null,
+   "superscription": null,
+   "settle": "Moses has met God in a bush that burned without being consumed, at Horeb, “the mountain of God” (Exodus 3:1–2). God is sending him to bring Israel out of Egypt, and Moses has questions.",
+   "verses": [
+    {
+     "v": 13,
+     "lines": [
+      [
+       0,
+       "Then Moses asked God, “Suppose I go to the Israelites and say to them, ‘The God of your fathers has sent me to you,’ and they ask me, ‘What is His name?’ What should I tell them?”"
+      ]
+     ],
+     "notes": []
+    },
+    {
+     "v": 14,
+     "lines": [
+      [
+       0,
+       "God said to Moses, “I AM WHO I AM. This is what you are to say to the Israelites: ‘I AM has sent me to you.’”"
+      ]
+     ],
+     "notes": [
+      "Or I WILL BE WHAT I WILL BE"
+     ]
+    },
+    {
+     "v": 15,
+     "lines": [
+      [
+       0,
+       "God also told Moses, “Say to the Israelites, ‘The LORD, the God of your fathers—the God of Abraham, the God of Isaac, and the God of Jacob—has sent me to you.’ This is My name forever, and this is how I am to be remembered in every generation."
+      ]
+     ],
+     "notes": []
+    }
+   ],
+   "notes": [
+    {
+     "id": "burning-bush/note/1",
+     "phrase": "What is His name?",
+     "text": "Moses is not asking for a label. To know a god’s name was to know who that god is and how to call on that god. Moses wants to know whom he will be speaking for.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "burning-bush/note/2",
+     "phrase": "I AM WHO I AM",
+     "text": "The name is built on the ordinary Hebrew verb “to be.” The BSB footnote gives another reading: “I WILL BE WHAT I WILL BE.” It is a name that cannot be pinned down, and also a promise.",
+     "sources": [
+      "BSB footnote on Exodus 3:14"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "burning-bush/note/3",
+     "phrase": "I AM has sent me to you",
+     "text": "Two verses earlier God promised Moses, “I will surely be with you” (Exodus 3:12). In Hebrew, “I will be” there is the same word as “I AM” here. The name echoes the promise.",
+     "sources": [
+      "Exodus 3:12"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "burning-bush/note/4",
+     "phrase": "The LORD, the God of your fathers",
+     "text": "“LORD” in capitals stands for God’s personal name, which is related to “I AM.” Out of reverence, many Jewish readers do not say it aloud, and many Bibles print LORD in its place.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "burning-bush/note/5",
+     "phrase": "the God of Abraham, the God of Isaac, and the God of Jacob",
+     "text": "God is named through people: a family across three generations. The God who speaks now is the same God who kept faith with them.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "burning-bush/note/6",
+     "phrase": "This is My name forever",
+     "kind": "care",
+     "text": "Christians hear an echo of this name when Jesus says, “before Abraham was born, I am!” (John 8:58). That is a Christian reading. In Exodus the name belongs first to Israel’s God, who has heard the people “crying out because of their oppressors” (Exodus 3:7), and Jews still honor it today.",
+     "sources": [
+      "John 8:58",
+      "Exodus 3:7"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "check": [
+    {
+     "id": "burning-bush/check/1",
+     "q": "The name “I AM” is built on which Hebrew verb?",
+     "options": [
+      "to be",
+      "to rule",
+      "to speak"
+     ],
+     "answer": 0,
+     "explain": "The BSB footnote also offers “I WILL BE WHAT I WILL BE.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "burning-bush/check/2",
+     "q": "What had God just promised Moses?",
+     "options": [
+      "“I will surely be with you”",
+      "That Moses would become king",
+      "That Pharaoh would agree at once"
+     ],
+     "answer": 0,
+     "explain": "Exodus 3:12. In Hebrew, “I will be” there is the same word as “I AM.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "cloze": [
+    {
+     "id": "burning-bush/cloze/1",
+     "text": "and they ask me, ‘What is His ___?’",
+     "answer": "name",
+     "distractors": [
+      "plan",
+      "will"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "burning-bush/cloze/2",
+     "text": "I AM WHO I ___.",
+     "answer": "AM",
+     "distractors": [
+      "WAS",
+      "SAY"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "burning-bush/cloze/3",
+     "text": "‘I AM has ___ me to you.’",
+     "answer": "sent",
+     "distractors": [
+      "called",
+      "given"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "burning-bush/cloze/4",
+     "text": "the God of Abraham, the God of ___, and the God of Jacob",
+     "answer": "Isaac",
+     "distractors": [
+      "Moses",
+      "Joseph"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "burning-bush/cloze/5",
+     "text": "and this is how I am to be ___ in every generation.",
+     "answer": "remembered",
+     "distractors": [
+      "worshiped",
+      "honored"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "order": {
+    "id": "burning-bush/order/1",
+    "phrases": [
+     "Then Moses asked God",
+     "The God of your fathers has sent me to you",
+     "What is His name?",
+     "I AM WHO I AM",
+     "I AM has sent me to you",
+     "the God of Abraham, the God of Isaac, and the God of Jacob",
+     "This is My name forever",
+     "in every generation"
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-01"
+    }
+   },
+   "carry": [
+    {
+     "id": "burning-bush/carry/1",
+     "line": "I AM WHO I AM",
+     "question": "Where do I need to trust a God I can’t pin down?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "burning-bush/carry/2",
+     "line": "I AM has sent me to you",
+     "question": "Where am I being sent today, and do I trust I’m not alone?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "burning-bush/carry/3",
+     "line": "This is My name forever",
+     "question": "How could I honor God’s name in one conversation today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hear-o-israel",
+   "week": 18,
+   "draft": false,
+   "title": "Hear, O Israel",
+   "ref": "Deuteronomy 6:4–9",
+   "leadIn": null,
+   "superscription": null,
+   "settle": "Moses is teaching Israel the commands they will live by in the land ahead (Deuteronomy 6:1). These verses, called the Shema after their first Hebrew word, are still at the heart of Jewish prayer.",
+   "verses": [
+    {
+     "v": 4,
+     "lines": [
+      [
+       0,
+       "Hear, O Israel: The LORD our God, the LORD is One."
+      ]
+     ],
+     "notes": [
+      "Or The LORD our God is One LORD or The LORD is our God, the LORD is One or The LORD is our God, the LORD alone; cited in Mark 12:29"
+     ]
+    },
+    {
+     "v": 5,
+     "lines": [
+      [
+       0,
+       "And you shall love the LORD your God with all your heart and with all your soul and with all your strength."
+      ]
+     ],
+     "notes": [
+      "Cited in Matthew 22:37, Mark 12:30, and Luke 10:27"
+     ]
+    },
+    {
+     "v": 6,
+     "lines": [
+      [
+       0,
+       "These words I am commanding you today are to be upon your hearts."
+      ]
+     ],
+     "notes": []
+    },
+    {
+     "v": 7,
+     "lines": [
+      [
+       0,
+       "And you shall teach them diligently to your children and speak of them when you sit at home and when you walk along the road, when you lie down and when you get up."
+      ]
+     ],
+     "notes": []
+    },
+    {
+     "v": 8,
+     "lines": [
+      [
+       0,
+       "Tie them as reminders on your hands and bind them on your foreheads."
+      ]
+     ],
+     "notes": []
+    },
+    {
+     "v": 9,
+     "lines": [
+      [
+       0,
+       "Write them on the doorposts of your houses and on your gates."
+      ]
+     ],
+     "notes": []
+    }
+   ],
+   "notes": [
+    {
+     "id": "hear-o-israel/note/1",
+     "phrase": "Hear, O Israel",
+     "text": "The first word, shema, means to hear, to listen, and to obey. It asks for more than ears: it asks for attention that leads to action.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "hear-o-israel/note/2",
+     "phrase": "The LORD our God, the LORD is One",
+     "text": "In Hebrew this is four words after “Hear, O Israel,” and they can be read several ways. The BSB footnote lists alternatives such as “The LORD is our God, the LORD alone.” All of them confess one God and call for one loyalty.",
+     "sources": [
+      "BSB footnote on Deuteronomy 6:4"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "hear-o-israel/note/3",
+     "phrase": "with all your heart and with all your soul and with all your strength",
+     "text": "“Strength” translates a word that usually means “very” or “much”: love God with all your muchness, everything you have. Jesus calls this the most important commandment (Mark 12:29–30).",
+     "sources": [
+      "Mark 12:29–30"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "hear-o-israel/note/4",
+     "phrase": "These words I am commanding you today are to be upon your hearts",
+     "text": "Before the words are taught or written down, they are to live on the heart. Learning scripture by heart, as you are doing now, is one old way of putting them there.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "hear-o-israel/note/5",
+     "phrase": "teach them diligently to your children",
+     "text": "The words belong in every place and hour: at home and on the road, lying down and getting up. Faith is passed on in ordinary life, not only in worship.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "hear-o-israel/note/6",
+     "phrase": "Write them on the doorposts of your houses",
+     "kind": "care",
+     "text": "Many Jewish homes still fix these words to the doorpost in a small case called a mezuzah, and many Jews say the Shema morning and evening. Christians who learn it are learning a prayer Jesus knew and quoted. It belongs first to Israel and is shared with gratitude.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "check": [
+    {
+     "id": "hear-o-israel/check/1",
+     "q": "Which commandment did Jesus call the most important?",
+     "options": [
+      "Loving God with all your heart, soul, and strength",
+      "Never stealing",
+      "Keeping the Sabbath"
+     ],
+     "answer": 0,
+     "explain": "Jesus quotes the Shema when asked which commandment is most important (Mark 12:29–30).",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "hear-o-israel/check/2",
+     "q": "The word translated “strength” usually means…",
+     "options": [
+      "very, or much",
+      "muscle",
+      "courage"
+     ],
+     "answer": 0,
+     "explain": "Love God with all your “muchness”: everything you have.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "cloze": [
+    {
+     "id": "hear-o-israel/cloze/1",
+     "text": "Hear, O ___:",
+     "answer": "Israel",
+     "distractors": [
+      "Lord",
+      "people"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "hear-o-israel/cloze/2",
+     "text": "the LORD is ___.",
+     "answer": "One",
+     "distractors": [
+      "holy",
+      "near"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "hear-o-israel/cloze/3",
+     "text": "And you shall love the LORD your God with all your ___",
+     "answer": "heart",
+     "distractors": [
+      "mind",
+      "life"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "hear-o-israel/cloze/4",
+     "text": "And you shall teach them ___ to your children",
+     "answer": "diligently",
+     "distractors": [
+      "daily",
+      "gently"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "hear-o-israel/cloze/5",
+     "text": "Write them on the ___ of your houses",
+     "answer": "doorposts",
+     "distractors": [
+      "windows",
+      "walls"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "order": {
+    "id": "hear-o-israel/order/1",
+    "phrases": [
+     "Hear, O Israel",
+     "The LORD our God, the LORD is One",
+     "And you shall love the LORD your God with all your heart",
+     "These words I am commanding you today",
+     "are to be upon your hearts",
+     "teach them diligently to your children",
+     "Tie them as reminders on your hands",
+     "Write them on the doorposts of your houses"
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-01"
+    }
+   },
+   "carry": [
+    {
+     "id": "hear-o-israel/carry/1",
+     "line": "Hear, O Israel",
+     "question": "What do I most need to truly listen to today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "hear-o-israel/carry/2",
+     "line": "with all your heart",
+     "question": "What part of my life have I kept back from God?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "hear-o-israel/carry/3",
+     "line": "when you walk along the road",
+     "question": "Where on today’s road could I remember these words?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ]
+  },
+  {
+   "id": "strong-and-courageous",
+   "week": 19,
+   "draft": false,
+   "title": "Be Strong and Courageous",
+   "ref": "Joshua 1:7–9",
+   "leadIn": null,
+   "superscription": null,
+   "settle": "Moses has died, and God tells Joshua to lead the people across the Jordan (Joshua 1:1–2). Three times in this chapter God tells him to be strong and courageous.",
+   "verses": [
+    {
+     "v": 7,
+     "lines": [
+      [
+       0,
+       "Above all, be strong and very courageous. Be careful to observe all the law that My servant Moses commanded you. Do not turn from it to the right or to the left, so that you may prosper wherever you go."
+      ]
+     ],
+     "notes": []
+    },
+    {
+     "v": 8,
+     "lines": [
+      [
+       0,
+       "This Book of the Law must not depart from your mouth; meditate on it day and night, so that you may be careful to do everything written in it. For then you will prosper and succeed in all you do."
+      ]
+     ],
+     "notes": []
+    },
+    {
+     "v": 9,
+     "lines": [
+      [
+       0,
+       "Have I not commanded you to be strong and courageous? Do not be afraid; do not be discouraged, for the LORD your God is with you wherever you go.”"
+      ]
+     ],
+     "notes": []
+    }
+   ],
+   "notes": [
+    {
+     "id": "strong-and-courageous/note/1",
+     "phrase": "Above all, be strong and very courageous",
+     "text": "The courage asked for here is mostly about faithfulness, not battle: keep to the law, and don’t turn aside to the right or the left.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "strong-and-courageous/note/2",
+     "phrase": "This Book of the Law must not depart from your mouth",
+     "text": "Scripture is meant to be spoken, kept in the mouth as well as the mind. Saying it aloud is part of how it is learned.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "strong-and-courageous/note/3",
+     "phrase": "meditate on it day and night",
+     "text": "The Hebrew verb for “meditate” means to murmur or mutter: saying the words under your breath, again and again. Psalm 1 uses the same verb: “on His law he meditates day and night” (Psalm 1:2).",
+     "sources": [
+      "Psalm 1:2"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "strong-and-courageous/note/4",
+     "phrase": "For then you will prosper and succeed",
+     "text": "The Hebrew speaks of making your way succeed: a life that goes in the right direction. It is not a promise of wealth.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "strong-and-courageous/note/5",
+     "phrase": "Do not be afraid; do not be discouraged",
+     "text": "The reason given is not Joshua’s strength but God’s company: “the LORD your God is with you wherever you go.” Moses had said the same to the people (Deuteronomy 31:6).",
+     "sources": [
+      "Deuteronomy 31:6"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "strong-and-courageous/note/6",
+     "phrase": "for the LORD your God is with you wherever you go",
+     "kind": "care",
+     "text": "These verses stand at the start of the conquest of Canaan, and the violence in the book that follows troubles many readers, Jewish and Christian alike. The courage asked of Joshua here is to stay faithful to God’s law. These words have never been a license to take what belongs to others.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "check": [
+    {
+     "id": "strong-and-courageous/check/1",
+     "q": "What does the Hebrew word for “meditate” describe?",
+     "options": [
+      "Murmuring the words under your breath",
+      "Sitting in silence",
+      "Writing the words down"
+     ],
+     "answer": 0,
+     "explain": "Meditation here is spoken: the words said quietly, again and again, as in Psalm 1:2.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "strong-and-courageous/check/2",
+     "q": "Why can Joshua be strong and courageous?",
+     "options": [
+      "The LORD his God is with him wherever he goes",
+      "He has the largest army",
+      "Moses is still beside him"
+     ],
+     "answer": 0,
+     "explain": "The courage rests on God’s presence, not on Joshua’s own strength.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "cloze": [
+    {
+     "id": "strong-and-courageous/cloze/1",
+     "text": "Above all, be strong and very ___.",
+     "answer": "courageous",
+     "distractors": [
+      "careful",
+      "patient"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "strong-and-courageous/cloze/2",
+     "text": "Do not turn from it to the right or to the ___,",
+     "answer": "left",
+     "distractors": [
+      "side",
+      "back"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "strong-and-courageous/cloze/3",
+     "text": "meditate on it day and ___,",
+     "answer": "night",
+     "distractors": [
+      "morning",
+      "evening"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "strong-and-courageous/cloze/4",
+     "text": "Do not be afraid; do not be ___,",
+     "answer": "discouraged",
+     "distractors": [
+      "ashamed",
+      "silent"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "strong-and-courageous/cloze/5",
+     "text": "for the LORD your God is with you wherever you ___.",
+     "answer": "go",
+     "distractors": [
+      "are",
+      "stay"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "order": {
+    "id": "strong-and-courageous/order/1",
+    "phrases": [
+     "Above all, be strong and very courageous",
+     "Do not turn from it to the right or to the left",
+     "This Book of the Law must not depart from your mouth",
+     "meditate on it day and night",
+     "For then you will prosper and succeed",
+     "Have I not commanded you to be strong and courageous?",
+     "Do not be afraid; do not be discouraged",
+     "for the LORD your God is with you wherever you go"
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-01"
+    }
+   },
+   "carry": [
+    {
+     "id": "strong-and-courageous/carry/1",
+     "line": "meditate on it day and night",
+     "question": "Which line from these sessions could I murmur to myself today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "strong-and-courageous/carry/2",
+     "line": "Do not be afraid; do not be discouraged",
+     "question": "What am I facing today that needs courage more than strength?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "strong-and-courageous/carry/3",
+     "line": "the LORD your God is with you wherever you go",
+     "question": "Where am I going today, and can I picture God there with me?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ]
+  },
+  {
+   "id": "samuel-hears",
+   "week": 20,
+   "draft": false,
+   "title": "Samuel Hears His Name",
+   "ref": "1 Samuel 3:8–10",
+   "leadIn": null,
+   "superscription": null,
+   "settle": "The boy Samuel serves the LORD under the old priest Eli, in days when “the word of the LORD was rare” (1 Samuel 3:1). Twice already a voice has called him in the night, and twice he has run to Eli.",
+   "verses": [
+    {
+     "v": 8,
+     "lines": [
+      [
+       0,
+       "Once again, for the third time, the LORD called to Samuel. He got up, went to Eli, and said, “Here I am, for you have called me.”"
+      ],
+      [
+       0,
+       "Then Eli realized that it was the LORD who was calling the boy."
+      ]
+     ],
+     "notes": []
+    },
+    {
+     "v": 9,
+     "lines": [
+      [
+       0,
+       "“Go and lie down,” he said to Samuel, “and if He calls you, say, ‘Speak, LORD, for Your servant is listening.’”"
+      ],
+      [
+       0,
+       "So Samuel went and lay down in his place."
+      ]
+     ],
+     "notes": []
+    },
+    {
+     "v": 10,
+     "lines": [
+      [
+       0,
+       "Then the LORD came and stood there, calling as before, “Samuel! Samuel!”"
+      ],
+      [
+       0,
+       "And Samuel answered, “Speak, for Your servant is listening.”"
+      ]
+     ],
+     "notes": []
+    }
+   ],
+   "notes": [
+    {
+     "id": "samuel-hears/note/1",
+     "phrase": "Once again, for the third time",
+     "text": "God keeps calling. Samuel mistakes the voice twice, and the call comes a third time. Hearing God can take more than one try.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "samuel-hears/note/2",
+     "phrase": "Here I am, for you have called me",
+     "text": "“Here I am” is the answer of someone ready to serve. Samuel simply doesn’t yet know whose voice it is; the verse before says he “did not yet know the LORD” (1 Samuel 3:7).",
+     "sources": [
+      "1 Samuel 3:7"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "samuel-hears/note/3",
+     "phrase": "Then Eli realized that it was the LORD",
+     "text": "Eli is old, and his household has failed, but he is the one who recognizes God’s call and teaches the boy how to answer. Even a flawed guide can point someone toward God.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "samuel-hears/note/4",
+     "phrase": "Speak, LORD, for Your servant is listening",
+     "text": "Eli gives Samuel a simple prayer: speak, and I will listen. It is a prayer anyone can use.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "samuel-hears/note/5",
+     "phrase": "Speak, for Your servant is listening",
+     "text": "When the moment comes, Samuel’s words differ from Eli’s: he leaves out the name “LORD.” Perhaps he still does not know God by name; the text leaves it open.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "samuel-hears/note/6",
+     "phrase": "Then the LORD came and stood there",
+     "kind": "care",
+     "text": "What Samuel hears next is hard: judgment on Eli’s household, because Eli’s sons did wrong and he did not restrain them (1 Samuel 3:11–14). Listening to God can mean hearing difficult truths, even about people we love. It also means a child’s voice was trusted with something important.",
+     "sources": [
+      "1 Samuel 3:11–14"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "check": [
+    {
+     "id": "samuel-hears/check/1",
+     "q": "How many times did Samuel run to Eli before Eli understood?",
+     "options": [
+      "Three",
+      "Once",
+      "Five"
+     ],
+     "answer": 0,
+     "explain": "The third time, “Eli realized that it was the LORD who was calling the boy.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "samuel-hears/check/2",
+     "q": "Who helped Samuel recognize God’s voice?",
+     "options": [
+      "Eli the priest",
+      "His mother, Hannah",
+      "King Saul"
+     ],
+     "answer": 0,
+     "explain": "Eli taught him what to say: “Speak, LORD, for Your servant is listening.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "cloze": [
+    {
+     "id": "samuel-hears/cloze/1",
+     "text": "Once again, for the third ___,",
+     "answer": "time",
+     "distractors": [
+      "night",
+      "day"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "samuel-hears/cloze/2",
+     "text": "Here I am, for you have ___ me.",
+     "answer": "called",
+     "distractors": [
+      "needed",
+      "chosen"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "samuel-hears/cloze/3",
+     "text": "Go and lie ___,",
+     "answer": "down",
+     "distractors": [
+      "still",
+      "back"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "samuel-hears/cloze/4",
+     "text": "Speak, LORD, for Your servant is ___.",
+     "answer": "listening",
+     "distractors": [
+      "waiting",
+      "ready"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "samuel-hears/cloze/5",
+     "text": "Then the LORD came and ___ there,",
+     "answer": "stood",
+     "distractors": [
+      "waited",
+      "spoke"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "order": {
+    "id": "samuel-hears/order/1",
+    "phrases": [
+     "Once again, for the third time",
+     "the LORD called to Samuel",
+     "Here I am, for you have called me",
+     "Then Eli realized that it was the LORD",
+     "Go and lie down",
+     "Speak, LORD, for Your servant is listening",
+     "Then the LORD came and stood there",
+     "Speak, for Your servant is listening"
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-01"
+    }
+   },
+   "carry": [
+    {
+     "id": "samuel-hears/carry/1",
+     "line": "Speak, LORD, for Your servant is listening",
+     "question": "Where could I make a few minutes of quiet to listen today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "samuel-hears/carry/2",
+     "line": "Here I am",
+     "question": "Who might be calling on me today, and how will I answer?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "samuel-hears/carry/3",
+     "line": "Then Eli realized that it was the LORD",
+     "question": "Who has helped me recognize God at work, and could I thank them?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ]
+  },
+  {
+   "id": "elijah-on-the-mountain",
+   "week": 21,
+   "draft": false,
+   "title": "Elijah on the Mountain",
+   "ref": "1 Kings 19:11–13",
+   "leadIn": null,
+   "superscription": null,
+   "settle": "Elijah has fled for his life. Exhausted, he asked God to let him die, then walked to Horeb, the mountain of God (1 Kings 19:4–8). There God asks him, “What are you doing here, Elijah?” (1 Kings 19:9).",
+   "verses": [
+    {
+     "v": 11,
+     "lines": [
+      [
+       0,
+       "Then the LORD said, “Go out and stand on the mountain before the LORD. Behold, the LORD is about to pass by.”"
+      ],
+      [
+       0,
+       "And a great and mighty wind tore into the mountains and shattered the rocks before the LORD, but the LORD was not in the wind."
+      ],
+      [
+       0,
+       "After the wind there was an earthquake, but the LORD was not in the earthquake."
+      ]
+     ],
+     "notes": []
+    },
+    {
+     "v": 12,
+     "lines": [
+      [
+       0,
+       "After the earthquake there was a fire, but the LORD was not in the fire."
+      ],
+      [
+       0,
+       "And after the fire came a still, small voice."
+      ]
+     ],
+     "notes": []
+    },
+    {
+     "v": 13,
+     "lines": [
+      [
+       0,
+       "When Elijah heard it, he wrapped his face in his cloak and went out and stood at the mouth of the cave. Suddenly a voice came to him and said, “What are you doing here, Elijah?”"
+      ]
+     ],
+     "notes": []
+    }
+   ],
+   "notes": [
+    {
+     "id": "elijah-on-the-mountain/note/1",
+     "phrase": "Go out and stand on the mountain before the LORD",
+     "text": "Horeb is the same “mountain of God” where Moses met God at the burning bush (Exodus 3:1). Elijah has come back to where Israel’s story with God began.",
+     "sources": [
+      "Exodus 3:1"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "elijah-on-the-mountain/note/2",
+     "phrase": "but the LORD was not in the wind",
+     "text": "Earthquake and fire had marked God’s coming at Mount Sinai in Moses’ day (Exodus 19:18). This time, God is in none of the great signs.",
+     "sources": [
+      "Exodus 19:18"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "elijah-on-the-mountain/note/3",
+     "phrase": "a still, small voice",
+     "text": "The Hebrew is three words: a sound, a whisper or calm, and something thin or fine. Translators struggle to put it into English; it may be closer to a hush than a voice.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "elijah-on-the-mountain/note/4",
+     "phrase": "he wrapped his face in his cloak",
+     "text": "Elijah covers his face, as Moses “hid his face” at the burning bush (Exodus 3:6). The quiet moves him more than the storm did.",
+     "sources": [
+      "Exodus 3:6"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "elijah-on-the-mountain/note/5",
+     "phrase": "What are you doing here, Elijah?",
+     "text": "God asks the same question as before, and Elijah gives word for word the same answer (1 Kings 19:9–10, 14). God does not argue with him; God sends him back with work to do (1 Kings 19:15–16).",
+     "sources": [
+      "1 Kings 19:9–16"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "elijah-on-the-mountain/note/6",
+     "phrase": "When Elijah heard it",
+     "kind": "care",
+     "text": "Before God speaks at all, Elijah is allowed to sleep and is given food, twice (1 Kings 19:5–8). For anyone worn down or in despair, rest and care come first, and God’s word to Elijah is gentle. If you are thinking about ending your life, you can call or text 988 in the US to reach the Suicide and Crisis Lifeline.",
+     "sources": [
+      "1 Kings 19:5–8"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "check": [
+    {
+     "id": "elijah-on-the-mountain/check/1",
+     "q": "Where was the LORD in this scene?",
+     "options": [
+      "Not in the wind, earthquake, or fire, but in the quiet after them",
+      "In the earthquake",
+      "In the fire"
+     ],
+     "answer": 0,
+     "explain": "After the great signs came “a still, small voice.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "elijah-on-the-mountain/check/2",
+     "q": "What did Elijah do when he heard it?",
+     "options": [
+      "He wrapped his face in his cloak",
+      "He ran back into the cave",
+      "He fell asleep"
+     ],
+     "answer": 0,
+     "explain": "He covered his face and went to the mouth of the cave, as Moses once hid his face.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "cloze": [
+    {
+     "id": "elijah-on-the-mountain/cloze/1",
+     "text": "Go out and stand on the ___ before the LORD.",
+     "answer": "mountain",
+     "distractors": [
+      "road",
+      "shore"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "elijah-on-the-mountain/cloze/2",
+     "text": "And a great and mighty ___ tore into the mountains",
+     "answer": "wind",
+     "distractors": [
+      "storm",
+      "flood"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "elijah-on-the-mountain/cloze/3",
+     "text": "After the wind there was an ___,",
+     "answer": "earthquake",
+     "distractors": [
+      "eclipse",
+      "army"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "elijah-on-the-mountain/cloze/4",
+     "text": "And after the fire came a still, small ___.",
+     "answer": "voice",
+     "distractors": [
+      "light",
+      "cloud"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "elijah-on-the-mountain/cloze/5",
+     "text": "he wrapped his ___ in his cloak",
+     "answer": "face",
+     "distractors": [
+      "hands",
+      "head"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ],
+   "order": {
+    "id": "elijah-on-the-mountain/order/1",
+    "phrases": [
+     "Go out and stand on the mountain before the LORD",
+     "Behold, the LORD is about to pass by",
+     "a great and mighty wind",
+     "After the wind there was an earthquake",
+     "After the earthquake there was a fire",
+     "And after the fire came a still, small voice",
+     "he wrapped his face in his cloak",
+     "What are you doing here, Elijah?"
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-01"
+    }
+   },
+   "carry": [
+    {
+     "id": "elijah-on-the-mountain/carry/1",
+     "line": "a still, small voice",
+     "question": "Where could I turn down the noise today and listen?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "elijah-on-the-mountain/carry/2",
+     "line": "but the LORD was not in the wind",
+     "question": "Where am I looking for God only in the dramatic, and missing the quiet?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    },
+    {
+     "id": "elijah-on-the-mountain/carry/3",
+     "line": "What are you doing here, Elijah?",
+     "question": "If God asked me this today, what would I honestly say?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-01"
+     }
+    }
+   ]
   }
  ]
 }
