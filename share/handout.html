@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Seven Minutes: install handout</title>
+<!-- Source for seven-minutes-handout.pdf. Rebuild with: node share/build.js -->
+<style>
+@font-face{font-family:"EB Garamond";src:url(../app/fonts/eb-garamond-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:"EB Garamond";src:url(../app/fonts/eb-garamond-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:"EB Garamond";src:url(../app/fonts/eb-garamond-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic}
+@font-face{font-family:Figtree;src:url(../app/fonts/figtree-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Figtree;src:url(../app/fonts/figtree-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Figtree;src:url(../app/fonts/figtree-latin-700-normal.woff2) format("woff2");font-weight:700}
+@page{size:Letter;margin:0}
+:root{--ink:#141a33;--mute:#4f5675;--lap:#2445c9;--lapsoft:#e9edfc;--gold:#a87b12;--line:#d7dcec}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff;color:var(--ink);font:11.5pt/1.45 Figtree,system-ui,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:8.5in;height:11in;padding:.6in .65in .5in;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:14pt;padding-bottom:14pt;border-bottom:2pt solid var(--lap)}
+header img{width:.62in;height:.62in;border-radius:9pt}
+h1{font:600 34pt/1 "EB Garamond",serif;letter-spacing:-.02em;margin:0}
+.tag{font:italic 400 15pt/1.2 "EB Garamond",serif;color:var(--mute);margin:3pt 0 0}
+.lede{font:500 15pt/1.4 "EB Garamond",serif;margin:16pt 0 0;max-width:6.6in}
+.grid{display:grid;grid-template-columns:1fr 3.05in;gap:.4in;margin-top:20pt;flex:1}
+h2{font:600 10.5pt Figtree;color:var(--lap);margin:0 0 6pt;letter-spacing:.01em}
+section+section{margin-top:16pt}
+ol.steps{margin:0;padding:0;list-style:none;display:grid;gap:3pt}
+ol.steps li{display:grid;grid-template-columns:1.05in 1fr;gap:6pt}
+ol.steps b{font:600 11.5pt Figtree}
+ol.steps span{color:var(--mute)}
+.passages{margin:0;padding:0;list-style:none;border-top:1pt solid var(--line)}
+.passages li{display:grid;grid-template-columns:.32in 1fr auto;gap:6pt;align-items:baseline;padding:4.5pt 0;border-bottom:1pt solid var(--line)}
+.passages .n{font:600 10pt Figtree;color:var(--gold)}
+.passages .t{font:500 13pt/1.2 "EB Garamond",serif}
+.passages .r{font-size:9.5pt;color:var(--mute);white-space:nowrap}
+.note{font-size:10pt;color:var(--mute);margin:7pt 0 0}
+aside{background:var(--lapsoft);border-radius:14pt;padding:18pt 18pt 16pt;align-self:start}
+.qr{background:#fff;border-radius:8pt;padding:6pt;width:2.45in;height:2.45in;margin:0 auto}
+.qr svg{display:block;width:100%;height:100%}
+.scan{text-align:center;font:600 12pt Figtree;margin:10pt 0 2pt}
+.url{text-align:center;font-size:9.5pt;color:var(--lap);word-break:break-all;margin:0 0 12pt}
+.how h3{font:600 11pt Figtree;margin:10pt 0 3pt}
+.how ol{margin:0;padding-left:15pt;font-size:10.5pt;line-height:1.4}
+.how li{margin-bottom:2pt}
+.then{font-size:10.5pt;margin:10pt 0 0;border-top:1pt solid #c9d2f3;padding-top:9pt}
+footer{display:grid;gap:2pt;border-top:1pt solid var(--line);padding-top:9pt;font-size:9.5pt;color:var(--mute)}
+footer b{color:var(--ink);font-weight:600}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <img src="../app/icons/icon-192.png" alt="">
+    <div><h1>Seven Minutes</h1><p class="tag">Scripture by heart, a few minutes at a time</p></div>
+  </header>
+
+  <p class="lede">Short, quiet sessions for learning key passages of the Bible by heart. Made for a coffee break, a lunch hour, or a wait in line.</p>
+
+  <div class="grid">
+    <div>
+      <section>
+        <h2>Each session, about seven minutes</h2>
+        <ol class="steps">
+          <li><b>Settle</b><span>Arrive and take a breath.</span></li>
+          <li><b>Read</b><span>The whole passage, slowly.</span></li>
+          <li><b>Understand</b><span>Six short notes on key phrases.</span></li>
+          <li><b>Check</b><span>Two quick questions.</span></li>
+          <li><b>Recall</b><span>Fill in the missing words.</span></li>
+          <li><b>Order</b><span>Put the phrases back in order.</span></li>
+          <li><b>Carry</b><span>Take one line into your day.</span></li>
+        </ol>
+        <p class="note">Each passage comes back on day 1, day 3, and day 7, a little harder each time, so it stays with you.</p>
+      </section>
+      <section>
+        <h2>Seven passages, one a week</h2>
+        <ul class="passages" id="passages">
+          <li><span class="n">1</span><span class="t">The Lord’s Prayer</span><span class="r">Matthew 6:9–13</span></li>
+          <li><span class="n">2</span><span class="t">The Shepherd Psalm</span><span class="r">Psalm 23</span></li>
+          <li><span class="n">3</span><span class="t">The Beatitudes</span><span class="r">Matthew 5:3–10</span></li>
+          <li><span class="n">4</span><span class="t">The Priestly Blessing</span><span class="r">Numbers 6:24–26</span></li>
+          <li><span class="n">5</span><span class="t">What the Lord Requires</span><span class="r">Micah 6:6–8</span></li>
+          <li><span class="n">6</span><span class="t">Love Is Patient</span><span class="r">1 Corinthians 13:4–8</span></li>
+          <li><span class="n">7</span><span class="t">The Word Became Flesh</span><span class="r">John 1:1–5, 14</span></li>
+        </ul>
+      </section>
+    </div>
+
+    <aside>
+      <div class="qr"><!--QR--></div>
+      <p class="scan">Scan with your phone’s camera</p>
+      <p class="url">johnfairless-byte.github.io/BibleApp</p>
+      <div class="how">
+        <h3>On iPhone</h3>
+        <ol>
+          <li>Open the link in Safari.</li>
+          <li>Tap the Share button (the square with an arrow). If you don’t see it, tap ••• first.</li>
+          <li>Choose <b>Add to Home Screen</b>, then <b>Add</b>.</li>
+        </ol>
+        <h3>On Android</h3>
+        <ol>
+          <li>Open the link in Chrome.</li>
+          <li>Tap <b>Install</b> when it’s offered, or open the ⋮ menu and choose <b>Add to Home screen</b>.</li>
+        </ol>
+        <p class="then">Then open Seven Minutes from your home screen like any app. It works offline.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer>
+    <span><b>Free.</b> No account, no ads, and no tracking. Your progress stays on your phone.</span>
+    <span>Scripture: Berean Standard Bible (public domain)</span>
+  </footer>
+</div>
+</body>
+</html>

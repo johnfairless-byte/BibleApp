@@ -98,3 +98,24 @@ copies pick up the update.
 - Word-level data used in the notes: STEPBible.org (Tyndale House, Cambridge),
   CC BY 4.0. It is credited on the app's About screen.
 - Fonts: EB Garamond and Figtree, SIL Open Font License (licenses in `app/fonts/`).
+
+## Sharing
+
+`share/` has what you need to invite people:
+
+- `seven-minutes-handout.pdf`: a one-page US Letter handout with the QR code
+  and install steps for iPhone and Android.
+- `seven-minutes-handout.png`: the same page as an image, for email or a slide.
+- `seven-minutes-qr.png` and `seven-minutes-qr.svg`: the QR code alone, for
+  bulletins and slides. Use the SVG for print at any size.
+
+To change the handout, edit `share/handout.html`, then rebuild. The build
+checks that the page fits and that the printed QR code scans to the app.
+
+```bash
+npm install --no-save qrcode jsqr pngjs
+```
+
+```bash
+node share/build.js
+```
