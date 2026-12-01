@@ -1,0 +1,219 @@
+<title>Seven Minutes Review</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* VOICE work: an editor's proof sheet for devotional content
+   IDEA a printer's proof with a tally board: every item gets a mark
+   PICTURE the tally grid, one cell per item, rows by passage, filled as decisions land
+   COLOUR white / lapis night, lapis approved, gold needs change, red flagged, grey pending
+   TYPE Georgia-style serif for scripture and items, system sans for controls
+   LAYOUT title + tally across the top, then passages stacked with items in one column */
+:root{color-scheme:light;--bg:#fff;--ink:#141a33;--mute:#5a6080;--lap:#2445c9;--onlap:#fff;--lapsoft:#e9edfc;--gold:#a87b12;--goldsoft:#f6ecd2;--red:#b3261e;--redsoft:#fbe9e7;--line:#dfe3f0;--card:#fff;--pend:#e4e7f1}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0b1230;--ink:#eef0fa;--mute:#a6acc8;--lap:#8aa2ff;--onlap:#0b1230;--lapsoft:#18214d;--gold:#e3b94a;--goldsoft:#2a2615;--red:#ff8a80;--redsoft:#3a1a1a;--line:#26305e;--card:#111a40;--pend:#232c58}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0b1230;--ink:#eef0fa;--mute:#a6acc8;--lap:#8aa2ff;--onlap:#0b1230;--lapsoft:#18214d;--gold:#e3b94a;--goldsoft:#2a2615;--red:#ff8a80;--redsoft:#3a1a1a;--line:#26305e;--card:#111a40;--pend:#232c58}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(22px,3vw,44px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:980px;margin:0 auto}
+h1{font:600 clamp(32px,4.4vw,46px)/1.05 Georgia,"Times New Roman",serif;letter-spacing:-.02em;margin:0 0 8px}
+.lede{color:var(--mute);margin:0 0 20px;max-width:68ch}
+.note{background:var(--goldsoft);border-radius:12px;padding:10px 14px;margin:0 0 16px;font-size:15px}
+.tally{display:grid;gap:8px;margin-bottom:10px}
+.trow{display:grid;grid-template-columns:minmax(8em,13em) minmax(0,1fr) auto;gap:12px;align-items:center}
+.trow a{color:var(--ink);text-decoration:none;font:500 15px/1.2 Georgia,serif}
+.trow a:hover{color:var(--lap)}
+.cells{display:flex;flex-wrap:wrap;gap:3px}
+.cells i{width:14px;height:14px;border-radius:3px;background:var(--pend)}
+.cells i.approved{background:var(--lap)}.cells i.change{background:var(--gold)}.cells i.flag{background:var(--red)}
+.tc{font-size:13px;color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--mute);margin:12px 0 0}
+.legend span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--pend)}
+.legend .a::before{background:var(--lap)}.legend .c::before{background:var(--gold)}.legend .f::before{background:var(--red)}
+.totals{font:600 15px system-ui;margin-top:6px}
+.filters{position:sticky;top:env(safe-area-inset-top,0px);z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding-block:10px;display:flex;gap:6px;flex-wrap:wrap}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:3}
+.seg{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;font:500 14px system-ui;cursor:pointer}
+.seg[aria-pressed=true]{background:var(--lap);border-color:var(--lap);color:var(--onlap)}
+section.p{padding-top:28px}
+.ph{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:6px}
+.ph h2{font:600 28px/1.1 Georgia,serif;margin:0}
+.ph span{color:var(--mute);font-size:14px}
+details.text{margin:10px 0 4px;font:17px/1.5 Georgia,serif}
+details.text summary{font:500 14px system-ui;color:var(--lap);cursor:pointer;min-height:36px}
+details.text p{margin:0}
+h3{font:600 13px system-ui;color:var(--mute);margin:22px 0 8px}
+.item{border:1px solid var(--line);border-left:5px solid var(--pend);border-radius:12px;padding:14px 16px;margin-bottom:10px;background:var(--card)}
+.item.approved{border-left-color:var(--lap)}.item.change{border-left-color:var(--gold)}.item.flag{border-left-color:var(--red)}
+.ihead{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--mute);margin-bottom:6px}
+.ihead b{font-weight:600}
+.body{font:18px/1.45 Georgia,serif}
+.body p{margin:0 0 6px}
+.ans{color:var(--lap);font-weight:700;border-bottom:2px solid var(--gold)}
+.opts{list-style:none;padding:0;margin:4px 0 6px;font-family:system-ui;font-size:15px}
+.opts li{padding:2px 0}
+.opts li.right::before{content:"✓ ";color:var(--lap);font-weight:700}
+.opts li.wrong::before{content:"✗ ";color:var(--mute)}
+.sub{font:14px/1.45 system-ui;color:var(--mute)}
+.care{display:inline-block;font:600 12px system-ui;color:var(--gold);background:var(--goldsoft);border-radius:6px;padding:2px 8px;margin-bottom:6px}
+ol.ord{margin:0;padding-left:1.6em}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.act{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;font:500 14px system-ui;cursor:pointer}
+.act:hover{border-color:var(--lap)}
+.act[disabled]{opacity:.45;cursor:default}
+.act.on.approved{background:var(--lap);border-color:var(--lap);color:var(--onlap)}
+.act.on.change{background:var(--gold);border-color:var(--gold);color:#fff}
+.act.on.flag{background:var(--red);border-color:var(--red);color:#fff}
+.act:focus-visible,.seg:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.comment{margin-top:10px;display:grid;gap:8px}
+.comment label{font-size:13px;color:var(--mute)}
+textarea{font:16px/1.45 system-ui;width:100%;min-height:76px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink)}
+.saved{font-size:13px;color:var(--mute)}
+.said{margin-top:8px;font-size:14px;background:var(--lapsoft);border-radius:8px;padding:8px 10px;white-space:pre-wrap}
+.bulk{margin:14px 0 0;display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:14px}
+.empty{color:var(--mute);font-size:15px;padding:8px 0}
+@media (max-width:600px){.trow{grid-template-columns:minmax(0,1fr) auto}.cells{grid-column:1/-1;grid-row:2}.cells i{width:12px;height:12px}}
+</style>
+
+<div class="band"><div class="wrap">
+<h1>Seven Minutes quiz review</h1>
+<p class="lede">Every generated item for the seven sessions: check questions, recall blanks, phrase order, closing lines and the notes behind them. Approve it, mark it as needing a change (say what), or flag it. Decisions save as you go, and Claude reads them back to update the app.</p>
+<p class="note" id="status">Connecting to saved reviews…</p>
+<div class="tally" id="tally"></div>
+<div class="legend"><span class="a">Approved</span><span class="c">Needs a change</span><span class="f">Flagged</span><span>To review</span></div>
+<p class="totals" id="totals"></p>
+</div></div>
+<div class="band" style="padding-block:0"><div class="wrap">
+<div class="filters" role="toolbar" aria-label="Show items" id="filters"></div>
+<div id="list"></div>
+<p class="sub" style="margin:32px 0">Scripture: Berean Standard Bible, public domain. Word data: STEPBible.org, CC BY 4.0. In typed recall (day 7), learners type the answer with its first letter shown; on day 3 they choose from five words, which adds two other answers from the same passage to the wrong choices listed here.</p>
+</div></div>
+
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const KIND = {check: 'Check question', cloze: 'Recall blank', order: 'Phrase order', carry: 'Line to carry', note: 'Note'};
+const GROUPS = [['check', 'Check questions'], ['cloze', 'Recall blanks'], ['order', 'Phrase order'], ['carry', 'Lines to carry'], ['note', 'Notes']];
+const FILTERS = [['all', 'All'], ['pending', 'To review'], ['change', 'Needs a change'], ['flag', 'Flagged'], ['approved', 'Approved']];
+const esc = t => String(t ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const key = id => id.replace(/\//g, '~');
+let reviews = {}, db = null, canWrite = false, filter = 'all', open = {}, bulk = null, busy = {};
+try { filter = localStorage.getItem('sm-review-filter') || 'all'; } catch (e) {}
+
+const items = [];
+D.passages.forEach(p => {
+  p.check.forEach(x => items.push({p, kind: 'check', x}));
+  p.cloze.forEach(x => items.push({p, kind: 'cloze', x}));
+  items.push({p, kind: 'order', x: p.order});
+  p.carry.forEach(x => items.push({p, kind: 'carry', x}));
+  p.notes.forEach(x => items.push({p, kind: 'note', x}));
+});
+const st = it => (reviews[key(it.x.id)] || {}).status || 'pending';
+
+function bodyOf(it) {
+  const x = it.x;
+  if (it.kind === 'check') return `<p>${esc(x.q)}</p><ul class="opts">${x.options.map((o, i) => `<li class="${i === x.answer ? 'right' : 'wrong'}">${esc(o)}</li>`).join('')}</ul><p class="sub">Shown after answering: ${esc(x.explain)}</p>`;
+  if (it.kind === 'cloze') { const [a, b] = x.text.split('___'); return `<p>${esc(a)}<span class="ans">${esc(x.answer)}</span>${esc(b)}</p><p class="sub">Wrong choices: ${x.distractors.map(esc).join(', ')}</p>`; }
+  if (it.kind === 'order') return `<ol class="ord">${x.phrases.map(t => `<li>${esc(t)}</li>`).join('')}</ol>`;
+  if (it.kind === 'carry') return `<p>“${esc(x.line)}”</p><p class="sub">Question: ${esc(x.question)}</p>`;
+  return `${x.kind === 'care' ? '<span class="care">Reading with care</span>' : ''}<p><i>${esc(x.phrase)}</i></p><p class="sub" style="font-size:15px;color:var(--ink)">${esc(x.text)}</p>${x.sources && x.sources.length ? `<p class="sub">Sources: ${x.sources.map(esc).join(' · ')}</p>` : ''}`;
+}
+function itemHTML(it, n) {
+  const id = it.x.id, s = st(it), r = reviews[key(id)] || {};
+  const showBox = open[id] || ((s === 'change' || s === 'flag') && !r.comment);
+  const dis = canWrite && !busy[id] ? '' : 'disabled';
+  return `<article class="item ${s === 'pending' ? '' : s}" id="i-${key(id)}">
+    <div class="ihead"><b>${KIND[it.kind]}${n ? ' ' + n : ''}</b><span>${esc(id)}</span></div>
+    <div class="body">${bodyOf(it)}</div>
+    ${r.comment && !open[id] ? `<div class="said">${esc(r.comment)}</div>` : ''}
+    <div class="acts">
+      <button class="act ${s === 'approved' ? 'on approved' : ''}" data-set="approved" data-id="${esc(id)}" ${dis}>Approve</button>
+      <button class="act ${s === 'change' ? 'on change' : ''}" data-set="change" data-id="${esc(id)}" ${dis}>Needs a change</button>
+      <button class="act ${s === 'flag' ? 'on flag' : ''}" data-set="flag" data-id="${esc(id)}" ${dis}>Flag</button>
+      ${r.comment && !open[id] && canWrite ? `<button class="act" data-edit="${esc(id)}">Edit note</button>` : ''}
+    </div>
+    ${showBox && canWrite ? `<form class="comment" data-id="${esc(id)}"><label for="c-${key(id)}">${s === 'flag' ? 'What’s the concern?' : 'What should change? Suggested wording is welcome.'}</label>
+      <textarea id="c-${key(id)}">${esc(r.comment || '')}</textarea><div class="acts" style="margin:0"><button class="act on approved" type="submit">Save note</button></div></form>` : ''}
+  </article>`;
+}
+function render() {
+  const counts = {approved: 0, change: 0, flag: 0, pending: 0};
+  items.forEach(it => counts[st(it)]++);
+  document.getElementById('tally').innerHTML = D.passages.map(p => {
+    const mine = items.filter(it => it.p === p);
+    const done = mine.filter(it => st(it) !== 'pending').length;
+    return `<div class="trow"><a href="#p-${esc(p.id)}">${esc(p.title)}</a><div class="cells">${mine.map(it => `<i class="${st(it)}" title="${esc(it.x.id)}"></i>`).join('')}</div><span class="tc">${done}/${mine.length}</span></div>`;
+  }).join('');
+  document.getElementById('totals').textContent = `${items.length - counts.pending} of ${items.length} reviewed · ${counts.approved} approved · ${counts.change} need a change · ${counts.flag} flagged`;
+  document.getElementById('filters').innerHTML = FILTERS.map(([k, l]) => `<button class="seg" aria-pressed="${filter === k}" data-filter="${k}">${l}${k === 'all' ? '' : ' ' + counts[k]}</button>`).join('');
+  const show = it => filter === 'all' || st(it) === filter;
+  document.getElementById('list').innerHTML = D.passages.map(p => {
+    const mine = items.filter(it => it.p === p);
+    const pending = mine.filter(it => st(it) === 'pending').length;
+    const groups = GROUPS.map(([k, label]) => {
+      const g = mine.filter(it => it.kind === k);
+      const vis = g.filter(show);
+      if (!vis.length) return '';
+      return `<h3>${label}</h3>` + vis.map(it => itemHTML(it, g.length > 1 ? g.indexOf(it) + 1 : 0)).join('');
+    }).join('');
+    const text = p.verses.map(v => v.lines.map(([, t], i) => `<p>${i ? '' : `<sup>${v.v}</sup> `}${esc(t)}</p>`).join('')).join('');
+    const bulkUI = !canWrite || !pending ? '' : bulk === p.id
+      ? `<div class="bulk">Approve the ${pending} item${pending > 1 ? 's' : ''} still to review in ${esc(p.title)}? <button class="act on approved" data-bulkyes="${esc(p.id)}">Approve ${pending}</button><button class="act" data-bulkno="1">Cancel</button></div>`
+      : `<div class="bulk"><button class="act" data-bulk="${esc(p.id)}">Approve all remaining (${pending})</button></div>`;
+    return `<section class="p" id="p-${esc(p.id)}"><div class="ph"><h2>${esc(p.title)}</h2><span>${esc(p.ref)} · week ${p.week}</span></div>
+      <details class="text"><summary>Show the passage (BSB)</summary>${text}</details>${bulkUI}
+      ${groups || '<p class="empty">Nothing here in this view.</p>'}</section>`;
+  }).join('');
+}
+async function write(id, body) {
+  busy[id] = true; render();
+  try {
+    await db.doc('reviews/' + key(id)).set({...body, item: id, at: new Date().toISOString()});
+  } catch (e) {
+    status(e && e.code === 'invalid_argument' ? 'You can view these reviews but not change them.' : 'That decision didn’t save. Try again in a moment.');
+    if (e && e.code === 'invalid_argument') canWrite = false;
+  }
+  busy[id] = false; render();
+}
+function status(t) { const el = document.getElementById('status'); el.textContent = t; el.hidden = !t; }
+
+document.addEventListener('click', async e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.filter) { filter = b.dataset.filter; try { localStorage.setItem('sm-review-filter', filter); } catch (er) {} render(); return; }
+  if (b.dataset.edit) { open[b.dataset.edit] = true; render(); return; }
+  if (b.dataset.bulk) { bulk = b.dataset.bulk; render(); return; }
+  if (b.dataset.bulkno) { bulk = null; render(); return; }
+  if (b.dataset.bulkyes) {
+    const pid = b.dataset.bulkyes; bulk = null;
+    for (const it of items.filter(it => it.p.id === pid && st(it) === 'pending')) await write(it.x.id, {status: 'approved', comment: ''});
+    return;
+  }
+  if (b.dataset.set && db && canWrite) {
+    const id = b.dataset.id, s = b.dataset.set, prev = reviews[key(id)] || {};
+    if (s !== 'approved') open[id] = true; else delete open[id];
+    await write(id, {status: s, comment: s === 'approved' ? '' : (prev.comment || '')});
+  }
+});
+document.addEventListener('submit', async e => {
+  const f = e.target.closest('form.comment'); if (!f) return;
+  e.preventDefault();
+  const id = f.dataset.id, r = reviews[key(id)] || {status: 'change'};
+  const text = f.querySelector('textarea').value.trim();
+  delete open[id];
+  await write(id, {status: r.status === 'approved' ? 'change' : r.status, comment: text});
+});
+
+render();
+(async () => {
+  try { db = window.claude && window.claude.use ? await window.claude.use('db') : null; } catch (e) { db = null; }
+  if (!db) { status('Saving isn’t available in this view. Open the page on claude.ai, signed in, to record decisions.'); return; }
+  canWrite = true;
+  const timer = setTimeout(() => status('Can’t reach saved reviews yet. Decisions shown may be out of date.'), 10000);
+  db.collection('reviews').onSnapshot(snap => {
+    if (!snap.metadata.fromCache) { clearTimeout(timer); status(''); }
+    const next = {};
+    snap.docs.forEach(d => { next[d.id] = d.data(); });
+    reviews = next; render();
+  }, err => { clearTimeout(timer); status('Saved reviews couldn’t be loaded (' + err.code + ').'); });
+})();
+}
+</script>

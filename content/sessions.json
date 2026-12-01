@@ -1,0 +1,232 @@
+[
+{
+ "id": "lords-prayer",
+ "week": 1,
+ "title": "The Lord’s Prayer",
+ "ref": "Matthew 6:9–13",
+ "leadIn": "So then, this is how you should pray:",
+ "settle": "Jesus taught these words in the Sermon on the Mount, just after warning against prayers that babble on: “your Father knows what you need before you ask Him” (Matthew 6:8).",
+ "notes": [
+  {"phrase": "Our Father in heaven", "text": "“Our”, not “my”: the prayer is plural from its first word, so even prayed alone it is prayed with others. Jesus’ own prayer, “Abba, Father” (Mark 14:36), shows how close this address is. Scripture also uses a mother’s love for God: “As a mother comforts her son, so will I comfort you” (Isaiah 66:13).", "sources": ["Mark 14:36", "Isaiah 66:13"]},
+  {"phrase": "hallowed be Your name", "text": "In Greek this is a request, not a statement: may Your name be treated as holy. Ezekiel pictures God showing “the holiness of My great name” to the nations (Ezekiel 36:23). The prayer starts with God’s honour before our needs.", "sources": ["Ezekiel 36:23"]},
+  {"phrase": "Your kingdom come, Your will be done", "text": "Two short requests with one horizon: “on earth as it is in heaven.” The prayer asks for God’s ways to be lived here, among people and in the world, not only hoped for later.", "sources": []},
+  {"phrase": "our daily bread", "text": "The word translated “daily”, epiousios, is almost unknown outside this prayer, and its meaning is debated: bread for today, the bread we need, or bread for tomorrow. It recalls the manna, when people gathered “enough for that day” (Exodus 16:4).", "sources": ["Exodus 16:4"]},
+  {"phrase": "forgive us our debts", "text": "Matthew says “debts”; Luke’s version says “sins” (Luke 11:4), and many churches pray “trespasses”. The Greek verb means to release, as a debt is cancelled. It is the one line Jesus comments on straight afterwards (Matthew 6:14–15).", "sources": ["Luke 11:4", "Matthew 6:14–15"]},
+  {"phrase": "deliver us from the evil one", "kind": "care", "text": "The word for “temptation” also means testing or trial. The last line can be read “from evil” or “from the evil one”; the BSB prints one and gives the other in a footnote. The familiar ending, “For Yours is the kingdom…”, is not in the earliest manuscripts. It echoes David’s prayer (1 Chronicles 29:11), and many churches pray it.", "sources": ["1 Chronicles 29:11", "BSB footnote on Matthew 6:13"]}
+ ],
+ "check": [
+  {"q": "In Luke’s version of this prayer, which word stands where Matthew has “debts”?", "options": ["sins", "trespasses", "wrongs"], "answer": 0, "explain": "Luke 11:4 reads “forgive us our sins.” “Trespasses” is the wording many churches use in worship."},
+  {"q": "What does the opening word “Our” tell us?", "options": ["The prayer is shared, even when prayed alone", "It was only for the twelve disciples", "It should only be prayed in church"], "answer": 0, "explain": "The whole prayer is plural: our Father, our bread, our debts."}
+ ],
+ "cloze": [
+  {"text": "hallowed be Your ___.", "answer": "name", "distractors": ["word", "house"]},
+  {"text": "on earth as it is in ___.", "answer": "heaven", "distractors": ["glory", "Zion"]},
+  {"text": "Give us this day our daily ___.", "answer": "bread", "distractors": ["grace", "light"]},
+  {"text": "And forgive us our ___,", "answer": "debts", "distractors": ["doubts", "fears"]},
+  {"text": "but deliver us from the evil ___.", "answer": "one", "distractors": ["day", "world"]}
+ ],
+ "order": ["Our Father in heaven", "hallowed be Your name", "Your kingdom come", "Your will be done", "Give us this day our daily bread", "And forgive us our debts", "And lead us not into temptation", "but deliver us from the evil one"],
+ "carry": [
+  {"line": "Give us this day our daily bread", "question": "What is enough for today, and can I leave tomorrow for tomorrow?"},
+  {"line": "as we also have forgiven our debtors", "question": "Is there a debt, large or small, I could release today?"},
+  {"line": "Your will be done, on earth as it is in heaven", "question": "Where could I help heaven’s ways be lived on earth today?"},
+  {"line": "hallowed be Your name", "question": "Where might I notice something holy in an ordinary hour?"}
+ ]
+},
+{
+ "id": "psalm-23",
+ "week": 2,
+ "title": "The Shepherd Psalm",
+ "ref": "Psalm 23",
+ "superscription": "A Psalm of David.",
+ "settle": "A psalm of trust. Shepherding was everyday work in ancient Israel, and the prophets called Israel’s leaders shepherds, faithful or not (Ezekiel 34:2).",
+ "notes": [
+  {"phrase": "The LORD is my shepherd", "text": "“LORD” in capitals stands for God’s personal name in Hebrew, which many Jewish and Christian readers do not say aloud out of reverence. Ezekiel pictures God as the shepherd who tends the flock when human leaders fail: “I will tend My flock” (Ezekiel 34:15).", "sources": ["Ezekiel 34:15"]},
+  {"phrase": "He restores my soul", "text": "“Soul” translates nephesh, a word for the whole living self, breath and life, not only an inner spirit. The line can be heard as: He brings me back to life.", "sources": []},
+  {"phrase": "the valley of the shadow of death", "text": "One Hebrew word, tsalmavet, lies behind “the shadow of death”; it can also mean “deep darkness”, as the BSB footnote says. The psalm does not promise a way around the valley, but company in it: “for You are with me.”", "sources": ["BSB footnote on Psalm 23:4"]},
+  {"phrase": "a table before me in the presence of my enemies", "text": "The scene moves from pasture to a host’s table. Oil on the head and a full cup were signs of honoured welcome (compare Luke 7:46). Trouble is not removed; the guest is honoured in the middle of it.", "sources": ["Luke 7:46"]},
+  {"phrase": "goodness and mercy will follow me", "text": "“Follow” is stronger in Hebrew: the verb means to pursue, a word often used of enemies giving chase. Here it is goodness and hesed, God’s faithful, covenant love, that chase the psalmist down.", "sources": []},
+  {"phrase": "I will dwell in the house of the LORD forever", "kind": "care", "text": "As the Hebrew is vowelled, the verb reads “I will return”; ancient translators read “I will dwell”. “Forever” is literally “for a length of days” (BSB footnote). This psalm is often read at funerals, so for anyone grieving, the valley line may land with weight.", "sources": ["BSB footnote on Psalm 23:6"]}
+ ],
+ "check": [
+  {"q": "The Hebrew verb behind “follow me” in verse 6 most nearly means…", "options": ["pursue", "wander after", "watch over"], "answer": 0, "explain": "It is a chasing word. Goodness and faithful love pursue the psalmist."},
+  {"q": "What does the psalm promise in the dark valley?", "options": ["Company: “You are with me”", "A way around it", "That it will be short"], "answer": 0, "explain": "The valley is not avoided. God is present in it."}
+ ],
+ "cloze": [
+  {"text": "The LORD is my ___;", "answer": "shepherd", "distractors": ["keeper", "light"]},
+  {"text": "He restores my ___;", "answer": "soul", "distractors": ["strength", "hope"]},
+  {"text": "I will fear no ___,", "answer": "evil", "distractors": ["foe", "harm"]},
+  {"text": "You anoint my head with ___;", "answer": "oil", "distractors": ["wine", "water"]},
+  {"text": "Surely goodness and ___ will follow me", "answer": "mercy", "distractors": ["peace", "glory"]}
+ ],
+ "order": ["The LORD is my shepherd", "He makes me lie down in green pastures", "He leads me beside quiet waters", "He restores my soul", "I walk through the valley of the shadow of death", "You prepare a table before me", "my cup overflows", "Surely goodness and mercy will follow me"],
+ "carry": [
+  {"line": "I shall not want", "question": "What do I already have enough of today?"},
+  {"line": "He leads me beside quiet waters", "question": "Where could I find five quiet minutes later today?"},
+  {"line": "for You are with me", "question": "Who could I keep company in a hard place this week?"},
+  {"line": "my cup overflows", "question": "What has overflowed for me lately that I haven’t noticed?"}
+ ]
+},
+{
+ "id": "beatitudes",
+ "week": 3,
+ "title": "The Beatitudes",
+ "ref": "Matthew 5:3–10",
+ "settle": "Jesus went up the mountain, sat down and began to teach (Matthew 5:1–2). These blessings open the Sermon on the Mount. Luke has a shorter set, spoken directly: “Blessed are you who are poor” (Luke 6:20).",
+ "notes": [
+  {"phrase": "Blessed are the poor in spirit", "text": "“Blessed” (makarioi) announces a state, not a reward to be earned: these people are already in a good place with God. Luke names the poor plainly (Luke 6:20); Matthew’s “in spirit” widens the circle to all who know their need, without cancelling Luke’s.", "sources": ["Luke 6:20"]},
+  {"phrase": "Blessed are those who mourn", "text": "This blessing does not tell mourners to cheer up. It promises that they will be comforted, and it names grief as a place where God is near.", "sources": []},
+  {"phrase": "Blessed are the meek", "text": "Meek is not weak. The BSB footnote offers “those who exercise strength under control”. The line echoes Psalm 37:11: “the meek will inherit the land.”", "sources": ["BSB footnote on Matthew 5:5", "Psalm 37:11"]},
+  {"phrase": "hunger and thirst for righteousness", "text": "The Greek word for righteousness also carries the sense of justice, of things being put right. To hunger for it is to want the world, and ourselves, set right as badly as we want food and water.", "sources": []},
+  {"phrase": "Blessed are the peacemakers", "text": "Not peacekeepers who avoid conflict, but peacemakers who do the work of reconciliation. “Sons of God” translates a Greek plural that is often rendered “children of God”, and the promise is for all who make peace.", "sources": []},
+  {"phrase": "Blessed are those who are persecuted", "kind": "care", "text": "This is a word of solidarity with people who suffer for doing right, not a command to accept abuse. The same sermon calls for active, courageous love, even of enemies (Matthew 5:44). The passage goes on with “Blessed are you…” in verses 11–12, addressed straight to the listeners.", "sources": ["Matthew 5:44", "Matthew 5:11–12"]}
+ ],
+ "check": [
+  {"q": "In Luke’s version, who is called blessed in the first beatitude?", "options": ["“You who are poor”", "“The poor in spirit”", "“The humble of heart”"], "answer": 0, "explain": "Luke 6:20: “Blessed are you who are poor, for yours is the kingdom of God.”"},
+  {"q": "What does “Blessed” announce in these sayings?", "options": ["A good place people are already in", "A reward for good behaviour", "A wish for good luck"], "answer": 0, "explain": "The beatitudes describe God’s favour toward people the world overlooks."}
+ ],
+ "cloze": [
+  {"text": "Blessed are those who ___, for they will be comforted.", "answer": "mourn", "distractors": ["wait", "pray"]},
+  {"text": "Blessed are the meek, for they will inherit the ___.", "answer": "earth", "distractors": ["kingdom", "heavens"]},
+  {"text": "Blessed are the merciful, for they will be shown ___.", "answer": "mercy", "distractors": ["favor", "grace"]},
+  {"text": "Blessed are the pure in heart, for they will see ___.", "answer": "God", "distractors": ["light", "glory"]},
+  {"text": "Blessed are the ___, for they will be called sons of God.", "answer": "peacemakers", "distractors": ["faithful", "humble"]}
+ ],
+ "order": ["Blessed are the poor in spirit", "Blessed are those who mourn", "Blessed are the meek", "Blessed are those who hunger and thirst for righteousness", "Blessed are the merciful", "Blessed are the pure in heart", "Blessed are the peacemakers", "Blessed are those who are persecuted"],
+ "carry": [
+  {"line": "Blessed are those who mourn", "question": "Who do I know who is grieving, and how could I be near them?"},
+  {"line": "Blessed are the merciful", "question": "Where could I choose mercy over being right today?"},
+  {"line": "Blessed are the peacemakers", "question": "Is there one small piece of peace I could make today?"},
+  {"line": "hunger and thirst for righteousness", "question": "What injustice, near or far, do I most want set right?"}
+ ]
+},
+{
+ "id": "priestly-blessing",
+ "week": 4,
+ "title": "The Priestly Blessing",
+ "ref": "Numbers 6:24–26",
+ "settle": "God gives Aaron and his sons these words to bless the people (Numbers 6:23). They are still spoken today in synagogues and churches around the world.",
+ "notes": [
+  {"phrase": "May the LORD bless you", "text": "In Hebrew, “you” is singular throughout, though the blessing is spoken over the whole people. Each person is blessed individually, within the community.", "sources": []},
+  {"phrase": "and keep you", "text": "“Keep” is a guarding word: a watchman keeping a city, a shepherd keeping a flock. The same verb runs through Psalm 121: “The LORD is your keeper” (Psalm 121:5).", "sources": ["Psalm 121:5"]},
+  {"phrase": "cause His face to shine upon you", "text": "A shining face is a face turned toward you in favour, like a smile. Israel’s psalms pray for it: “cause Your face to shine upon us” (Psalm 80:3).", "sources": ["Psalm 80:3"]},
+  {"phrase": "and be gracious to you", "text": "Grace is kindness that is given, not earned. God describes God’s own self the same way: “compassionate and gracious” (Exodus 34:6).", "sources": ["Exodus 34:6"]},
+  {"phrase": "lift up His countenance toward you and give you peace", "text": "“Countenance” is again “face”: God turns toward you. “Peace” is shalom, which means more than quiet: wholeness, health, everything being as it should be.", "sources": []},
+  {"phrase": "So they shall put My name on the Israelites", "kind": "care", "text": "The next verse says the blessing puts God’s name on the people (Numbers 6:27). This blessing belongs first to Israel and is still spoken in Jewish worship. Christians who use it are borrowing a gift, not replacing its first owners.", "sources": ["Numbers 6:27"]}
+ ],
+ "check": [
+  {"q": "In this blessing, “countenance” means…", "options": ["face", "word", "hand"], "answer": 0, "explain": "Verses 25 and 26 both speak of God’s face turned toward you."},
+  {"q": "“Peace” here translates shalom, which means…", "options": ["wholeness, everything as it should be", "silence", "only the end of a war"], "answer": 0, "explain": "Shalom is peace in the fullest sense: well-being for the whole person and community."}
+ ],
+ "cloze": [
+  {"text": "May the LORD bless you and ___ you;", "answer": "keep", "distractors": ["guide", "hold"]},
+  {"text": "may the LORD cause His ___ to shine upon you", "answer": "face", "distractors": ["light", "love"]},
+  {"text": "and be ___ to you;", "answer": "gracious", "distractors": ["faithful", "merciful"]},
+  {"text": "may the LORD lift up His ___ toward you", "answer": "countenance", "distractors": ["banner", "hand"]},
+  {"text": "and give you ___.", "answer": "peace", "distractors": ["rest", "life"]}
+ ],
+ "order": ["May the LORD bless you", "and keep you", "may the LORD cause His face to shine upon you", "and be gracious to you", "may the LORD lift up His countenance toward you", "and give you peace"],
+ "carry": [
+  {"line": "May the LORD bless you and keep you", "question": "Who could I quietly bless today, in words or in kindness?"},
+  {"line": "cause His face to shine upon you", "question": "Who might need to see a kind face from me today?"},
+  {"line": "and give you peace", "question": "What would wholeness look like in one corner of my life?"}
+ ]
+},
+{
+ "id": "micah-6",
+ "week": 5,
+ "title": "What the Lord Requires",
+ "ref": "Micah 6:6–8",
+ "settle": "Micah pictures God bringing a case against the people, with the mountains as the jury (Micah 6:1–2). In these verses a worshipper asks what God really wants.",
+ "notes": [
+  {"phrase": "With what shall I come before the LORD", "text": "The questions escalate: year-old calves, then thousands of rams, then rivers of oil. The speaker tries to reach God by giving more and more.", "sources": []},
+  {"phrase": "Shall I present my firstborn", "text": "The questions reach the unthinkable: offering a child. The excess is the point. No gift could buy what God asks, and the answer that follows is simpler and harder.", "sources": []},
+  {"phrase": "He has shown you, O man", "text": "“O man” is adam, the word for a human being of any sex; it can be translated “O mortal” or “O humankind”. And the answer is not new or secret: it has already been shown.", "sources": []},
+  {"phrase": "to act justly", "text": "Justice is mishpat: fair dealing, right judgment, and protection for people with no one to speak for them. Amos wants it to “roll on like a river” (Amos 5:24).", "sources": ["Amos 5:24"]},
+  {"phrase": "to love mercy", "text": "“Mercy” is hesed, the steadfast, loyal love God shows to the covenant people. Micah asks us not only to do it but to love it. Hosea says the same: “I desire mercy, not sacrifice” (Hosea 6:6).", "sources": ["Hosea 6:6"]},
+  {"phrase": "and to walk humbly with your God", "kind": "care", "text": "“Humbly” translates a rare word meaning modestly or attentively. This verse is sometimes read as Christian ethics set against Jewish ritual, which misreads it. Micah is Israel’s own prophet, and the Torah already asks the same (Deuteronomy 10:12). The prophets challenge worship without justice, not worship itself.", "sources": ["Deuteronomy 10:12"]}
+ ],
+ "check": [
+  {"q": "Which three things does Micah 6:8 name?", "options": ["Act justly, love mercy, walk humbly", "Pray, fast, give", "Sacrifice, obey, worship"], "answer": 0, "explain": "Justice, loyal love, and a humble walk with God."},
+  {"q": "In Micah 6:8, “O man” translates adam, which means…", "options": ["a human being, any person", "a male leader", "a priest"], "answer": 0, "explain": "Adam is the ordinary word for a human being. The question is put to everyone."}
+ ],
+ "cloze": [
+  {"text": "Should I come to Him with burnt ___,", "answer": "offerings", "distractors": ["prayers", "songs"]},
+  {"text": "Shall I present my ___ for my transgression,", "answer": "firstborn", "distractors": ["silver", "flock"]},
+  {"text": "He has shown you, O man, what is ___.", "answer": "good", "distractors": ["holy", "true"]},
+  {"text": "but to act ___, to love mercy,", "answer": "justly", "distractors": ["wisely", "boldly"]},
+  {"text": "and to walk ___ with your God?", "answer": "humbly", "distractors": ["gladly", "daily"]}
+ ],
+ "order": ["With what shall I come before the LORD", "Should I come to Him with burnt offerings", "Would the LORD be pleased with thousands of rams", "Shall I present my firstborn", "He has shown you, O man, what is good", "to act justly", "to love mercy", "to walk humbly with your God"],
+ "carry": [
+  {"line": "to act justly", "question": "What is one fair thing I can do today, especially for someone with less power?"},
+  {"line": "to love mercy", "question": "Who needs my loyalty and kindness, not my judgment?"},
+  {"line": "to walk humbly with your God", "question": "What would it mean to walk at God’s pace today?"}
+ ]
+},
+{
+ "id": "love-is-patient",
+ "week": 6,
+ "title": "Love Is Patient",
+ "ref": "1 Corinthians 13:4–8",
+ "trim": {"8": "Love never fails."},
+ "settle": "Paul wrote this to a church divided by quarrels (1 Corinthians 1:10–11). It is often read at weddings, but it was first written to a congregation learning to live together.",
+ "notes": [
+  {"phrase": "Love is patient, love is kind", "text": "In Greek these are verbs: love waits patiently, love acts kindly. Paul describes love by what it does, not by how it feels.", "sources": []},
+  {"phrase": "It does not envy, it does not boast, it is not proud", "text": "These were the Corinthian church’s own troubles. Its members competed over whose spiritual gifts mattered most. Paul has just promised to show them “the most excellent way” (1 Corinthians 12:31).", "sources": ["1 Corinthians 12:31"]},
+  {"phrase": "it keeps no account of wrongs", "text": "“Keeps account” is a bookkeeper’s word: to count, to reckon. Love does not keep a running ledger of other people’s failures.", "sources": []},
+  {"phrase": "Love takes no pleasure in evil, but rejoices in the truth", "text": "Love is not the same as niceness. It cares about what is true and right, and it is not glad when others go wrong.", "sources": []},
+  {"phrase": "It bears all things… endures all things", "kind": "care", "text": "These words describe love’s strength, not a duty to put up with harm. They have sometimes been used to keep people in abusive relationships, which misuses them. Love that “takes no pleasure in evil” does not ask anyone to stay unsafe.", "sources": []},
+  {"phrase": "Love never fails", "text": "Verse 8 continues: prophecies, tongues and knowledge will pass, but love remains. The chapter ends: “faith, hope, and love; but the greatest of these is love” (1 Corinthians 13:13).", "sources": ["1 Corinthians 13:13"]}
+ ],
+ "check": [
+  {"q": "Who were these words first written to?", "options": ["A divided church in Corinth", "A couple on their wedding day", "Paul’s own family"], "answer": 0, "explain": "Paul was writing to a congregation torn by quarrels (1 Corinthians 1:10–11)."},
+  {"q": "“It keeps no account of wrongs” uses a word from…", "options": ["bookkeeping: counting and reckoning", "the law courts", "farming"], "answer": 0, "explain": "The verb means to count or reckon. Love does not keep a ledger."}
+ ],
+ "cloze": [
+  {"text": "Love is patient, love is ___.", "answer": "kind", "distractors": ["gentle", "wise"]},
+  {"text": "It does not envy, it does not ___,", "answer": "boast", "distractors": ["complain", "judge"]},
+  {"text": "it keeps no account of ___.", "answer": "wrongs", "distractors": ["debts", "sins"]},
+  {"text": "Love takes no pleasure in evil, but rejoices in the ___.", "answer": "truth", "distractors": ["light", "good"]},
+  {"text": "Love never ___.", "answer": "fails", "distractors": ["ends", "tires"]}
+ ],
+ "order": ["Love is patient", "love is kind", "It does not envy", "it is not proud", "it keeps no account of wrongs", "rejoices in the truth", "It bears all things", "Love never fails"],
+ "carry": [
+  {"line": "Love is patient", "question": "Where will my patience be tested today, and how could I wait well?"},
+  {"line": "it keeps no account of wrongs", "question": "Is there a ledger I have been keeping that I could close?"},
+  {"line": "rejoices in the truth", "question": "Where could I be both truthful and kind today?"}
+ ]
+},
+{
+ "id": "the-word",
+ "week": 7,
+ "title": "The Word Became Flesh",
+ "ref": "John 1:1–5, 14",
+ "settle": "John’s Gospel opens like Genesis: “In the beginning.” Instead of a birth story, it starts before creation, with the Word.",
+ "notes": [
+  {"phrase": "In the beginning was the Word", "text": "The opening echoes Genesis 1:1. “Word” is logos: speech, reason, the meaning behind things. In Genesis, God speaks and light begins (Genesis 1:3); John names that creative Word.", "sources": ["Genesis 1:1–3"]},
+  {"phrase": "the Word was with God, and the Word was God", "text": "John holds two things together: the Word is with God, and the Word is God. Christians have reflected on this line for centuries, and it is one of the roots of the doctrine of the Trinity.", "sources": []},
+  {"phrase": "In Him was life, and that life was the light of men", "text": "Life and light come together. The Greek word behind “men” means human beings, all people, not only males.", "sources": []},
+  {"phrase": "the darkness has not overcome it", "text": "The verb can mean to overcome or to grasp, as in understand. The BSB footnote gives “comprehended”. Both may be meant: the darkness neither defeats the light nor fully understands it.", "sources": ["BSB footnote on John 1:5"]},
+  {"phrase": "made His dwelling among us", "text": "Literally “pitched His tent”, or “tabernacled” (BSB footnote). It recalls the wilderness tabernacle, when “the glory of the LORD filled the tabernacle” (Exodus 40:34). Now that glory is seen in a human life.", "sources": ["BSB footnote on John 1:14", "Exodus 40:34"]},
+  {"phrase": "full of grace and truth", "kind": "care", "text": "A few lines later John contrasts the law given through Moses with grace and truth through Jesus (John 1:17), a line often read as dismissing Judaism. But “grace and truth” echoes how the Hebrew Scriptures already describe God: “abounding in loving devotion and faithfulness” (Exodus 34:6). Hear it as continuity, not replacement.", "sources": ["John 1:17", "Exodus 34:6"]}
+ ],
+ "check": [
+  {"q": "Which book’s opening do John’s first words echo?", "options": ["Genesis", "Exodus", "Psalms"], "answer": 0, "explain": "“In the beginning” is how Genesis 1:1 opens."},
+  {"q": "“Made His dwelling” is literally…", "options": ["pitched His tent", "built a temple", "bought a house"], "answer": 0, "explain": "The BSB footnote gives “tabernacled among us”, recalling the tent of meeting in the wilderness."}
+ ],
+ "cloze": [
+  {"text": "In the beginning was the ___,", "answer": "Word", "distractors": ["Light", "Spirit"]},
+  {"text": "Through Him all things were ___,", "answer": "made", "distractors": ["known", "given"]},
+  {"text": "and that life was the ___ of men.", "answer": "light", "distractors": ["hope", "breath"]},
+  {"text": "and the darkness has not ___ it.", "answer": "overcome", "distractors": ["seen", "hidden"]},
+  {"text": "The Word became ___ and made His dwelling among us.", "answer": "flesh", "distractors": ["light", "king"]}
+ ],
+ "order": ["In the beginning was the Word", "the Word was with God", "the Word was God", "Through Him all things were made", "In Him was life", "The Light shines in the darkness", "The Word became flesh", "full of grace and truth"],
+ "carry": [
+  {"line": "The Light shines in the darkness", "question": "Where have I seen a light that the darkness did not put out?"},
+  {"line": "made His dwelling among us", "question": "Where might God be close in the ordinary places of my day?"},
+  {"line": "full of grace and truth", "question": "Could I offer grace and truth together in one conversation today?"}
+ ]
+}
+]

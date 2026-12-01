@@ -1,0 +1,18 @@
+import sys, re, glob
+D = sys.argv[1]
+REFS = {"Mat.6":range(9,14),"Mat.5":range(3,11),"Psa.23":range(1,7),"Num.6":range(24,27),"Mic.6":range(6,9),"1Co.13":range(4,9),"Jhn.1":[1,2,3,4,5,14]}
+SKIP = re.compile(r"=(T-|CONJ|PREP|P-|PRT)|=H(c|d|Ar|Ap|Ps|Rd|Rp|Rd|To|Tm)")
+for f in sorted(glob.glob(D+"/*.txt")):
+    for line in open(f, encoding="utf-8"):
+        m = re.match(r"(\w+)\.(\d+)\.(\d+)", line)
+        if not m or line.startswith("#"): continue
+        key = f"{m.group(1)}.{m.group(2)}"
+        if key not in REFS or int(m.group(3)) not in REFS[key]: continue
+        c = line.rstrip("\n").split("\t")
+        if "Mat" in key or "1Co" in key or "Jhn" in key:
+            if SKIP.search(c[3]): continue
+            print(f"{key}.{m.group(3)}\t{c[1]}\t{c[2]}\t{c[3]}\t{c[4]}")
+        else:
+            # TAHOT: ref, hebrew, translit, english, strongs, grammar, ...
+            if not any(t in c[4] for t in ["H"]) : continue
+            print(f"{key}.{m.group(3)}\t{c[1]}\t{c[2]}\t{c[3]}\t{c[4]}")

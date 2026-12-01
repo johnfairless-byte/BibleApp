@@ -1,0 +1,749 @@
+[
+ {
+  "id": "lords-prayer",
+  "title": "The Lord’s Prayer",
+  "book": "41MATBSB.usfm",
+  "chapter": 6,
+  "ranges": [
+   [
+    9,
+    13
+   ]
+  ],
+  "verses": [
+   {
+    "v": 9,
+    "lines": [
+     [
+      0,
+      "So then, this is how you should pray:"
+     ],
+     [
+      1,
+      "‘Our Father in heaven,"
+     ],
+     [
+      2,
+      "hallowed be Your name."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 10,
+    "lines": [
+     [
+      1,
+      "Your kingdom come,"
+     ],
+     [
+      2,
+      "Your will be done,"
+     ],
+     [
+      2,
+      "on earth as it is in heaven."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 11,
+    "lines": [
+     [
+      1,
+      "Give us this day our daily bread."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 12,
+    "lines": [
+     [
+      1,
+      "And forgive us our debts,"
+     ],
+     [
+      2,
+      "as we also have forgiven our debtors."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 13,
+    "lines": [
+     [
+      1,
+      "And lead us not into temptation,"
+     ],
+     [
+      2,
+      "but deliver us from the evil one.’"
+     ]
+    ],
+    "notes": [
+     "Or from evil; BYZ and TR include For Yours is the kingdom and the power and the glory, forever. Amen."
+    ]
+   }
+  ],
+  "context": {
+   "before": "Do not be like them, for your Father knows what you need before you ask Him.",
+   "after": "For if you forgive men their trespasses, your heavenly Father will also forgive you."
+  },
+  "headings": [
+   [
+    null,
+    "Giving to the Needy"
+   ],
+   [
+    null,
+    "(Deuteronomy 15:7–11)"
+   ]
+  ]
+ },
+ {
+  "id": "psalm-23",
+  "title": "The Shepherd Psalm",
+  "book": "19PSABSB.usfm",
+  "chapter": 23,
+  "ranges": [
+   [
+    1,
+    6
+   ]
+  ],
+  "verses": [
+   {
+    "v": 1,
+    "lines": [
+     [
+      1,
+      "The LORD is my shepherd;"
+     ],
+     [
+      2,
+      "I shall not want."
+     ]
+    ],
+    "notes": [
+     "See \\+xt Revelation 7:17\\+xt*."
+    ]
+   },
+   {
+    "v": 2,
+    "lines": [
+     [
+      1,
+      "He makes me lie down in green pastures;"
+     ],
+     [
+      2,
+      "He leads me beside quiet waters."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 3,
+    "lines": [
+     [
+      1,
+      "He restores my soul;"
+     ],
+     [
+      2,
+      "He guides me in the paths of righteousness"
+     ],
+     [
+      2,
+      "for the sake of His name."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 4,
+    "lines": [
+     [
+      1,
+      "Even though I walk through the valley of the shadow of death,"
+     ],
+     [
+      2,
+      "I will fear no evil,"
+     ],
+     [
+      1,
+      "for You are with me;"
+     ],
+     [
+      2,
+      "Your rod and Your staff, they comfort me."
+     ]
+    ],
+    "notes": [
+     "Or the valley of deep darkness"
+    ]
+   },
+   {
+    "v": 5,
+    "lines": [
+     [
+      1,
+      "You prepare a table before me"
+     ],
+     [
+      2,
+      "in the presence of my enemies."
+     ],
+     [
+      1,
+      "You anoint my head with oil;"
+     ],
+     [
+      2,
+      "my cup overflows."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 6,
+    "lines": [
+     [
+      1,
+      "Surely goodness and mercy will follow me"
+     ],
+     [
+      2,
+      "all the days of my life,"
+     ],
+     [
+      1,
+      "and I will dwell in the house of the LORD"
+     ],
+     [
+      2,
+      "forever."
+     ]
+    ],
+    "notes": [
+     "Literally for a length of days"
+    ]
+   }
+  ],
+  "context": {
+   "before": "",
+   "after": ""
+  },
+  "headings": [
+   [
+    null,
+    "The LORD Is My Shepherd"
+   ],
+   [
+    null,
+    "(Ezekiel 34:11–24; John 10:1–21)"
+   ],
+   [
+    null,
+    "A Psalm of David."
+   ]
+  ]
+ },
+ {
+  "id": "beatitudes",
+  "title": "The Beatitudes",
+  "book": "41MATBSB.usfm",
+  "chapter": 5,
+  "ranges": [
+   [
+    3,
+    10
+   ]
+  ],
+  "verses": [
+   {
+    "v": 3,
+    "lines": [
+     [
+      1,
+      "“Blessed are the poor in spirit,"
+     ],
+     [
+      2,
+      "for theirs is the kingdom of heaven."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 4,
+    "lines": [
+     [
+      1,
+      "Blessed are those who mourn,"
+     ],
+     [
+      2,
+      "for they will be comforted."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 5,
+    "lines": [
+     [
+      1,
+      "Blessed are the meek,"
+     ],
+     [
+      2,
+      "for they will inherit the earth."
+     ]
+    ],
+    "notes": [
+     "Or Blessed are those who exercise strength under control, for they will inherit the land; see \\+xt Psalms 37:11\\+xt*."
+    ]
+   },
+   {
+    "v": 6,
+    "lines": [
+     [
+      1,
+      "Blessed are those who hunger and thirst for righteousness,"
+     ],
+     [
+      2,
+      "for they will be filled."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 7,
+    "lines": [
+     [
+      1,
+      "Blessed are the merciful,"
+     ],
+     [
+      2,
+      "for they will be shown mercy."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 8,
+    "lines": [
+     [
+      1,
+      "Blessed are the pure in heart,"
+     ],
+     [
+      2,
+      "for they will see God."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 9,
+    "lines": [
+     [
+      1,
+      "Blessed are the peacemakers,"
+     ],
+     [
+      2,
+      "for they will be called sons of God."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 10,
+    "lines": [
+     [
+      1,
+      "Blessed are those who are persecuted because of righteousness,"
+     ],
+     [
+      2,
+      "for theirs is the kingdom of heaven."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "and He began to teach them, saying:",
+   "after": "Blessed are you when people insult you, persecute you, and falsely say all kinds of evil against you because of Me."
+  },
+  "headings": [
+   [
+    null,
+    "The Sermon on the Mount"
+   ],
+   [
+    2,
+    "The Beatitudes"
+   ],
+   [
+    2,
+    "(Psalm 1:1–6; Luke 6:20–23)"
+   ]
+  ]
+ },
+ {
+  "id": "priestly-blessing",
+  "title": "The Priestly Blessing",
+  "book": "04NUMBSB.usfm",
+  "chapter": 6,
+  "ranges": [
+   [
+    24,
+    26
+   ]
+  ],
+  "verses": [
+   {
+    "v": 24,
+    "lines": [
+     [
+      1,
+      "‘May the LORD bless you"
+     ],
+     [
+      2,
+      "and keep you;"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 25,
+    "lines": [
+     [
+      1,
+      "may the LORD cause His face to shine upon you"
+     ],
+     [
+      2,
+      "and be gracious to you;"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 26,
+    "lines": [
+     [
+      1,
+      "may the LORD lift up His countenance toward you"
+     ],
+     [
+      2,
+      "and give you peace.’"
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "“Tell Aaron and his sons: This is how you are to bless the Israelites. Say to them:",
+   "after": "So they shall put My name on the Israelites, and I will bless them.”"
+  },
+  "headings": [
+   [
+    null,
+    "The Nazirite Vow"
+   ],
+   [
+    null,
+    "(Judges 13:1–25)"
+   ]
+  ]
+ },
+ {
+  "id": "micah-6",
+  "title": "What the Lord Requires",
+  "book": "33MICBSB.usfm",
+  "chapter": 6,
+  "ranges": [
+   [
+    6,
+    8
+   ]
+  ],
+  "verses": [
+   {
+    "v": 6,
+    "lines": [
+     [
+      1,
+      "With what shall I come before the LORD"
+     ],
+     [
+      2,
+      "when I bow before the God on high?"
+     ],
+     [
+      1,
+      "Should I come to Him with burnt offerings,"
+     ],
+     [
+      2,
+      "with year-old calves?"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 7,
+    "lines": [
+     [
+      1,
+      "Would the LORD be pleased with thousands of rams,"
+     ],
+     [
+      2,
+      "with ten thousand rivers of oil?"
+     ],
+     [
+      1,
+      "Shall I present my firstborn for my transgression,"
+     ],
+     [
+      2,
+      "the fruit of my body for the sin of my soul?"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 8,
+    "lines": [
+     [
+      1,
+      "He has shown you, O man, what is good."
+     ],
+     [
+      2,
+      "And what does the LORD require of you"
+     ],
+     [
+      1,
+      "but to act justly, to love mercy,"
+     ],
+     [
+      2,
+      "and to walk humbly with your God?"
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "My people, remember what Balak king of Moab counseled and what Balaam son of Beor answered. Remember your journey from Shittim to Gilgal, so that you may acknowledge the righteousness of the LORD.’”",
+   "after": "The voice of the LORD calls out to the city (and it is sound wisdom to fear Your name): “Heed the rod and the One who ordained it."
+  },
+  "headings": [
+   [
+    null,
+    "The Case against Israel"
+   ],
+   [
+    8,
+    "The Punishment of Israel"
+   ]
+  ]
+ },
+ {
+  "id": "love-is-patient",
+  "title": "Love Is Patient",
+  "book": "471COBSB.usfm",
+  "chapter": 13,
+  "ranges": [
+   [
+    4,
+    8
+   ]
+  ],
+  "verses": [
+   {
+    "v": 4,
+    "lines": [
+     [
+      0,
+      "Love is patient, love is kind. It does not envy, it does not boast, it is not proud."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 5,
+    "lines": [
+     [
+      0,
+      "It is not rude, it is not self-seeking, it is not easily angered, it keeps no account of wrongs."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 6,
+    "lines": [
+     [
+      0,
+      "Love takes no pleasure in evil, but rejoices in the truth."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 7,
+    "lines": [
+     [
+      0,
+      "It bears all things, believes all things, hopes all things, endures all things."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 8,
+    "lines": [
+     [
+      0,
+      "Love never fails. But where there are prophecies, they will cease; where there are tongues, they will be restrained; where there is knowledge, it will be dismissed."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "If I give all I possess to the poor and exult in the surrender of my body, but have not love, I gain nothing.",
+   "after": "For we know in part and we prophesy in part,"
+  },
+  "headings": [
+   [
+    null,
+    "Love"
+   ]
+  ]
+ },
+ {
+  "id": "the-word",
+  "title": "The Word Became Flesh",
+  "book": "44JHNBSB.usfm",
+  "chapter": 1,
+  "ranges": [
+   [
+    1,
+    5
+   ],
+   [
+    14,
+    14
+   ]
+  ],
+  "verses": [
+   {
+    "v": 1,
+    "lines": [
+     [
+      0,
+      "In the beginning was the Word, and the Word was with God, and the Word was God."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 2,
+    "lines": [
+     [
+      0,
+      "He was with God in the beginning."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 3,
+    "lines": [
+     [
+      0,
+      "Through Him all things were made, and without Him nothing was made that has been made."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 4,
+    "lines": [
+     [
+      0,
+      "In Him was life, and that life was the light of men."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 5,
+    "lines": [
+     [
+      0,
+      "The Light shines in the darkness, and the darkness has not overcome it."
+     ]
+    ],
+    "notes": [
+     "Or comprehended"
+    ]
+   },
+   {
+    "v": 14,
+    "lines": [
+     [
+      0,
+      "The Word became flesh and made His dwelling among us. We have seen His glory, the glory of the one and only Son from the Father, full of grace and truth."
+     ]
+    ],
+    "notes": [
+     "Or and tabernacled among us",
+     "Or the Only Begotten or the Unique One"
+    ]
+   }
+  ],
+  "context": {
+   "before": "",
+   "after": "John testified concerning Him. He cried out, saying, “This is He of whom I said, ‘He who comes after me has surpassed me because He was before me.’”"
+  },
+  "headings": [
+   [
+    null,
+    "The Beginning"
+   ],
+   [
+    null,
+    "(Genesis 1:1–2; Hebrews 11:1–3)"
+   ],
+   [
+    5,
+    "The Witness of John"
+   ],
+   [
+    13,
+    "The Word Became Flesh"
+   ],
+   [
+    13,
+    "(Psalms 84:1–12)"
+   ]
+  ]
+ }
+]

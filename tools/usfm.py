@@ -1,0 +1,63 @@
+"""Extract BSB passages from USFM: verses as lines (with poetry indent), plus footnotes."""
+import re, json, sys
+SRC = sys.argv[1]  # dir of usfm files
+PASSAGES = [
+ ("lords-prayer","The Lord’s Prayer","41MATBSB.usfm",6,[(9,13)]),
+ ("psalm-23","The Shepherd Psalm","19PSABSB.usfm",23,[(1,6)]),
+ ("beatitudes","The Beatitudes","41MATBSB.usfm",5,[(3,10)]),
+ ("priestly-blessing","The Priestly Blessing","04NUMBSB.usfm",6,[(24,26)]),
+ ("micah-6","What the Lord Requires","33MICBSB.usfm",6,[(6,8)]),
+ ("love-is-patient","Love Is Patient","471COBSB.usfm",13,[(4,8)]),
+ ("the-word","The Word Became Flesh","44JHNBSB.usfm",1,[(1,5),(14,14)]),
+]
+def chapter(path, c):
+    t = open(path, encoding="utf-8").read()
+    m = re.search(r"\\c %d\s*\n(.*?)(?=\\c %d\s*\n|\Z)" % (c, c+1), t, re.S)
+    return m.group(1)
+def clean(s):
+    s = re.sub(r"\\w ([^|\\]*)\|[^\\]*\\w\*", r"\1", s)
+    s = re.sub(r"\\\+?w\*?", "", s)
+    s = re.sub(r"\\(?:add|nd|wj|qs|it|bd|sc)\*?\s?", "", s)
+    return re.sub(r"[ \t]+", " ", s)
+def parse(body):
+    verses = {}; notes = {}; heads = []; cur = None; indent = 1
+    for raw in body.split("\n"):
+        line = raw.strip()
+        if not line: continue
+        m = re.match(r"\\(\w+)\s?(.*)", line)
+        tag, rest = (m.group(1), m.group(2)) if m else ("", line)
+        if tag in ("s1","s2","ms","d","r"):
+            heads.append((cur, clean(rest))); continue
+        if tag.startswith("q"):
+            indent = int(tag[1:] or 1) if tag[1:].isdigit() else 1
+            if not rest.strip(): continue
+            newline = True
+        elif tag in ("p","m","pmo","pi1","pi","b","nb","li1","li2","pc","mi"):
+            indent = 0; newline = True
+            if not rest.strip(): continue
+        elif tag == "v": rest = line[1:]; newline = False
+        else:
+            rest = line; newline = False
+        for part in re.split(r"(?=\\v \d+ )", rest if tag!="v" else "\\"+rest):
+            vm = re.match(r"\\v (\d+) (.*)", part, re.S)
+            if vm:
+                cur = int(vm.group(1)); part = vm.group(2)
+                verses.setdefault(cur, []); newline = True
+            if cur is None: continue
+            for f in re.findall(r"\\f \+ \\fr ([\d:]+) \\ft (.*?)\\f\*", part):
+                notes.setdefault(cur, []).append(clean(f[1]).strip())
+            part = clean(re.sub(r"\\f \+.*?\\f\*", "", part)).strip()
+            if not part: continue
+            if newline or not verses[cur]: verses[cur].append([indent, part])
+            else: verses[cur][-1][1] += " " + part
+            newline = False
+    return verses, notes, heads
+out = []
+for pid, title, fn, c, ranges in PASSAGES:
+    v, n, h = parse(chapter(f"{SRC}/{fn}", c))
+    lo, hi = ranges[0][0], ranges[-1][1]
+    vs = [{"v": i, "lines": v[i], "notes": n.get(i, [])} for a, b in ranges for i in range(a, b+1)]
+    ctx = {"before": " ".join(x[1] for x in v.get(lo-1, [])), "after": " ".join(x[1] for x in v.get(hi+1, []))}
+    out.append({"id": pid, "title": title, "book": fn, "chapter": c, "ranges": ranges, "verses": vs, "context": ctx,
+                "headings": [x for x in h if x[0] is None or lo-1 <= x[0] <= hi]})
+json.dump(out, sys.stdout, ensure_ascii=False, indent=1)
