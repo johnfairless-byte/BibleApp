@@ -73,12 +73,22 @@ git clone --depth 1 https://github.com/usfm-bible/examples.bsb /tmp/bsb
 python3 tools/usfm.py /tmp/bsb > content/scripture.json
 ```
 
-## Hosting (needed to install it on a phone)
+## Hosting
 
-Installing a web app needs HTTPS. Any static host works: point it at `app/`.
-GitHub Pages, Netlify and Cloudflare Pages are all free for this. After
-changing files in `app/`, bump `VERSION` in `app/sw.js` so phones pick up the
-update.
+The app is published to GitHub Pages by `.github/workflows/pages.yml` on every
+push to `main`:
+
+**https://johnfairless-byte.github.io/BibleApp/**
+
+The workflow reruns `tools/build.py`, so a quiz item that no longer matches the
+BSB text stops the deploy. Commit the rebuilt `app/passages.json` along with
+any change to `content/sessions.json`.
+
+To install on a phone, open that address. On iPhone, tap Share, then Add to
+Home Screen. On Android, use the Install button in the app or the browser menu.
+
+After changing files in `app/`, bump `VERSION` in `app/sw.js` so installed
+copies pick up the update.
 
 ## Sources and credits
 
