@@ -12,6 +12,29 @@ where you are. Each passage comes back on day 1, day 3, and day 7, and recall
 gets harder each time: three choices, then five, then typing the word. After
 that come refresher sessions.
 
+## Exercises
+
+The practice steps change from session to session so the weeks don't feel the
+same. A passage session is settle, read, understand, check, a recall exercise,
+an ordering exercise, and carry:
+
+| Session | Recall exercise | Ordering exercise |
+|---|---|---|
+| Day 1 | Fill in the blank (odd weeks) or spot the change (even weeks) | Phrase order or match the halves, alternating |
+| Day 3 | The other of the two | The other of the two |
+| Day 7 | First letters | Phrase order or match the halves |
+| Refreshers | Typed blanks, spot the change, and first letters in turn | Alternating |
+
+Match the halves is used only where a passage has at least three poetic
+couplets; prose passages always use phrase order. A mixed review (which
+passage, spot the change, first letters, carry) is offered once two passages
+are started and suggested after every six sessions. Every exercise is built
+from the BSB text and the approved quiz items, so it needs no separate review.
+
+Testers can try any exercise from the About screen. After each session the app
+asks "How did today feel?" (Fresh, Fine, or Same as last week, plus an optional
+note). Answers stay on the device until the tester taps Share my feedback.
+
 ## The passages
 
 | Week | Passage | Reference |

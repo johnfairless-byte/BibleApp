@@ -19,6 +19,12 @@ Scripture is quoted exactly as the BSB prints it and is never edited.
   design budget for the content, not something shown to learners. Progress is
   shown only as the step bar, which moves when the learner moves on.
 
+- Practice exercises (blanks, spot the change, first letters, phrase order,
+  match the halves, which passage) are built only from the BSB text and
+  approved quiz items; never add exercise content that hasn't been reviewed.
+- Feedback stays on the device unless the tester chooses to share it. No
+  analytics, accounts, or network calls beyond loading the app itself.
+
 ## Content rules
 
 - Never quote scripture or type Greek or Hebrew from memory. Pull it with

@@ -122,3 +122,26 @@ h2{font:600 22px/1.15 "EB Garamond",serif;margin:26px 0 8px}
 .confirm{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
 
 @media (prefers-reduced-motion:reduce){.breath,.chip.bad,.type input.bad{animation:none}}
+
+/* New exercises (prototype) */
+.wordchips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.chip.word{font:500 19px/1.2 "EB Garamond",serif;padding:8px 10px;min-height:44px}
+.chip.word[disabled]{opacity:1}
+.initials{font:500 28px/1.35 "EB Garamond",serif;letter-spacing:.06em;color:var(--lap);margin:8px 0 12px}
+.revealed p{font:17px/1.4 "EB Garamond",serif;color:var(--mute);margin:0 0 4px}
+.match{display:grid;gap:8px}
+.chip .ending{display:block;font-size:13px;color:var(--mute);margin-top:4px}
+.chip.good .ending{color:#fff}
+.mixcard{margin-top:14px;display:flex;gap:14px;align-items:center;justify-content:space-between;border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.mixcard.suggested{border-color:var(--gold);background:var(--goldsoft)}
+.mixcard h2{margin:2px 0 2px;font-size:20px}
+.mixcard p{margin:0;font-size:14px;color:var(--mute)}
+.mixcard button{flex:none}
+.results{list-style:none;margin:4px 0 0;padding:0;text-align:left;border-top:1px solid var(--line)}
+.results li{padding:8px 2px;border-bottom:1px solid var(--line);font-size:15px}
+.feedback{margin-top:18px;text-align:left}
+.feedback .chips{justify-content:flex-start}
+.note{display:grid;gap:8px}
+.note textarea{font:16px/1.4 Figtree,system-ui,sans-serif;width:100%;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--card);color:var(--ink)}
+.note button{justify-self:start}
+pre.fbtext{white-space:pre-wrap;font:13px/1.45 Figtree,system-ui,sans-serif;background:var(--lapsoft);border-radius:10px;padding:10px 12px;margin:8px 0 0}
