@@ -16,12 +16,21 @@ PASSAGES = [
  ("good-news-to-the-poor","Good News to the Poor","43LUKBSB.usfm",4,[(16,21)]),
  ("nothing-can-separate-us","Nothing Can Separate Us","46ROMBSB.usfm",8,[(38,39)]),
  ("fruit-of-the-spirit","The Fruit of the Spirit","49GALBSB.usfm",5,[(22,23)]),
+ ("in-gods-image","In God’s Image","01GENBSB.usfm",1,[(26,28)]),
+ ("call-of-abram","The Call of Abram","01GENBSB.usfm",12,[(1,3)]),
+ ("burning-bush","God’s Name at the Burning Bush","02EXOBSB.usfm",3,[(13,15)]),
+ ("hear-o-israel","Hear, O Israel","05DEUBSB.usfm",6,[(4,9)]),
+ ("strong-and-courageous","Be Strong and Courageous","06JOSBSB.usfm",1,[(7,9)]),
+ ("samuel-hears","Samuel Hears His Name","091SABSB.usfm",3,[(8,10)]),
+ ("elijah-on-the-mountain","Elijah on the Mountain","111KIBSB.usfm",19,[(11,13)]),
 ]
 def chapter(path, c):
     t = open(path, encoding="utf-8").read()
     m = re.search(r"\\c %d\s*\n(.*?)(?=\\c %d\s*\n|\Z)" % (c, c+1), t, re.S)
     return m.group(1)
 def clean(s):
+    # The divine name in small capitals (\nd Lord\nd*), as Genesis marks it, prints as LORD like the other books.
+    s = re.sub(r"\\nd ([^\\]*)\\nd\*", lambda m: m.group(1).upper(), s)
     s = re.sub(r"\\w ([^|\\]*)\|[^\\]*\\w\*", r"\1", s)
     s = re.sub(r"\\\+?w\*?", "", s)
     s = re.sub(r"\\(?:add|nd|wj|qs|it|bd|sc)\*?\s?", "", s)

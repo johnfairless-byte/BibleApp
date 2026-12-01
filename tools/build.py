@@ -43,7 +43,7 @@ for s in sessions:
             check(norm(" ".join(t for _, t in lines)).startswith(norm(keep)), f"{pid}: trim text not at start of v{v['v']}")
             lines = [[lines[0][0], keep]]
         verses.append({"v": v["v"], "lines": lines,
-                       "notes": [norm_space(re.sub(r"\\\+?xt\*?", "", n)) for n in v["notes"]]})
+                       "notes": [norm_space(re.sub(r"\\\+?[a-z]+\*?", "", n)) for n in v["notes"]]})
     # Balance quotation marks that belong to the wider speech, not the passage.
     first, last = verses[0]["lines"][0], verses[-1]["lines"][-1]
     if first[1][:1] in "“‘" and last[1][-1:] not in "”’":

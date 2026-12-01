@@ -53,6 +53,13 @@ note). Answers stay on the device until the tester taps Share my feedback.
 | 12 | Good News to the Poor | Luke 4:16–21 |
 | 13 | Nothing Can Separate Us | Romans 8:38–39 |
 | 14 | The Fruit of the Spirit | Galatians 5:22–23 |
+| 15 | In God’s Image (draft) | Genesis 1:26–28 |
+| 16 | The Call of Abram (draft) | Genesis 12:1–3 |
+| 17 | God’s Name at the Burning Bush (draft) | Exodus 3:13–15 |
+| 18 | Hear, O Israel (draft) | Deuteronomy 6:4–9 |
+| 19 | Be Strong and Courageous (draft) | Joshua 1:7–9 |
+| 20 | Samuel Hears His Name (draft) | 1 Samuel 3:8–10 |
+| 21 | Elijah on the Mountain (draft) | 1 Kings 19:11–13 |
 
 New passages start as drafts (`"draft": true` in `content/sessions.json`).
 Drafts appear on the review page but not in the live app. After review,

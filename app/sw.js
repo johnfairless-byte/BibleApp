@@ -1,6 +1,6 @@
 // Offline support: the app shell is cached on install; passages.json is
 // network-first so content updates arrive, with the cached copy as fallback.
-const VERSION = 'sm-v7';
+const VERSION = 'sm-v8';
 const SHELL = [
   './', 'index.html', 'app.css', 'app.js', 'passages.json', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',

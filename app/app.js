@@ -88,15 +88,28 @@ function pairsOf(p) {
   });
   return out.filter(x => !seen.has(x.b) && seen.add(x.b));
 }
-// Lines short enough to say from their first letters: long prose lines are cut at a comma or period.
+// Lines short enough to say from their first letters: long prose lines are cut at a comma or period,
+// and anything still over 14 words at a natural joint ("and", "but", "with"…) near its middle.
+const JOINTS = /^(and|but|so|for|or|with|that|who|when|where|because|to)$/i;
+function splitLong(t) {
+  const words = t.split(/\s+/);
+  if (words.length <= 14) return [t];
+  const mid = words.length / 2;
+  let at = -1;
+  words.forEach((w, i) => { if (i >= 4 && i <= words.length - 4 && JOINTS.test(w) && (at < 0 || Math.abs(i - mid) < Math.abs(at - mid))) at = i; });
+  if (at < 0) at = Math.round(mid);
+  return [...splitLong(words.slice(0, at).join(' ')), ...splitLong(words.slice(at).join(' '))];
+}
 function chunks(p) {
   const out = [];
   lines(p).forEach(([, t]) => {
     const words = t.split(/\s+/);
     if (words.length <= 12) { out.push(t); return; }
+    const parts = [];
     let cur = [];
-    words.forEach(w => { cur.push(w); if (cur.length >= 5 && /[,;:.?!]$/.test(w)) { out.push(cur.join(' ')); cur = []; } });
-    if (cur.length) { if (cur.length < 3 && out.length) out[out.length - 1] += ' ' + cur.join(' '); else out.push(cur.join(' ')); }
+    words.forEach(w => { cur.push(w); if (cur.length >= 5 && /[,;:.?!]$/.test(w)) { parts.push(cur.join(' ')); cur = []; } });
+    if (cur.length) { if (cur.length < 3 && parts.length) parts[parts.length - 1] += ' ' + cur.join(' '); else parts.push(cur.join(' ')); }
+    parts.forEach(x => out.push(...splitLong(x)));
   });
   return out;
 }
@@ -109,7 +122,8 @@ function windowOf(a, size) { if (a.length <= size) return a; const i = Math.floo
 function spotItem(p, c) {
   const wrong = pickOne(c.distractors);
   const right = tidy(c.text.replace('___', c.answer)), altered = tidy(c.text.replace('___', wrong));
-  const host = lines(p).map(l => l[1]).find(l => l.includes(right));
+  // Show the shortest stretch of text that holds the line: a first-letters chunk if one does, else the whole line.
+  const host = chunks(p).find(l => l.includes(right)) || lines(p).map(l => l[1]).find(l => l.includes(right));
   return {pid: p.id, line: host ? host.replace(right, altered) : altered, wrong, right: c.answer};
 }
 function matchSet(p, n = 4) {

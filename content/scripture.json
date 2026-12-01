@@ -1437,5 +1437,507 @@
     "Freedom in Christ"
    ]
   ]
+ },
+ {
+  "id": "in-gods-image",
+  "title": "In God’s Image",
+  "book": "01GENBSB.usfm",
+  "chapter": 1,
+  "ranges": [
+   [
+    26,
+    28
+   ]
+  ],
+  "verses": [
+   {
+    "v": 26,
+    "lines": [
+     [
+      0,
+      "Then God said, “Let Us make man in Our image, after Our likeness, to rule over the fish of the sea and the birds of the air, over the livestock, and over all the earth itself and every creature that crawls upon it.”"
+     ]
+    ],
+    "notes": [
+     "MT; Syriac \\fqa and over all the beasts of the earth"
+    ]
+   },
+   {
+    "v": 27,
+    "lines": [
+     [
+      1,
+      "So God created man in His own image;"
+     ],
+     [
+      2,
+      "in the image of God He created him;"
+     ],
+     [
+      2,
+      "male and female He created them."
+     ]
+    ],
+    "notes": [
+     "Cited in \\+xt Matthew 19:4\\+xt* and \\+xt Mark 10:6\\+xt*"
+    ]
+   },
+   {
+    "v": 28,
+    "lines": [
+     [
+      0,
+      "God blessed them and said to them, “Be fruitful and multiply, and fill the earth and subdue it; rule over the fish of the sea and the birds of the air and every creature that crawls upon the earth.”"
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "God made the beasts of the earth according to their kinds, the livestock according to their kinds, and everything that crawls upon the earth according to its kind. And God saw that it was good.",
+   "after": "Then God said, “Behold, I have given you every seed-bearing plant on the face of all the earth, and every tree whose fruit contains seed. They will be yours for food."
+  },
+  "headings": [
+   [
+    null,
+    "The Creation"
+   ],
+   [
+    null,
+    "(John 1:1–5; Hebrews 11:1–3)"
+   ]
+  ]
+ },
+ {
+  "id": "call-of-abram",
+  "title": "The Call of Abram",
+  "book": "01GENBSB.usfm",
+  "chapter": 12,
+  "ranges": [
+   [
+    1,
+    3
+   ]
+  ],
+  "verses": [
+   {
+    "v": 1,
+    "lines": [
+     [
+      0,
+      "Then the LORD said to Abram, “Leave your country, your kindred, and your fatherʼs household, and go to the land I will show you."
+     ]
+    ],
+    "notes": [
+     "Cited in \\+xt Acts 7:3\\+xt*"
+    ]
+   },
+   {
+    "v": 2,
+    "lines": [
+     [
+      1,
+      "I will make you into a great nation,"
+     ],
+     [
+      2,
+      "and I will bless you;"
+     ],
+     [
+      1,
+      "I will make your name great,"
+     ],
+     [
+      2,
+      "so that you will be a blessing."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 3,
+    "lines": [
+     [
+      1,
+      "I will bless those who bless you"
+     ],
+     [
+      2,
+      "and curse those who curse you;"
+     ],
+     [
+      1,
+      "and all the families of the earth"
+     ],
+     [
+      2,
+      "will be blessed through you.”"
+     ]
+    ],
+    "notes": [
+     "See \\+xt Galatians 3:8\\+xt*"
+    ]
+   }
+  ],
+  "context": {
+   "before": "",
+   "after": "So Abram departed, as the LORD had directed him, and Lot went with him. Abram was seventy-five years old when he left Haran."
+  },
+  "headings": [
+   [
+    null,
+    "The Call of Abram"
+   ],
+   [
+    null,
+    "(Genesis 26:1–5; Acts 7:1–8)"
+   ]
+  ]
+ },
+ {
+  "id": "burning-bush",
+  "title": "God’s Name at the Burning Bush",
+  "book": "02EXOBSB.usfm",
+  "chapter": 3,
+  "ranges": [
+   [
+    13,
+    15
+   ]
+  ],
+  "verses": [
+   {
+    "v": 13,
+    "lines": [
+     [
+      0,
+      "Then Moses asked God, “Suppose I go to the Israelites and say to them, ‘The God of your fathers has sent me to you,’ and they ask me, ‘What is His name?’ What should I tell them?”"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 14,
+    "lines": [
+     [
+      0,
+      "God said to Moses, “I AM WHO I AM. This is what you are to say to the Israelites: ‘I AM has sent me to you.’”"
+     ]
+    ],
+    "notes": [
+     "Or I WILL BE WHAT I WILL BE"
+    ]
+   },
+   {
+    "v": 15,
+    "lines": [
+     [
+      0,
+      "God also told Moses, “Say to the Israelites, ‘The LORD, the God of your fathers—the God of Abraham, the God of Isaac, and the God of Jacob—has sent me to you.’ This is My name forever, and this is how I am to be remembered in every generation."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "“I will surely be with you,” God said, “and this will be the sign to you that I have sent you: When you have brought the people out of Egypt, all of you will worship God on this mountain.”",
+   "after": "Go, assemble the elders of Israel and say to them, ‘The LORD, the God of your fathers—the God of Abraham, Isaac, and Jacob—has appeared to me and said: I have surely attended to you and have seen what has been done to you in Egypt."
+  },
+  "headings": [
+   [
+    null,
+    "Moses at the Burning Bush"
+   ],
+   [
+    null,
+    "(Acts 7:30–38)"
+   ]
+  ]
+ },
+ {
+  "id": "hear-o-israel",
+  "title": "Hear, O Israel",
+  "book": "05DEUBSB.usfm",
+  "chapter": 6,
+  "ranges": [
+   [
+    4,
+    9
+   ]
+  ],
+  "verses": [
+   {
+    "v": 4,
+    "lines": [
+     [
+      0,
+      "Hear, O Israel: The LORD our God, the LORD is One."
+     ]
+    ],
+    "notes": [
+     "Or The LORD our God is One LORD or The LORD is our God, the LORD is One or The LORD is our God, the LORD alone; cited in \\+xt Mark 12:29\\+xt*"
+    ]
+   },
+   {
+    "v": 5,
+    "lines": [
+     [
+      0,
+      "And you shall love the LORD your God with all your heart and with all your soul and with all your strength."
+     ]
+    ],
+    "notes": [
+     "Cited in \\+xt Matthew 22:37,\\+xt* \\+xt Mark 12:30,\\+xt* and \\+xt Luke 10:27\\+xt*"
+    ]
+   },
+   {
+    "v": 6,
+    "lines": [
+     [
+      0,
+      "These words I am commanding you today are to be upon your hearts."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 7,
+    "lines": [
+     [
+      0,
+      "And you shall teach them diligently to your children and speak of them when you sit at home and when you walk along the road, when you lie down and when you get up."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 8,
+    "lines": [
+     [
+      0,
+      "Tie them as reminders on your hands and bind them on your foreheads."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 9,
+    "lines": [
+     [
+      0,
+      "Write them on the doorposts of your houses and on your gates."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "Hear, O Israel, and be careful to observe them, so that you may prosper and multiply greatly in a land flowing with milk and honey, just as the LORD, the God of your fathers, has promised you.",
+   "after": "And when the LORD your God brings you into the land He swore to your fathers, to Abraham, Isaac, and Jacob, that He would give you—a land with great and splendid cities that you did not build,"
+  },
+  "headings": [
+   [
+    null,
+    "The Greatest Commandment"
+   ],
+   [
+    null,
+    "(Matthew 22:34–40; Mark 12:28–34)"
+   ]
+  ]
+ },
+ {
+  "id": "strong-and-courageous",
+  "title": "Be Strong and Courageous",
+  "book": "06JOSBSB.usfm",
+  "chapter": 1,
+  "ranges": [
+   [
+    7,
+    9
+   ]
+  ],
+  "verses": [
+   {
+    "v": 7,
+    "lines": [
+     [
+      0,
+      "Above all, be strong and very courageous. Be careful to observe all the law that My servant Moses commanded you. Do not turn from it to the right or to the left, so that you may prosper wherever you go."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 8,
+    "lines": [
+     [
+      0,
+      "This Book of the Law must not depart from your mouth; meditate on it day and night, so that you may be careful to do everything written in it. For then you will prosper and succeed in all you do."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 9,
+    "lines": [
+     [
+      0,
+      "Have I not commanded you to be strong and courageous? Do not be afraid; do not be discouraged, for the LORD your God is with you wherever you go.”"
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "Be strong and courageous, for you shall give these people the inheritance of the land that I swore to their fathers I would give them.",
+   "after": "Then Joshua commanded the officers of the people:"
+  },
+  "headings": [
+   [
+    null,
+    "God Instructs Joshua"
+   ],
+   [
+    null,
+    "(Deuteronomy 11:8–17)"
+   ],
+   [
+    9,
+    "Joshua Takes Charge"
+   ]
+  ]
+ },
+ {
+  "id": "samuel-hears",
+  "title": "Samuel Hears His Name",
+  "book": "091SABSB.usfm",
+  "chapter": 3,
+  "ranges": [
+   [
+    8,
+    10
+   ]
+  ],
+  "verses": [
+   {
+    "v": 8,
+    "lines": [
+     [
+      0,
+      "Once again, for the third time, the LORD called to Samuel. He got up, went to Eli, and said, “Here I am, for you have called me.”"
+     ],
+     [
+      0,
+      "Then Eli realized that it was the LORD who was calling the boy."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 9,
+    "lines": [
+     [
+      0,
+      "“Go and lie down,” he said to Samuel, “and if He calls you, say, ‘Speak, LORD, for Your servant is listening.’”"
+     ],
+     [
+      0,
+      "So Samuel went and lay down in his place."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 10,
+    "lines": [
+     [
+      0,
+      "Then the LORD came and stood there, calling as before, “Samuel! Samuel!”"
+     ],
+     [
+      0,
+      "And Samuel answered, “Speak, for Your servant is listening.”"
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "Now Samuel did not yet know the LORD, because the word of the LORD had not yet been revealed to him.",
+   "after": "Then the LORD said to Samuel, “I am about to do something in Israel at which the ears of all who hear it will tingle."
+  },
+  "headings": [
+   [
+    null,
+    "The LORD Calls Samuel"
+   ]
+  ]
+ },
+ {
+  "id": "elijah-on-the-mountain",
+  "title": "Elijah on the Mountain",
+  "book": "111KIBSB.usfm",
+  "chapter": 19,
+  "ranges": [
+   [
+    11,
+    13
+   ]
+  ],
+  "verses": [
+   {
+    "v": 11,
+    "lines": [
+     [
+      0,
+      "Then the LORD said, “Go out and stand on the mountain before the LORD. Behold, the LORD is about to pass by.”"
+     ],
+     [
+      0,
+      "And a great and mighty wind tore into the mountains and shattered the rocks before the LORD, but the LORD was not in the wind."
+     ],
+     [
+      0,
+      "After the wind there was an earthquake, but the LORD was not in the earthquake."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 12,
+    "lines": [
+     [
+      0,
+      "After the earthquake there was a fire, but the LORD was not in the fire."
+     ],
+     [
+      0,
+      "And after the fire came a still, small voice."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 13,
+    "lines": [
+     [
+      0,
+      "When Elijah heard it, he wrapped his face in his cloak and went out and stood at the mouth of the cave. Suddenly a voice came to him and said, “What are you doing here, Elijah?”"
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "“I have been very zealous for the LORD, the God of Hosts,” he replied, “but the Israelites have forsaken Your covenant, torn down Your altars, and killed Your prophets with the sword. I am the only one left, and they are seeking my life as well.”",
+   "after": "“I have been very zealous for the LORD, the God of Hosts,” he replied, “but the Israelites have forsaken Your covenant, torn down Your altars, and killed Your prophets with the sword. I am the only one left, and they are seeking my life as well.”"
+  },
+  "headings": [
+   [
+    null,
+    "Elijah Flees from Jezebel"
+   ]
+  ]
  }
 ]
