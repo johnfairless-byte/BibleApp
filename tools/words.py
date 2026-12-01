@@ -1,6 +1,6 @@
 import sys, re, glob
 D = sys.argv[1]
-REFS = {"Mat.6":range(9,14),"Mat.5":range(3,11),"Psa.23":range(1,7),"Num.6":range(24,27),"Mic.6":range(6,9),"1Co.13":range(4,9),"Jhn.1":[1,2,3,4,5,14]}
+REFS = {"Mat.6":range(9,14),"Mat.5":range(3,11),"Psa.23":range(1,7),"Num.6":range(24,27),"Mic.6":range(6,9),"1Co.13":range(4,9),"Jhn.1":[1,2,3,4,5,14],"Psa.121":range(1,9),"Rut.1":range(16,18),"Ecc.3":range(1,9),"Isa.40":range(28,32),"Luk.4":range(16,22),"Rom.8":range(38,40),"Gal.5":range(22,24)}
 SKIP = re.compile(r"=(T-|CONJ|PREP|P-|PRT)|=H(c|d|Ar|Ap|Ps|Rd|Rp|Rd|To|Tm)")
 for f in sorted(glob.glob(D+"/*.txt")):
     for line in open(f, encoding="utf-8"):
@@ -9,7 +9,7 @@ for f in sorted(glob.glob(D+"/*.txt")):
         key = f"{m.group(1)}.{m.group(2)}"
         if key not in REFS or int(m.group(3)) not in REFS[key]: continue
         c = line.rstrip("\n").split("\t")
-        if "Mat" in key or "1Co" in key or "Jhn" in key:
+        if key.split(".")[0] in ("Mat","1Co","Jhn","Luk","Rom","Gal"):
             if SKIP.search(c[3]): continue
             print(f"{key}.{m.group(3)}\t{c[1]}\t{c[2]}\t{c[3]}\t{c[4]}")
         else:

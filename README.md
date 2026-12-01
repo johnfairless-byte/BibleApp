@@ -12,7 +12,7 @@ where you are. Each passage comes back on day 1, day 3, and day 7, and recall
 gets harder each time: three choices, then five, then typing the word. After
 that come refresher sessions.
 
-## The seven passages
+## The passages
 
 | Week | Passage | Reference |
 |---|---|---|
@@ -23,6 +23,18 @@ that come refresher sessions.
 | 5 | What the Lord Requires | Micah 6:6–8 |
 | 6 | Love Is Patient | 1 Corinthians 13:4–8 |
 | 7 | The Word Became Flesh | John 1:1–5, 14 |
+| 8 | I Lift Up My Eyes (draft) | Psalm 121 |
+| 9 | Where You Go, I Will Go (draft) | Ruth 1:16–17 |
+| 10 | A Time for Everything (draft) | Ecclesiastes 3:1–8 |
+| 11 | Wings Like Eagles (draft) | Isaiah 40:28–31 |
+| 12 | Good News to the Poor (draft) | Luke 4:16–21 |
+| 13 | Nothing Can Separate Us (draft) | Romans 8:38–39 |
+| 14 | The Fruit of the Spirit (draft) | Galatians 5:22–23 |
+
+New passages start as drafts (`"draft": true` in `content/sessions.json`).
+Drafts appear on the review page but not in the live app. After review,
+remove the `draft` flag, rebuild, and update the passage lists in the
+handouts (`share/`) before reprinting.
 
 ## Layout
 

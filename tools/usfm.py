@@ -9,6 +9,13 @@ PASSAGES = [
  ("micah-6","What the Lord Requires","33MICBSB.usfm",6,[(6,8)]),
  ("love-is-patient","Love Is Patient","471COBSB.usfm",13,[(4,8)]),
  ("the-word","The Word Became Flesh","44JHNBSB.usfm",1,[(1,5),(14,14)]),
+ ("psalm-121","I Lift Up My Eyes","19PSABSB.usfm",121,[(1,8)]),
+ ("ruth-1","Where You Go, I Will Go","08RUTBSB.usfm",1,[(16,17)]),
+ ("a-time-for-everything","A Time for Everything","21ECCBSB.usfm",3,[(1,8)]),
+ ("wings-like-eagles","Wings Like Eagles","23ISABSB.usfm",40,[(28,31)]),
+ ("good-news-to-the-poor","Good News to the Poor","43LUKBSB.usfm",4,[(16,21)]),
+ ("nothing-can-separate-us","Nothing Can Separate Us","46ROMBSB.usfm",8,[(38,39)]),
+ ("fruit-of-the-spirit","The Fruit of the Spirit","49GALBSB.usfm",5,[(22,23)]),
 ]
 def chapter(path, c):
     t = open(path, encoding="utf-8").read()

@@ -2,7 +2,8 @@
 const {chromium} = require('playwright');
 const {spawn} = require('child_process');
 const fs = require('fs'), path = require('path');
-const APP = path.resolve(__dirname, '../app');
+// APP_DIR lets the test run against a preview copy (for example, with draft passages included).
+const APP = process.env.APP_DIR || path.resolve(__dirname, '../app');
 const data = JSON.parse(fs.readFileSync(APP + '/passages.json'));
 const srv = spawn('python3', ['-m', 'http.server', '8765', '--bind', '127.0.0.1'], {cwd: APP, stdio: 'ignore'});
 const BASE = 'http://127.0.0.1:8765/';
@@ -131,7 +132,7 @@ async function walk(page, p, mode) {
   await page.reload(); await sleep(300);
   await ctx.setOffline(true);
   await page.goto(BASE + '?today=2026-12-08');
-  ok(await page.locator('.track li').count() === 7, 'starts offline with all passages');
+  ok(await page.locator('.track li').count() === data.passages.length, 'starts offline with all passages');
   await ctx.setOffline(false);
 
   ok(errors.length === 0, 'console errors: ' + errors.join(' | '));

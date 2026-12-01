@@ -14,6 +14,9 @@ const STORE = 'sevenminutes.v1';
 const INTERVALS = [2, 4, 21, 60];
 const LABELS = ['First reading', 'Day 3 review', 'Day 7 review', 'Refresher'];
 const RECALL_MODE = ['Choose the missing word', 'Choose from five', 'Type the missing word'];
+const NUMBER = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve',
+  'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
+const count_words = n => NUMBER[n] || String(n);
 
 let DATA = null, P = {};
 let store = load();
@@ -128,7 +131,7 @@ function homeView() {
   return `<div class="bar"><div class="brand"><i>7</i>BibleLearn</div><button class="link" data-a="about">About</button></div>
     <section class="today">${card}</section>
     ${install}
-    <h2>Seven passages</h2><ul class="track">${rows}</ul>
+    <h2>${(w => w[0].toUpperCase() + w.slice(1))(count_words(DATA.passages.length))} passages</h2><ul class="track">${rows}</ul>
     <p class="foot-note">Each passage is practiced on day 1, day 3, and day 7, with harder recall each time. Progress stays on this device.</p>`;
 }
 
@@ -140,7 +143,7 @@ function aboutView() {
   <h2>The approach</h2><p>The notes are written to be useful across Christian traditions. Where the original is ambiguous, they say so. Where a passage has been used to harm, they name that.</p>
   <h2>Your privacy</h2><p>There are no accounts and no tracking. Your progress is stored only on this device.</p>
   <h2>Start over</h2>${confirmReset
-    ? `<p>This clears your progress for all seven passages on this device.</p><div class="confirm"><button class="btn" data-a="reset-yes">Clear progress</button><button class="ghost" data-a="reset-no">Keep it</button></div>`
+    ? `<p>This clears your progress for all ${count_words(DATA.passages.length)} passages on this device.</p><div class="confirm"><button class="btn" data-a="reset-yes">Clear progress</button><button class="ghost" data-a="reset-no">Keep it</button></div>`
     : `<button class="ghost" data-a="reset">Clear my progress…</button>`}
   <p class="foot-note">Fonts: EB Garamond and Figtree, SIL Open Font License.</p></div>`;
 }

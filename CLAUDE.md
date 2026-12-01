@@ -31,3 +31,7 @@ Scripture is quoted exactly as the BSB prints it and is never edited.
   taking sides, and keep a "Reading with care" note on each passage.
 - After changing files in `app/`, bump `VERSION` in `app/sw.js` and run
   `node tools/e2e.js`.
+- New passages start with `"draft": true`. Drafts go to the review page
+  (`content/all-passages.json`), never the live app, until the owner approves
+  them. Test drafts by running `tools/e2e.js` with `APP_DIR` pointing at a
+  copy of `app/` whose `passages.json` is `content/all-passages.json`.

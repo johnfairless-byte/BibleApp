@@ -4,6 +4,7 @@
   {
    "id": "lords-prayer",
    "week": 1,
+   "draft": false,
    "title": "The Lord’s Prayer",
    "ref": "Matthew 6:9–13",
    "leadIn": "So then, this is how you should pray:",
@@ -286,6 +287,7 @@
   {
    "id": "psalm-23",
    "week": 2,
+   "draft": false,
    "title": "The Shepherd Psalm",
    "ref": "Psalm 23",
    "leadIn": null,
@@ -638,6 +640,7 @@
   {
    "id": "beatitudes",
    "week": 3,
+   "draft": false,
    "title": "The Beatitudes",
    "ref": "Matthew 5:3–10",
    "leadIn": null,
@@ -984,6 +987,7 @@
   {
    "id": "priestly-blessing",
    "week": 4,
+   "draft": false,
    "title": "The Priestly Blessing",
    "ref": "Numbers 6:24–26",
    "leadIn": null,
@@ -1247,6 +1251,7 @@
   {
    "id": "micah-6",
    "week": 5,
+   "draft": false,
    "title": "What the Lord Requires",
    "ref": "Micah 6:6–8",
    "leadIn": null,
@@ -1539,6 +1544,7 @@
   {
    "id": "love-is-patient",
    "week": 6,
+   "draft": false,
    "title": "Love Is Patient",
    "ref": "1 Corinthians 13:4–8",
    "leadIn": null,
@@ -1812,6 +1818,7 @@
   {
    "id": "the-word",
    "week": 7,
+   "draft": false,
    "title": "The Word Became Flesh",
    "ref": "John 1:1–5, 14",
    "leadIn": null,

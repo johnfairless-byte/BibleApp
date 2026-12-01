@@ -92,7 +92,7 @@ for s in sessions:
         carry.append(item("carry", i + 1, c))
 
     out.append({
-        "id": pid, "week": s["week"], "title": s["title"], "ref": s["ref"],
+        "id": pid, "week": s["week"], "draft": bool(s.get("draft")), "title": s["title"], "ref": s["ref"],
         "leadIn": s.get("leadIn"), "superscription": s.get("superscription"),
         "settle": s["settle"], "verses": verses,
         "notes": notes, "check": checks, "cloze": clozes, "order": order, "carry": carry,
@@ -103,7 +103,12 @@ if errors:
     sys.exit(1)
 
 out.sort(key=lambda p: p["week"])
-data = {"translation": "Berean Standard Bible (BSB), public domain", "passages": out}
-(ROOT / "app/passages.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
+# Drafts ("draft": true in sessions.json) go to the review page only; the live app gets published passages.
+TR = "Berean Standard Bible (BSB), public domain"
+live = [p for p in out if not p["draft"]]
+(ROOT / "app/passages.json").write_text(json.dumps({"translation": TR, "passages": live}, ensure_ascii=False, indent=1))
+(ROOT / "content/all-passages.json").write_text(json.dumps({"translation": TR, "passages": out}, ensure_ascii=False, indent=1))
 n = sum(len(p["check"]) + len(p["cloze"]) + 1 + len(p["carry"]) + len(p["notes"]) for p in out)
-print(f"Built {len(out)} passages, {n} reviewable items -> app/passages.json")
+print(f"Built {len(out)} passages ({len(live)} live, {len(out) - len(live)} draft), {n} reviewable items")
+print("  live app  -> app/passages.json")
+print("  review    -> content/all-passages.json")

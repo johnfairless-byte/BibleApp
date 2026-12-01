@@ -966,5 +966,955 @@
     "question": "Could I offer grace and truth together in one conversation today?"
    }
   ]
+ },
+ {
+  "id": "psalm-121",
+  "week": 8,
+  "draft": true,
+  "title": "I Lift Up My Eyes",
+  "ref": "Psalm 121",
+  "superscription": "A song of ascents.",
+  "settle": "Psalms 120 to 134 all carry the heading “A song of ascents.” Many think pilgrims sang them on the way up to Jerusalem (compare Psalm 122:1). This one is a blessing for the road.",
+  "notes": [
+   {
+    "phrase": "I lift up my eyes to the hills",
+    "text": "The psalm opens with a question, not an answer. Readers take the hills in different ways: the hard road ahead, or the hilltop shrines of other gods. Either way, help does not come from the hills themselves.",
+    "sources": []
+   },
+   {
+    "phrase": "My help comes from the LORD, the Maker of heaven and earth",
+    "text": "The answer reaches as wide as it can: the One who made everything is the One who helps. The same title returns later in the Songs of Ascents: “Our help is in the name of the LORD, the Maker of heaven and earth” (Psalm 124:8).",
+    "sources": [
+     "Psalm 124:8"
+    ]
+   },
+   {
+    "phrase": "your Protector will not slumber",
+    "text": "One Hebrew verb, meaning to keep, guard, or watch, appears six times in eight verses. The BSB varies the English (protector, keeper, guard, watch over), but the Hebrew keeps saying the same thing. It is the verb of the priestly blessing: “May the LORD bless you and keep you” (Numbers 6:24).",
+    "sources": [
+     "Numbers 6:24"
+    ]
+   },
+   {
+    "phrase": "will neither slumber nor sleep",
+    "text": "When Elijah mocked the prophets of Baal, he suggested their god was asleep: “Perhaps he is sleeping and must be awakened!” (1 Kings 18:27). Israel’s God never dozes on watch.",
+    "sources": [
+     "1 Kings 18:27"
+    ]
+   },
+   {
+    "phrase": "the shade on your right hand",
+    "text": "For travelers in a hot land, the sun was a real danger. God is pictured as shade close beside you, near enough to cover you. “By day” and “by night” together mean every hour.",
+    "sources": []
+   },
+   {
+    "phrase": "The LORD will guard you from all evil",
+    "kind": "care",
+    "text": "These are words of trust, not a guarantee that nothing bad will happen. Pilgrims still met trouble on the road. For anyone who has been harmed, this line may ache; the psalm promises God’s keeping in every coming and going, not an easy road.",
+    "sources": []
+   }
+  ],
+  "check": [
+   {
+    "q": "What heading do Psalms 120 to 134 share?",
+    "options": [
+     "“A song of ascents”",
+     "“A psalm of David”",
+     "“A song for the Sabbath”"
+    ],
+    "answer": 0,
+    "explain": "All fifteen carry it. Many think they were sung by pilgrims going up to Jerusalem."
+   },
+   {
+    "q": "How many times does the Hebrew verb for keep or guard appear in this psalm?",
+    "options": [
+     "Six",
+     "Two",
+     "Twelve"
+    ],
+    "answer": 0,
+    "explain": "The English varies (protector, keeper, guard, watch over), but the Hebrew verb is the same each time."
+   }
+  ],
+  "cloze": [
+   {
+    "text": "I lift up my eyes to the ___.",
+    "answer": "hills",
+    "distractors": [
+     "heavens",
+     "stars"
+    ]
+   },
+   {
+    "text": "the Maker of heaven and ___.",
+    "answer": "earth",
+    "distractors": [
+     "sea",
+     "stars"
+    ]
+   },
+   {
+    "text": "He will not allow your ___ to slip;",
+    "answer": "foot",
+    "distractors": [
+     "hand",
+     "heart"
+    ]
+   },
+   {
+    "text": "the LORD is the ___ on your right hand.",
+    "answer": "shade",
+    "distractors": [
+     "shield",
+     "strength"
+    ]
+   },
+   {
+    "text": "The LORD will watch over your coming and ___,",
+    "answer": "going",
+    "distractors": [
+     "rising",
+     "resting"
+    ]
+   }
+  ],
+  "order": [
+   "I lift up my eyes to the hills",
+   "From where does my help come?",
+   "My help comes from the LORD",
+   "He will not allow your foot to slip",
+   "will neither slumber nor sleep",
+   "The LORD is your keeper",
+   "The sun will not strike you by day",
+   "The LORD will watch over your coming and going"
+  ],
+  "carry": [
+   {
+    "line": "My help comes from the LORD",
+    "question": "Where do I need help today, and have I asked for it?"
+   },
+   {
+    "line": "your Protector will not slumber",
+    "question": "What worry could I hand over before I sleep tonight?"
+   },
+   {
+    "line": "The LORD will watch over your coming and going",
+    "question": "Where will I come and go today, and who goes with me?"
+   }
+  ]
+ },
+ {
+  "id": "ruth-1",
+  "week": 9,
+  "draft": true,
+  "title": "Where You Go, I Will Go",
+  "ref": "Ruth 1:16–17",
+  "leadIn": "But Ruth replied:",
+  "settle": "Naomi, widowed and grieving, has urged her two widowed daughters-in-law to go home to Moab. Orpah goes. Ruth refuses (Ruth 1:8–15).",
+  "notes": [
+   {
+    "phrase": "Do not urge me to leave you",
+    "text": "Just before this, Ruth “clung to her” (Ruth 1:14). Her words turn that grip into a promise: she will not be talked out of loyalty.",
+    "sources": [
+     "Ruth 1:14"
+    ]
+   },
+   {
+    "phrase": "For wherever you go, I will go",
+    "text": "Naomi has no husband and no sons left, and so no security to offer. Ruth chooses her anyway. Naomi had prayed that God would show these women “loving devotion” (Ruth 1:8); now Ruth shows it to her.",
+    "sources": [
+     "Ruth 1:8"
+    ]
+   },
+   {
+    "phrase": "your people will be my people, and your God will be my God",
+    "text": "Ruth is a Moabite, from a people the law kept out of Israel’s assembly (Deuteronomy 23:3). She crosses that line by choice, and the book ends with her as great-grandmother of King David (Ruth 4:17). Matthew names her in Jesus’ family line (Matthew 1:5).",
+    "sources": [
+     "Deuteronomy 23:3",
+     "Ruth 4:17",
+     "Matthew 1:5"
+    ]
+   },
+   {
+    "phrase": "Where you die, I will die, and there I will be buried",
+    "text": "To be buried among a family was to belong to them for good. Ruth’s promise reaches past her own lifetime.",
+    "sources": []
+   },
+   {
+    "phrase": "May the LORD punish me, and ever so severely",
+    "text": "This is the language of a solemn oath. Ruth swears it by the LORD, the God of Israel, not by the gods of Moab she is leaving behind (Ruth 1:15). Her new loyalty begins in the act of speaking.",
+    "sources": [
+     "Ruth 1:15"
+    ]
+   },
+   {
+    "phrase": "if anything but death separates you and me",
+    "kind": "care",
+    "text": "These words are often read at weddings, and they fit any lasting covenant of love. In the story, though, they are spoken by a young widow to her mother-in-law, two women with no one to protect them, and by a foreigner choosing a new people. Israel’s law commands love for the foreigner (Leviticus 19:34), and this story shows what that looks like.",
+    "sources": [
+     "Leviticus 19:34"
+    ]
+   }
+  ],
+  "check": [
+   {
+    "q": "Where was Ruth from?",
+    "options": [
+     "Moab",
+     "Egypt",
+     "Babylon"
+    ],
+    "answer": 0,
+    "explain": "Ruth was a Moabite, a foreigner in Israel, who became King David’s great-grandmother (Ruth 4:17)."
+   },
+   {
+    "q": "Who does Ruth speak these words to?",
+    "options": [
+     "Naomi, her mother-in-law",
+     "Boaz, her future husband",
+     "Orpah, her sister-in-law"
+    ],
+    "answer": 0,
+    "explain": "Ruth makes this promise to Naomi on the road from Moab."
+   }
+  ],
+  "cloze": [
+   {
+    "text": "For wherever you go, I will ___,",
+    "answer": "go",
+    "distractors": [
+     "stay",
+     "wait"
+    ]
+   },
+   {
+    "text": "and wherever you live, I will ___;",
+    "answer": "live",
+    "distractors": [
+     "rest",
+     "serve"
+    ]
+   },
+   {
+    "text": "your ___ will be my people,",
+    "answer": "people",
+    "distractors": [
+     "family",
+     "nation"
+    ]
+   },
+   {
+    "text": "and your ___ will be my God.",
+    "answer": "God",
+    "distractors": [
+     "faith",
+     "home"
+    ]
+   },
+   {
+    "text": "Where you die, I will ___,",
+    "answer": "die",
+    "distractors": [
+     "weep",
+     "stay"
+    ]
+   }
+  ],
+  "order": [
+   "Do not urge me to leave you",
+   "or to turn from following you",
+   "For wherever you go, I will go",
+   "and wherever you live, I will live",
+   "your people will be my people",
+   "and your God will be my God",
+   "Where you die, I will die",
+   "if anything but death separates you and me"
+  ],
+  "carry": [
+   {
+    "line": "wherever you go, I will go",
+    "question": "Who has stayed with me through hard seasons, and how could I thank them?"
+   },
+   {
+    "line": "your people will be my people",
+    "question": "Who is new around me and needs to be welcomed in?"
+   },
+   {
+    "line": "Do not urge me to leave you",
+    "question": "To whom could I offer steady loyalty this week?"
+   }
+  ]
+ },
+ {
+  "id": "a-time-for-everything",
+  "week": 10,
+  "draft": true,
+  "title": "A Time for Everything",
+  "ref": "Ecclesiastes 3:1–8",
+  "settle": "Ecclesiastes gives the words of “the Teacher” (Ecclesiastes 1:1), who looks hard at life and finds much of it “futile” (Ecclesiastes 1:2). This poem is one of his calmest moments: everything has its time.",
+  "notes": [
+   {
+    "phrase": "To everything there is a season",
+    "text": "Verse 1 uses two words: one meaning an appointed time and one the ordinary word for time. The poem is less about the clock than about timing: what this moment calls for.",
+    "sources": []
+   },
+   {
+    "phrase": "a time to be born and a time to die",
+    "text": "Fourteen pairs follow, twenty-eight “times” in all, each set against its opposite. Starting with birth and death, the poem takes in the whole span of a life.",
+    "sources": []
+   },
+   {
+    "phrase": "a time to weep and a time to laugh",
+    "text": "Grief has its time, and so does joy. Neither is a failure of faith. A psalm says the same: “You turned my mourning into dancing” (Psalm 30:11).",
+    "sources": [
+     "Psalm 30:11"
+    ]
+   },
+   {
+    "phrase": "a time to cast away stones and a time to gather stones together",
+    "text": "Some lines are hard to picture today. The stones might be cleared from a field or gathered for building; interpreters are not sure which is meant. The point survives the uncertainty: even ordinary work has its season.",
+    "sources": []
+   },
+   {
+    "phrase": "a time to be silent and a time to speak",
+    "text": "Wisdom here is not a rule for every case but a sense of the moment: when to tear and when to mend, when to keep quiet and when to speak up.",
+    "sources": []
+   },
+   {
+    "phrase": "a time to love and a time to hate, a time for war and a time for peace",
+    "kind": "care",
+    "text": "The Teacher describes life as it is, not a set of permissions. These lines do not bless hatred or war; they admit that both happen. A few verses later he turns to God, who “has made everything beautiful in its time” (Ecclesiastes 3:11).",
+    "sources": [
+     "Ecclesiastes 3:11"
+    ]
+   }
+  ],
+  "check": [
+   {
+    "q": "How many “times” does the poem list after its opening line?",
+    "options": [
+     "Twenty-eight",
+     "Seven",
+     "Twelve"
+    ],
+    "answer": 0,
+    "explain": "Fourteen pairs of opposites, from being born and dying to war and peace."
+   },
+   {
+    "q": "Who is the speaker of Ecclesiastes?",
+    "options": [
+     "The Teacher",
+     "King Saul",
+     "The prophet Isaiah"
+    ],
+    "answer": 0,
+    "explain": "The book opens: “These are the words of the Teacher” (Ecclesiastes 1:1)."
+   }
+  ],
+  "cloze": [
+   {
+    "text": "To everything there is a ___,",
+    "answer": "season",
+    "distractors": [
+     "reason",
+     "measure"
+    ]
+   },
+   {
+    "text": "a time to plant and a time to ___,",
+    "answer": "uproot",
+    "distractors": [
+     "harvest",
+     "reap"
+    ]
+   },
+   {
+    "text": "a time to weep and a time to ___,",
+    "answer": "laugh",
+    "distractors": [
+     "sing",
+     "rest"
+    ]
+   },
+   {
+    "text": "a time to tear and a time to ___,",
+    "answer": "mend",
+    "distractors": [
+     "sew",
+     "bind"
+    ]
+   },
+   {
+    "text": "a time for war and a time for ___.",
+    "answer": "peace",
+    "distractors": [
+     "rest",
+     "mercy"
+    ]
+   }
+  ],
+  "order": [
+   "To everything there is a season",
+   "a time to be born and a time to die",
+   "a time to plant and a time to uproot",
+   "a time to weep and a time to laugh",
+   "a time to embrace and a time to refrain from embracing",
+   "a time to tear and a time to mend",
+   "a time to love and a time to hate",
+   "a time for war and a time for peace"
+  ],
+  "carry": [
+   {
+    "line": "a time to be silent and a time to speak",
+    "question": "Which does this moment call for from me today?"
+   },
+   {
+    "line": "a time to weep and a time to laugh",
+    "question": "What am I feeling today that I could let myself feel?"
+   },
+   {
+    "line": "a time to plant",
+    "question": "What small thing could I start today, trusting it to grow in its time?"
+   },
+   {
+    "line": "a time to mend",
+    "question": "Is there something, or someone, I could begin to mend?"
+   }
+  ]
+ },
+ {
+  "id": "wings-like-eagles",
+  "week": 11,
+  "draft": true,
+  "title": "Wings Like Eagles",
+  "ref": "Isaiah 40:28–31",
+  "settle": "Isaiah 40 opens with “Comfort, comfort My people” (Isaiah 40:1), words for exiles far from home. Just before these verses, Israel complains, “My way is hidden from the LORD” (Isaiah 40:27).",
+  "notes": [
+   {
+    "phrase": "Do you not know? Have you not heard?",
+    "text": "The answer begins with gentle impatience, the way a friend might say: you know this already. Tired people forget what they know.",
+    "sources": []
+   },
+   {
+    "phrase": "He will not grow tired or weary",
+    "text": "The same Hebrew words for tiredness run through all four verses. God never grows weary, people always do, and God gives strength to the weary.",
+    "sources": []
+   },
+   {
+    "phrase": "He gives power to the faint",
+    "text": "The promise is for the faint and the weak, not for the strong. “Even youths grow tired and weary”: nobody is exempt, and nobody is left out.",
+    "sources": []
+   },
+   {
+    "phrase": "those who wait upon the LORD will renew their strength",
+    "text": "To wait here is to hope, looking to God with expectation. The verb for “renew” can also mean to change or exchange, as if tired strength were traded for new.",
+    "sources": []
+   },
+   {
+    "phrase": "they will mount up with wings like eagles",
+    "text": "The Hebrew word covers both eagles and great vultures, birds that ride rising air for hours with hardly a wingbeat. The picture is of being carried, not of trying harder.",
+    "sources": []
+   },
+   {
+    "phrase": "they will run and not grow weary, they will walk and not faint",
+    "kind": "care",
+    "text": "The order is surprising: soaring, then running, then walking. Many readers find the most hope in the last line, since on most days faith looks like walking and not fainting. This is a promise of endurance, not of never feeling tired; chronic illness or exhaustion is not a failure to wait well.",
+    "sources": []
+   }
+  ],
+  "check": [
+   {
+    "q": "Who first heard these words?",
+    "options": [
+     "Exiles who felt God had forgotten them",
+     "Soldiers preparing for battle",
+     "Athletes before a race"
+    ],
+    "answer": 0,
+    "explain": "Just before, Israel says, “My way is hidden from the LORD” (Isaiah 40:27)."
+   },
+   {
+    "q": "The Hebrew word for “eagle” here can also mean…",
+    "options": [
+     "vulture",
+     "hawk",
+     "dove"
+    ],
+    "answer": 0,
+    "explain": "It covers eagles and great vultures, birds that soar on rising air."
+   }
+  ],
+  "cloze": [
+   {
+    "text": "The LORD is the everlasting ___,",
+    "answer": "God",
+    "distractors": [
+     "King",
+     "Light"
+    ]
+   },
+   {
+    "text": "He gives ___ to the faint",
+    "answer": "power",
+    "distractors": [
+     "rest",
+     "hope"
+    ]
+   },
+   {
+    "text": "But those who wait upon the LORD will renew their ___;",
+    "answer": "strength",
+    "distractors": [
+     "spirit",
+     "hope"
+    ]
+   },
+   {
+    "text": "they will mount up with ___ like eagles;",
+    "answer": "wings",
+    "distractors": [
+     "hearts",
+     "speed"
+    ]
+   },
+   {
+    "text": "they will walk and not ___.",
+    "answer": "faint",
+    "distractors": [
+     "fear",
+     "fall"
+    ]
+   }
+  ],
+  "order": [
+   "Do you not know?",
+   "The LORD is the everlasting God",
+   "He will not grow tired or weary",
+   "He gives power to the faint",
+   "But those who wait upon the LORD will renew their strength",
+   "they will mount up with wings like eagles",
+   "they will run and not grow weary",
+   "they will walk and not faint"
+  ],
+  "carry": [
+   {
+    "line": "He gives power to the faint",
+    "question": "Where am I running on empty, and could I say so honestly?"
+   },
+   {
+    "line": "those who wait upon the LORD will renew their strength",
+    "question": "What would it look like to wait with hope today, rather than worry?"
+   },
+   {
+    "line": "they will walk and not faint",
+    "question": "What is one ordinary step I can take today without needing to soar?"
+   }
+  ]
+ },
+ {
+  "id": "good-news-to-the-poor",
+  "week": 12,
+  "draft": true,
+  "title": "Good News to the Poor",
+  "ref": "Luke 4:16–21",
+  "settle": "Early in His ministry, Jesus returns to Nazareth, where He grew up, and stands to read in the synagogue on the Sabbath. Luke places this scene near the start of His work, like a statement of purpose.",
+  "notes": [
+   {
+    "phrase": "As was His custom, He entered the synagogue on the Sabbath",
+    "text": "Jesus is a Jew among His own people, at home in the synagogue and its Scriptures. The scene begins with ordinary faithfulness: a weekly habit.",
+    "sources": []
+   },
+   {
+    "phrase": "He has anointed Me to preach good news to the poor",
+    "text": "“Anointed” is the root of the titles Messiah and Christ: one marked out for a task. The task follows at once, and it is aimed at the poor, the captive, the blind, and the oppressed. Some later manuscripts add “to heal the brokenhearted,” as Isaiah has it (BSB footnote).",
+    "sources": [
+     "BSB footnote on Luke 4:18"
+    ]
+   },
+   {
+    "phrase": "to proclaim liberty to the captives… to release the oppressed",
+    "text": "“Liberty” and “release” translate one Greek word, used twice. In the Greek Old Testament it translates the Jubilee “liberty” proclaimed every fiftieth year (Leviticus 25:10). Elsewhere it is the word for forgiveness: release from debts and sins alike.",
+    "sources": [
+     "Leviticus 25:10"
+    ]
+   },
+   {
+    "phrase": "to proclaim the year of the Lord’s favor",
+    "text": "Jesus stops reading mid-sentence. Isaiah 61:2 goes on: “and the day of our God’s vengeance.” Luke shows Jesus announcing favor first.",
+    "sources": [
+     "Isaiah 61:1–2"
+    ]
+   },
+   {
+    "phrase": "Today this Scripture is fulfilled in your hearing",
+    "text": "“Today” is the key word. Jesus does not point to a distant future; the good news begins in the room, with the people listening.",
+    "sources": []
+   },
+   {
+    "phrase": "The eyes of everyone in the synagogue were fixed on Him",
+    "kind": "care",
+    "text": "The story goes on: when Jesus reminds His hometown that Elijah and Elisha were sent to foreigners (Luke 4:25–27), the crowd turns on Him (Luke 4:28–30). This has sometimes been read as “the Jews” rejecting Jesus, but everyone in the scene is Jewish, Jesus included. Isaiah’s words first gave hope to exiles; Christians also read them as fulfilled in Jesus. Both readings can be honored.",
+    "sources": [
+     "Luke 4:25–30"
+    ]
+   }
+  ],
+  "check": [
+   {
+    "q": "Where does Jesus stop reading Isaiah 61?",
+    "options": [
+     "Just before “the day of our God’s vengeance”",
+     "After the first line",
+     "At the end of the scroll"
+    ],
+    "answer": 0,
+    "explain": "He ends with “the year of the Lord’s favor” and rolls up the scroll."
+   },
+   {
+    "q": "The Greek word behind “liberty” and “release” is also used for…",
+    "options": [
+     "forgiveness",
+     "victory",
+     "judgment"
+    ],
+    "answer": 0,
+    "explain": "It means release, whether from captivity, debt, or sin. In the Greek Old Testament it translates the Jubilee “liberty.”"
+   }
+  ],
+  "cloze": [
+   {
+    "text": "The Spirit of the Lord is on ___,",
+    "answer": "Me",
+    "distractors": [
+     "us",
+     "them"
+    ]
+   },
+   {
+    "text": "to preach good news to the ___.",
+    "answer": "poor",
+    "distractors": [
+     "nations",
+     "faithful"
+    ]
+   },
+   {
+    "text": "He has sent Me to proclaim ___ to the captives",
+    "answer": "liberty",
+    "distractors": [
+     "mercy",
+     "peace"
+    ]
+   },
+   {
+    "text": "and recovery of ___ to the blind,",
+    "answer": "sight",
+    "distractors": [
+     "light",
+     "hope"
+    ]
+   },
+   {
+    "text": "Today this Scripture is ___ in your hearing.",
+    "answer": "fulfilled",
+    "distractors": [
+     "spoken",
+     "read"
+    ]
+   }
+  ],
+  "order": [
+   "the scroll of the prophet Isaiah was handed to Him",
+   "The Spirit of the Lord is on Me",
+   "to preach good news to the poor",
+   "to proclaim liberty to the captives",
+   "and recovery of sight to the blind",
+   "to release the oppressed",
+   "to proclaim the year of the Lordʼs favor",
+   "Today this Scripture is fulfilled in your hearing"
+  ],
+  "carry": [
+   {
+    "line": "to preach good news to the poor",
+    "question": "Who near me needs good news this week, and what form could it take?"
+   },
+   {
+    "line": "to release the oppressed",
+    "question": "Is there a burden I could help lift from someone today?"
+   },
+   {
+    "line": "Today this Scripture is fulfilled in your hearing",
+    "question": "Where might good news be happening today, right in front of me?"
+   }
+  ]
+ },
+ {
+  "id": "nothing-can-separate-us",
+  "week": 13,
+  "draft": true,
+  "title": "Nothing Can Separate Us",
+  "ref": "Romans 8:38–39",
+  "settle": "Paul has just asked, “Who shall separate us from the love of Christ?” and named trouble, famine, danger, and the sword (Romans 8:35). These two verses are his answer.",
+  "notes": [
+   {
+    "phrase": "For I am convinced",
+    "text": "The Greek verb means persuaded, in a tense that points to a settled state: Paul has been persuaded and stays persuaded. This is not a passing mood.",
+    "sources": []
+   },
+   {
+    "phrase": "neither death nor life",
+    "text": "Paul names opposites in pairs: death and life, angels and rulers, present and future, height and depth. Between each pair lies everything, and nothing is left out.",
+    "sources": []
+   },
+   {
+    "phrase": "neither angels nor principalities… nor any powers",
+    "text": "“Principalities” translates a word for rulers or ruling powers; in the singular it is the word that opens John’s Gospel, “In the beginning.” Paul may mean spiritual forces, earthly rulers, or both. None of them has the last word.",
+    "sources": []
+   },
+   {
+    "phrase": "neither height nor depth",
+    "text": "These may simply mean the farthest reaches of anything, up and down. Some readers hear the ancient fear of powers in the heights of the sky and the depths below. Paul’s answer covers both readings.",
+    "sources": []
+   },
+   {
+    "phrase": "nor anything else in all creation",
+    "text": "The list ends by taking in everything that exists. Only the Creator is outside it, and the Creator is the One who loves us.",
+    "sources": []
+   },
+   {
+    "phrase": "will be able to separate us from the love of God",
+    "kind": "care",
+    "text": "This is a promise that God’s love holds on, not a claim that hard things will not come. Paul has just named persecution, famine, and the sword (Romans 8:35). For someone in deep sorrow, the verse does not ask them to feel better; it tells them they are held.",
+    "sources": [
+     "Romans 8:35"
+    ]
+   }
+  ],
+  "check": [
+   {
+    "q": "What question are these verses answering?",
+    "options": [
+     "“Who shall separate us from the love of Christ?”",
+     "“What must I do to be saved?”",
+     "“Who is my neighbor?”"
+    ],
+    "answer": 0,
+    "explain": "Paul asks it in Romans 8:35, then lists every hardship he can think of."
+   },
+   {
+    "q": "How does Paul build his list?",
+    "options": [
+     "In pairs of opposites",
+     "In order of danger",
+     "From smallest to largest"
+    ],
+    "answer": 0,
+    "explain": "Death and life, present and future, height and depth: everything in between is covered."
+   }
+  ],
+  "cloze": [
+   {
+    "text": "For I am ___ that neither death nor life,",
+    "answer": "convinced",
+    "distractors": [
+     "certain",
+     "hopeful"
+    ]
+   },
+   {
+    "text": "neither the present nor the ___,",
+    "answer": "future",
+    "distractors": [
+     "past",
+     "end"
+    ]
+   },
+   {
+    "text": "neither height nor ___,",
+    "answer": "depth",
+    "distractors": [
+     "breadth",
+     "width"
+    ]
+   },
+   {
+    "text": "nor anything else in all ___,",
+    "answer": "creation",
+    "distractors": [
+     "heaven",
+     "time"
+    ]
+   },
+   {
+    "text": "will be able to separate us from the ___ of God",
+    "answer": "love",
+    "distractors": [
+     "hand",
+     "word"
+    ]
+   }
+  ],
+  "order": [
+   "For I am convinced",
+   "that neither death nor life",
+   "neither angels nor principalities",
+   "neither the present nor the future",
+   "nor any powers",
+   "neither height nor depth",
+   "nor anything else in all creation",
+   "will be able to separate us from the love of God"
+  ],
+  "carry": [
+   {
+    "line": "neither death nor life",
+    "question": "Is there a loss I am carrying where I need to remember I am still held?"
+   },
+   {
+    "line": "neither the present nor the future",
+    "question": "What worry about tomorrow could I set inside this promise today?"
+   },
+   {
+    "line": "the love of God that is in Christ Jesus our Lord",
+    "question": "Who needs to hear today that they are loved?"
+   }
+  ]
+ },
+ {
+  "id": "fruit-of-the-spirit",
+  "week": 14,
+  "draft": true,
+  "title": "The Fruit of the Spirit",
+  "ref": "Galatians 5:22–23",
+  "settle": "Paul writes to churches in Galatia divided over the law. Just before this, he lists the “acts of the flesh,” from jealousy and rage to factions and envy (Galatians 5:19–21). Then he turns: “But the fruit of the Spirit…”",
+  "notes": [
+   {
+    "phrase": "But the fruit of the Spirit is",
+    "text": "“Fruit” is singular, and so is “is.” Where the acts of the flesh are many, the fruit is one: a single harvest with nine qualities, not nine fruits to collect.",
+    "sources": []
+   },
+   {
+    "phrase": "love, joy, peace",
+    "text": "Love comes first. Earlier in this chapter Paul says the whole law is fulfilled in one command: “Love your neighbor as yourself” (Galatians 5:14).",
+    "sources": [
+     "Galatians 5:14"
+    ]
+   },
+   {
+    "phrase": "patience, kindness",
+    "text": "These two words share their roots with the opening of 1 Corinthians 13: “Love is patient, love is kind.” Paul describes the same character in both places.",
+    "sources": [
+     "1 Corinthians 13:4"
+    ]
+   },
+   {
+    "phrase": "goodness, faithfulness, gentleness",
+    "text": "“Faithfulness” is the ordinary Greek word for faith; here it means being trustworthy. “Gentleness” is related to the word in “Blessed are the meek” (Matthew 5:5): strength that is held, not lost.",
+    "sources": [
+     "Matthew 5:5"
+    ]
+   },
+   {
+    "phrase": "and self-control. Against such things there is no law.",
+    "text": "No law has ever needed to forbid kindness or patience. Paul goes on: “Since we live by the Spirit, let us walk in step with the Spirit” (Galatians 5:25). Fruit grows; it is not manufactured.",
+    "sources": [
+     "Galatians 5:25"
+    ]
+   },
+   {
+    "phrase": "love, joy, peace, patience",
+    "kind": "care",
+    "text": "This list describes what the Spirit grows over time, not a checklist for judging anyone. It has sometimes been used to shame people living with depression or anxiety, as if a lack of felt joy or peace meant a lack of faith. Fruit takes seasons, and it grows in the Spirit’s time, not on demand.",
+    "sources": []
+   }
+  ],
+  "check": [
+   {
+    "q": "Is “fruit” singular or plural in this verse?",
+    "options": [
+     "Singular: one fruit with many qualities",
+     "Plural: nine separate fruits",
+     "It changes from verse to verse"
+    ],
+    "answer": 0,
+    "explain": "“The fruit of the Spirit is…” Both the noun and the verb are singular."
+   },
+   {
+    "q": "Which of these is not in Paul’s list?",
+    "options": [
+     "Courage",
+     "Gentleness",
+     "Joy"
+    ],
+    "answer": 0,
+    "explain": "The nine are love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control."
+   }
+  ],
+  "cloze": [
+   {
+    "text": "But the fruit of the Spirit is love, joy, ___,",
+    "answer": "peace",
+    "distractors": [
+     "hope",
+     "grace"
+    ]
+   },
+   {
+    "text": "patience, ___, goodness,",
+    "answer": "kindness",
+    "distractors": [
+     "mercy",
+     "wisdom"
+    ]
+   },
+   {
+    "text": "goodness, ___,",
+    "answer": "faithfulness",
+    "distractors": [
+     "holiness",
+     "humility"
+    ]
+   },
+   {
+    "text": "gentleness, and ___.",
+    "answer": "self-control",
+    "distractors": [
+     "humility",
+     "courage"
+    ]
+   },
+   {
+    "text": "Against such things there is no ___.",
+    "answer": "law",
+    "distractors": [
+     "end",
+     "limit"
+    ]
+   }
+  ],
+  "order": [
+   "love",
+   "joy",
+   "peace",
+   "patience",
+   "kindness",
+   "goodness",
+   "faithfulness",
+   "gentleness",
+   "self-control"
+  ],
+  "carry": [
+   {
+    "line": "love, joy, peace",
+    "question": "Which of these do I most need to receive today?"
+   },
+   {
+    "line": "patience, kindness",
+    "question": "Where could patience and kindness change one conversation today?"
+   },
+   {
+    "line": "Against such things there is no law",
+    "question": "What good thing could I do today that no one requires of me?"
+   }
+  ]
  }
 ]

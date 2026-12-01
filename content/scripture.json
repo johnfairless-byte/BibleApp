@@ -745,5 +745,697 @@
     "(Psalms 84:1–12)"
    ]
   ]
+ },
+ {
+  "id": "psalm-121",
+  "title": "I Lift Up My Eyes",
+  "book": "19PSABSB.usfm",
+  "chapter": 121,
+  "ranges": [
+   [
+    1,
+    8
+   ]
+  ],
+  "verses": [
+   {
+    "v": 1,
+    "lines": [
+     [
+      1,
+      "I lift up my eyes to the hills."
+     ],
+     [
+      2,
+      "From where does my help come?"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 2,
+    "lines": [
+     [
+      1,
+      "My help comes from the LORD,"
+     ],
+     [
+      2,
+      "the Maker of heaven and earth."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 3,
+    "lines": [
+     [
+      1,
+      "He will not allow your foot to slip;"
+     ],
+     [
+      2,
+      "your Protector will not slumber."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 4,
+    "lines": [
+     [
+      1,
+      "Behold, the Protector of Israel"
+     ],
+     [
+      2,
+      "will neither slumber nor sleep."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 5,
+    "lines": [
+     [
+      1,
+      "The LORD is your keeper;"
+     ],
+     [
+      2,
+      "the LORD is the shade on your right hand."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 6,
+    "lines": [
+     [
+      1,
+      "The sun will not strike you by day,"
+     ],
+     [
+      2,
+      "nor the moon by night."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 7,
+    "lines": [
+     [
+      1,
+      "The LORD will guard you from all evil;"
+     ],
+     [
+      2,
+      "He will preserve your soul."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 8,
+    "lines": [
+     [
+      1,
+      "The LORD will watch over your coming and going,"
+     ],
+     [
+      2,
+      "both now and forevermore."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "",
+   "after": ""
+  },
+  "headings": [
+   [
+    null,
+    "I Lift Up My Eyes to the Hills"
+   ],
+   [
+    null,
+    "A song of ascents."
+   ]
+  ]
+ },
+ {
+  "id": "ruth-1",
+  "title": "Where You Go, I Will Go",
+  "book": "08RUTBSB.usfm",
+  "chapter": 1,
+  "ranges": [
+   [
+    16,
+    17
+   ]
+  ],
+  "verses": [
+   {
+    "v": 16,
+    "lines": [
+     [
+      0,
+      "But Ruth replied:"
+     ],
+     [
+      1,
+      "“Do not urge me to leave you"
+     ],
+     [
+      2,
+      "or to turn from following you."
+     ],
+     [
+      1,
+      "For wherever you go, I will go,"
+     ],
+     [
+      2,
+      "and wherever you live, I will live;"
+     ],
+     [
+      1,
+      "your people will be my people,"
+     ],
+     [
+      2,
+      "and your God will be my God."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 17,
+    "lines": [
+     [
+      1,
+      "Where you die, I will die,"
+     ],
+     [
+      2,
+      "and there I will be buried."
+     ],
+     [
+      1,
+      "May the LORD punish me,"
+     ],
+     [
+      2,
+      "and ever so severely,"
+     ],
+     [
+      1,
+      "if anything but death"
+     ],
+     [
+      2,
+      "separates you and me.”"
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "“Look,” said Naomi, “your sister-in-law has gone back to her people and her gods; follow her back home.”",
+   "after": "When Naomi saw that Ruth was determined to go with her, she stopped trying to persuade her."
+  },
+  "headings": [
+   [
+    null,
+    "Naomi Becomes a Widow"
+   ],
+   [
+    null,
+    "(1 Timothy 5:3–16)"
+   ]
+  ]
+ },
+ {
+  "id": "a-time-for-everything",
+  "title": "A Time for Everything",
+  "book": "21ECCBSB.usfm",
+  "chapter": 3,
+  "ranges": [
+   [
+    1,
+    8
+   ]
+  ],
+  "verses": [
+   {
+    "v": 1,
+    "lines": [
+     [
+      1,
+      "To everything there is a season,"
+     ],
+     [
+      2,
+      "and a time for every purpose under heaven:"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 2,
+    "lines": [
+     [
+      1,
+      "a time to be born and a time to die,"
+     ],
+     [
+      2,
+      "a time to plant and a time to uproot,"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 3,
+    "lines": [
+     [
+      1,
+      "a time to kill and a time to heal,"
+     ],
+     [
+      2,
+      "a time to break down and a time to build,"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 4,
+    "lines": [
+     [
+      1,
+      "a time to weep and a time to laugh,"
+     ],
+     [
+      2,
+      "a time to mourn and a time to dance,"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 5,
+    "lines": [
+     [
+      1,
+      "a time to cast away stones and a time to gather stones together,"
+     ],
+     [
+      2,
+      "a time to embrace and a time to refrain from embracing,"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 6,
+    "lines": [
+     [
+      1,
+      "a time to search and a time to count as lost,"
+     ],
+     [
+      2,
+      "a time to keep and a time to discard,"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 7,
+    "lines": [
+     [
+      1,
+      "a time to tear and a time to mend,"
+     ],
+     [
+      2,
+      "a time to be silent and a time to speak,"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 8,
+    "lines": [
+     [
+      1,
+      "a time to love and a time to hate,"
+     ],
+     [
+      2,
+      "a time for war and a time for peace."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "",
+   "after": "What does the worker gain from his toil?"
+  },
+  "headings": [
+   [
+    null,
+    "To Everything There Is a Season"
+   ],
+   [
+    8,
+    "Godʼs Works Remain Forever"
+   ]
+  ]
+ },
+ {
+  "id": "wings-like-eagles",
+  "title": "Wings Like Eagles",
+  "book": "23ISABSB.usfm",
+  "chapter": 40,
+  "ranges": [
+   [
+    28,
+    31
+   ]
+  ],
+  "verses": [
+   {
+    "v": 28,
+    "lines": [
+     [
+      1,
+      "Do you not know?"
+     ],
+     [
+      2,
+      "Have you not heard?"
+     ],
+     [
+      1,
+      "The LORD is the everlasting God,"
+     ],
+     [
+      2,
+      "the Creator of the ends of the earth."
+     ],
+     [
+      1,
+      "He will not grow tired or weary;"
+     ],
+     [
+      2,
+      "His understanding is beyond searching out."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 29,
+    "lines": [
+     [
+      1,
+      "He gives power to the faint"
+     ],
+     [
+      2,
+      "and increases the strength of the weak."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 30,
+    "lines": [
+     [
+      1,
+      "Even youths grow tired and weary,"
+     ],
+     [
+      2,
+      "and young men stumble and fall."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 31,
+    "lines": [
+     [
+      1,
+      "But those who wait upon the LORD will renew their strength;"
+     ],
+     [
+      2,
+      "they will mount up with wings like eagles;"
+     ],
+     [
+      1,
+      "they will run and not grow weary,"
+     ],
+     [
+      2,
+      "they will walk and not faint."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "Why do you say, O Jacob, and why do you assert, O Israel, “My way is hidden from the LORD, and my claim is ignored by my God”?",
+   "after": ""
+  },
+  "headings": [
+   [
+    null,
+    "Prepare the Way for the LORD"
+   ],
+   [
+    null,
+    "(Matthew 3:1–12; Mark 1:1–8; Luke 3:1–20; John 1:19–28)"
+   ]
+  ]
+ },
+ {
+  "id": "good-news-to-the-poor",
+  "title": "Good News to the Poor",
+  "book": "43LUKBSB.usfm",
+  "chapter": 4,
+  "ranges": [
+   [
+    16,
+    21
+   ]
+  ],
+  "verses": [
+   {
+    "v": 16,
+    "lines": [
+     [
+      0,
+      "Then Jesus came to Nazareth, where He had been brought up. As was His custom, He entered the synagogue on the Sabbath. And when He stood up to read,"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 17,
+    "lines": [
+     [
+      0,
+      "the scroll of the prophet Isaiah was handed to Him. Unrolling it, He found the place where it was written:"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 18,
+    "lines": [
+     [
+      1,
+      "“The Spirit of the Lord is on Me,"
+     ],
+     [
+      2,
+      "because He has anointed Me"
+     ],
+     [
+      2,
+      "to preach good news to the poor."
+     ],
+     [
+      1,
+      "He has sent Me to proclaim liberty to the captives"
+     ],
+     [
+      2,
+      "and recovery of sight to the blind,"
+     ],
+     [
+      2,
+      "to release the oppressed,"
+     ]
+    ],
+    "notes": [
+     "BYZ and TR He has sent Me to heal the brokenhearted, to proclaim liberty to the captives"
+    ]
+   },
+   {
+    "v": 19,
+    "lines": [
+     [
+      1,
+      "to proclaim the year of the Lordʼs favor.”"
+     ]
+    ],
+    "notes": [
+     "Or to proclaim the acceptable year of the Lord; \\+xt Isaiah 61:1–2\\+xt* (see also LXX)"
+    ]
+   },
+   {
+    "v": 20,
+    "lines": [
+     [
+      0,
+      "Then He rolled up the scroll, returned it to the attendant, and sat down. The eyes of everyone in the synagogue were fixed on Him,"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 21,
+    "lines": [
+     [
+      0,
+      "and He began by saying, “Today this Scripture is fulfilled in your hearing.”"
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "He taught in their synagogues and was glorified by everyone.",
+   "after": "All spoke well of Him and marveled at the gracious words that came from His lips. “Isnʼt this the son of Joseph?” they asked."
+  },
+  "headings": [
+   [
+    null,
+    "The Temptation of Jesus"
+   ],
+   [
+    null,
+    "(Matthew 4:1–11; Mark 1:12–13)"
+   ],
+   [
+    15,
+    "The Rejection at Nazareth"
+   ],
+   [
+    15,
+    "(Isaiah 61:1–11; Matthew 13:53–58; Mark 6:1–6)"
+   ]
+  ]
+ },
+ {
+  "id": "nothing-can-separate-us",
+  "title": "Nothing Can Separate Us",
+  "book": "46ROMBSB.usfm",
+  "chapter": 8,
+  "ranges": [
+   [
+    38,
+    39
+   ]
+  ],
+  "verses": [
+   {
+    "v": 38,
+    "lines": [
+     [
+      0,
+      "For I am convinced that neither death nor life, neither angels nor principalities, neither the present nor the future, nor any powers,"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 39,
+    "lines": [
+     [
+      0,
+      "neither height nor depth, nor anything else in all creation, will be able to separate us from the love of God that is in Christ Jesus our Lord."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "No, in all these things we are more than conquerors through Him who loved us.",
+   "after": ""
+  },
+  "headings": [
+   [
+    null,
+    "Walking by the Spirit"
+   ],
+   [
+    null,
+    "(Ezekiel 36:16–38; Galatians 5:16–26)"
+   ]
+  ]
+ },
+ {
+  "id": "fruit-of-the-spirit",
+  "title": "The Fruit of the Spirit",
+  "book": "49GALBSB.usfm",
+  "chapter": 5,
+  "ranges": [
+   [
+    22,
+    23
+   ]
+  ],
+  "verses": [
+   {
+    "v": 22,
+    "lines": [
+     [
+      0,
+      "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness,"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 23,
+    "lines": [
+     [
+      0,
+      "gentleness, and self-control. Against such things there is no law."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "and envy; drunkenness, orgies, and the like. I warn you, as I did before, that those who practice such things will not inherit the kingdom of God.",
+   "after": "Those who belong to Christ Jesus have crucified the flesh with its passions and desires."
+  },
+  "headings": [
+   [
+    null,
+    "Freedom in Christ"
+   ]
+  ]
  }
 ]

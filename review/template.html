@@ -37,6 +37,7 @@ section.p{padding-top:28px}
 .ph{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:6px}
 .ph h2{font:600 28px/1.1 Georgia,serif;margin:0}
 .ph span{color:var(--mute);font-size:14px}
+.draft{color:var(--gold);font-weight:600}
 details.text{margin:10px 0 4px;font:17px/1.5 Georgia,serif}
 details.text summary{font:500 14px system-ui;color:var(--lap);cursor:pointer;min-height:36px}
 details.text p{margin:0}
@@ -159,7 +160,7 @@ function render() {
     const bulkUI = !canWrite || !pending ? '' : bulk === p.id
       ? `<div class="bulk">Approve the ${pending} item${pending > 1 ? 's' : ''} still to review in ${esc(p.title)}? <button class="act on approved" data-bulkyes="${esc(p.id)}">Approve ${pending}</button><button class="act" data-bulkno="1">Cancel</button></div>`
       : `<div class="bulk"><button class="act" data-bulk="${esc(p.id)}">Approve all remaining (${pending})</button></div>`;
-    return `<section class="p" id="p-${esc(p.id)}"><div class="ph"><h2>${esc(p.title)}</h2><span>${esc(p.ref)} · week ${p.week}</span></div>
+    return `<section class="p" id="p-${esc(p.id)}"><div class="ph"><h2>${esc(p.title)}</h2><span>${esc(p.ref)} · week ${p.week}${p.draft ? ' · <b class="draft">Draft, not yet in the app</b>' : ''}</span></div>
       <details class="text"><summary>Show the passage (BSB)</summary>${text}</details>${bulkUI}
       ${groups || '<p class="empty">Nothing here in this view.</p>'}</section>`;
   }).join('');
