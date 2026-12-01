@@ -118,7 +118,7 @@ function homeView() {
       <button class="btn wide" data-a="start" data-p="${pick.id}">Begin · 7 min</button>`;
   } else {
     const next = DATA.passages.map(p => nextDue(p.id)).filter(Boolean).sort()[0];
-    card = `<div><div class="kicker">All caught up</div><h1 class="ptitle">Nothing due today</h1><div class="pref">Next review ${next ? when(next) : 'soon'}. Any passage below can be practised anytime.</div></div>`;
+    card = `<div><div class="kicker">All caught up</div><h1 class="ptitle">Nothing due today</h1><div class="pref">Next review ${next ? when(next) : 'soon'}. Any passage below can be practiced anytime.</div></div>`;
   }
   const rows = DATA.passages.map(p => {
     const n = count(p.id), nd = nextDue(p.id);
@@ -137,7 +137,7 @@ function homeView() {
     <section class="today">${card}</section>
     ${install}
     <h2>Seven passages</h2><ul class="track">${rows}</ul>
-    <p class="foot-note">Each passage is practised on day 1, day 3 and day 7, with harder recall each time. Progress stays on this device.</p>`;
+    <p class="foot-note">Each passage is practiced on day 1, day 3 and day 7, with harder recall each time. Progress stays on this device.</p>`;
 }
 
 function aboutView() {

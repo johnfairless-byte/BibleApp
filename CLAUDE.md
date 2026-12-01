@@ -1,0 +1,26 @@
+# Seven Minutes: project conventions
+
+## Language: US English
+
+The audience is in the United States. Everything learners or reviewers read
+(notes, quiz items, app screens, the review page, the README) uses US English:
+
+- US spelling: honor, favor, behavior, color, center, gray, canceled, practiced, toward.
+- US words: "waiting line" or "line", not "queue".
+- US punctuation: commas and periods go inside closing quotation marks
+  (“Our,” not “my”). Colons and semicolons stay outside.
+
+Scripture is quoted exactly as the BSB prints it and is never edited.
+
+## Content rules
+
+- Never quote scripture or type Greek or Hebrew from memory. Pull it with
+  `tools/ref.py` (BSB USFM) or `tools/words.py` (STEPBible data).
+- Edit `content/sessions.json`, then run `python3 tools/build.py`. The build
+  validates every quiz item against the BSB text. Commit the regenerated
+  `app/passages.json` with it.
+- Notes stay ecumenical, leaning moderate to progressive: say where the
+  original is ambiguous, describe differences between traditions without
+  taking sides, and keep a "Reading with care" note on each passage.
+- After changing files in `app/`, bump `VERSION` in `app/sw.js` and run
+  `node tools/e2e.js`.
