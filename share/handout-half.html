@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Seven Minutes: half-page handout</title>
+<!-- Source for seven-minutes-handout-half.pdf: two 5.5 x 8.5 in cards on landscape Letter.
+     Rebuild with: node share/build.js -->
+<style>
+@font-face{font-family:"EB Garamond";src:url(../app/fonts/eb-garamond-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:"EB Garamond";src:url(../app/fonts/eb-garamond-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:"EB Garamond";src:url(../app/fonts/eb-garamond-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic}
+@font-face{font-family:Figtree;src:url(../app/fonts/figtree-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Figtree;src:url(../app/fonts/figtree-latin-600-normal.woff2) format("woff2");font-weight:600}
+@page{size:11in 8.5in;margin:0}
+:root{--ink:#141a33;--mute:#4f5675;--lap:#2445c9;--lapsoft:#e9edfc;--gold:#a87b12;--line:#d7dcec}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff;color:var(--ink);font:9.5pt/1.4 Figtree,system-ui,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet{width:11in;height:8.5in;display:grid;grid-template-columns:5.5in 5.5in;position:relative}
+.sheet::after{content:"";position:absolute;left:5.5in;top:0;bottom:0;border-left:1pt dashed #b9c0d6}
+.card{width:5.5in;height:8.5in;padding:.42in .45in .36in;display:flex;flex-direction:column;overflow:hidden}
+header{display:flex;align-items:center;gap:9pt;padding-bottom:9pt;border-bottom:1.5pt solid var(--lap)}
+header img{width:.46in;height:.46in;border-radius:7pt}
+h1{font:600 24pt/1 "EB Garamond",serif;letter-spacing:-.02em;margin:0}
+.tag{font:italic 400 11.5pt/1.2 "EB Garamond",serif;color:var(--mute);margin:2pt 0 0}
+.lede{font:500 12pt/1.35 "EB Garamond",serif;margin:10pt 0 0}
+.scanrow{display:grid;grid-template-columns:1.75in 1fr;gap:12pt;align-items:center;margin-top:11pt;background:var(--lapsoft);border-radius:10pt;padding:10pt}
+.qr{background:#fff;border-radius:6pt;padding:5pt;width:1.75in;height:1.75in}
+.qr svg{display:block;width:100%;height:100%}
+.scan{font:600 11pt Figtree;margin:0}
+.url{font-size:8.5pt;color:var(--lap);margin:1pt 0 7pt;word-break:break-all}
+.how{display:grid;gap:5pt}
+.how p{margin:0;font-size:8.8pt;line-height:1.38}
+.how b{font-weight:600}
+h2{font:600 9pt Figtree;color:var(--lap);margin:12pt 0 4pt}
+.session{margin:0;font-size:9.2pt}
+.session b{font-weight:600}
+.passages{margin:0;padding:0;list-style:none;border-top:.75pt solid var(--line)}
+.passages li{display:grid;grid-template-columns:.2in 1fr auto;gap:5pt;align-items:baseline;padding:3.4pt 0;border-bottom:.75pt solid var(--line)}
+.passages .n{font:600 8.5pt Figtree;color:var(--gold)}
+.passages .t{font:500 11pt/1.15 "EB Garamond",serif}
+.passages .r{font-size:8.3pt;color:var(--mute);white-space:nowrap}
+footer{margin-top:auto;padding-top:8pt;border-top:.75pt solid var(--line);font-size:8.2pt;color:var(--mute);display:grid;gap:1pt}
+footer b{color:var(--ink);font-weight:600}
+</style>
+</head>
+<body>
+<div class="sheet">
+<div class="card">
+  <header>
+    <img src="../app/icons/icon-192.png" alt="">
+    <div><h1>Seven Minutes</h1><p class="tag">Scripture by heart, a few minutes at a time</p></div>
+  </header>
+  <p class="lede">Short, quiet sessions for learning key passages of the Bible by heart. Made for a coffee break, a lunch hour, or a wait in line.</p>
+
+  <div class="scanrow">
+    <div class="qr"><!--QR--></div>
+    <div>
+      <p class="scan">Scan with your phone’s camera</p>
+      <p class="url">johnfairless-byte.github.io/BibleApp</p>
+      <div class="how">
+        <p><b>iPhone:</b> open the link in Safari, tap Share (tap ••• first if you don’t see it), then <b>Add to Home Screen</b>.</p>
+        <p><b>Android:</b> open the link in Chrome and tap <b>Install</b>, or choose <b>Add to Home screen</b> from the <span style="white-space:nowrap">⋮ menu</span>. It works offline.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2>Each session, about seven minutes</h2>
+  <p class="session">Settle, read, understand, check, recall, put the phrases in order, and carry one line into your day. Each passage comes back on day 1, day 3, and day 7, a little harder each time.</p>
+
+  <h2>Seven passages, one a week</h2>
+  <ul class="passages">
+    <li><span class="n">1</span><span class="t">The Lord’s Prayer</span><span class="r">Matthew 6:9–13</span></li>
+    <li><span class="n">2</span><span class="t">The Shepherd Psalm</span><span class="r">Psalm 23</span></li>
+    <li><span class="n">3</span><span class="t">The Beatitudes</span><span class="r">Matthew 5:3–10</span></li>
+    <li><span class="n">4</span><span class="t">The Priestly Blessing</span><span class="r">Numbers 6:24–26</span></li>
+    <li><span class="n">5</span><span class="t">What the Lord Requires</span><span class="r">Micah 6:6–8</span></li>
+    <li><span class="n">6</span><span class="t">Love Is Patient</span><span class="r">1 Corinthians 13:4–8</span></li>
+    <li><span class="n">7</span><span class="t">The Word Became Flesh</span><span class="r">John 1:1–5, 14</span></li>
+  </ul>
+
+  <footer>
+    <span><b>Free.</b> No account, no ads, and no tracking. Your progress stays on your phone.</span>
+    <span>Scripture: Berean Standard Bible (public domain)</span>
+  </footer>
+</div>
+</div>
+<script>
+  // Two identical cards per sheet: copy the first into the right-hand half.
+  const sheet = document.querySelector('.sheet');
+  sheet.appendChild(sheet.querySelector('.card').cloneNode(true));
+</script>
+</body>
+</html>

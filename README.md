@@ -106,11 +106,14 @@ copies pick up the update.
 - `seven-minutes-handout.pdf`: a one-page US Letter handout with the QR code
   and install steps for iPhone and Android.
 - `seven-minutes-handout.png`: the same page as an image, for email or a slide.
+- `seven-minutes-handout-half.pdf`: two half-page cards (5.5 x 8.5 in) on one
+  landscape Letter sheet, with a cut line, for bulletin inserts.
 - `seven-minutes-qr.png` and `seven-minutes-qr.svg`: the QR code alone, for
   bulletins and slides. Use the SVG for print at any size.
 
-To change the handout, edit `share/handout.html`, then rebuild. The build
-checks that the page fits and that the printed QR code scans to the app.
+To change a handout, edit `share/handout.html` or `share/handout-half.html`,
+then rebuild. The build checks that every card fits and that each printed QR
+code scans to the app.
 
 ```bash
 npm install --no-save qrcode jsqr pngjs

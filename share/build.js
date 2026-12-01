@@ -1,5 +1,7 @@
-// Builds the install handout PDF from handout.html, with the QR code inlined,
-// then checks that the QR code on the printed page decodes to the app's address.
+// Builds the install handouts from their HTML sources, with the QR code inlined:
+//   handout.html      -> seven-minutes-handout.pdf (+ .png)       one US Letter page
+//   handout-half.html -> seven-minutes-handout-half.pdf (+ .png)  two 5.5 x 8.5 in cards on landscape Letter
+// Then checks that every card fits and that each printed QR code decodes to the app's address.
 // Run from the repo root: node share/build.js   (needs: npm i qrcode jsqr pngjs)
 const fs = require('fs'), path = require('path');
 const QR = require('qrcode'), jsQR = require('jsqr'), {PNG} = require('pngjs');
@@ -7,29 +9,47 @@ const {chromium} = require('playwright');
 
 const URL = 'https://johnfairless-byte.github.io/BibleApp/';
 const DIR = __dirname;
+const JOBS = [
+  {src: 'handout.html', out: 'seven-minutes-handout', width: 816, height: 1056, card: '.page', pdf: {format: 'Letter'}},
+  {src: 'handout-half.html', out: 'seven-minutes-handout-half', width: 1056, height: 816, card: '.card', pdf: {width: '11in', height: '8.5in'}},
+];
+
+// Decode the QR code inside one horizontal slice of the page image.
+function decodeSlice(img, x0, x1) {
+  const w = x1 - x0, data = new Uint8ClampedArray(w * img.height * 4);
+  for (let y = 0; y < img.height; y++) {
+    img.data.copy(Buffer.from(data.buffer), y * w * 4, (y * img.width + x0) * 4, (y * img.width + x1) * 4);
+  }
+  const hit = jsQR(data, w, img.height);
+  return hit && hit.data;
+}
 
 (async () => {
   const svg = await QR.toString(URL, {type: 'svg', errorCorrectionLevel: 'Q', margin: 0, color: {dark: '#141a33', light: '#ffffff'}});
-  const html = fs.readFileSync(path.join(DIR, 'handout.html'), 'utf8').replace('<!--QR-->', svg);
-  const tmp = path.join(DIR, '.handout-built.html');
-  fs.writeFileSync(tmp, html);
-
   const browser = await chromium.launch();
-  const page = await browser.newPage({viewport: {width: 816, height: 1056}, deviceScaleFactor: 2});
-  await page.goto('file://' + tmp);
-  await page.evaluate(() => document.fonts.ready);
-  await page.pdf({path: path.join(DIR, 'seven-minutes-handout.pdf'), format: 'Letter', printBackground: true, preferCSSPageSize: true});
-  await page.screenshot({path: path.join(DIR, 'seven-minutes-handout.png')});
+  let failed = false;
+  for (const job of JOBS) {
+    const html = fs.readFileSync(path.join(DIR, job.src), 'utf8').replace('<!--QR-->', svg);
+    const tmp = path.join(DIR, '.built-' + job.src);
+    fs.writeFileSync(tmp, html);
+    const page = await browser.newPage({viewport: {width: job.width, height: job.height}, deviceScaleFactor: 2});
+    await page.goto('file://' + tmp);
+    await page.evaluate(() => document.fonts.ready);
+    await page.pdf({path: path.join(DIR, job.out + '.pdf'), printBackground: true, preferCSSPageSize: true, ...job.pdf});
+    await page.screenshot({path: path.join(DIR, job.out + '.png')});
 
-  // Overflow check: the page must hold everything.
-  const over = await page.evaluate(() => document.querySelector('.page').scrollHeight > document.querySelector('.page').clientHeight + 1);
-  // Scan check, as a phone would see the printed page.
-  const img = PNG.sync.read(fs.readFileSync(path.join(DIR, 'seven-minutes-handout.png')));
-  const hit = jsQR(new Uint8ClampedArray(img.data), img.width, img.height);
+    const cards = await page.$$eval(job.card, els => els.map(e => ({
+      fits: e.scrollHeight <= e.clientHeight + 1, x0: e.getBoundingClientRect().left, x1: e.getBoundingClientRect().right})));
+    const img = PNG.sync.read(fs.readFileSync(path.join(DIR, job.out + '.png')));
+    cards.forEach((c, i) => {
+      const got = decodeSlice(img, Math.round(c.x0 * 2), Math.round(c.x1 * 2));
+      const ok = c.fits && got === URL;
+      if (!ok) failed = true;
+      console.log(`${job.out} card ${i + 1}: ${c.fits ? 'fits' : 'OVERFLOWS'}, QR ${got === URL ? 'scans to the app' : 'FAILED: ' + got}`);
+    });
+    await page.close();
+    fs.unlinkSync(tmp);
+  }
   await browser.close();
-  fs.unlinkSync(tmp);
-
-  console.log('fits on one page:', !over);
-  console.log('QR on the page decodes to:', hit && hit.data, hit && hit.data === URL ? '(matches)' : '(MISMATCH)');
-  if (over || !hit || hit.data !== URL) process.exit(1);
+  if (failed) process.exit(1);
 })();
