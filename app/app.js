@@ -123,9 +123,9 @@ function homeView() {
   const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
   const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
   let install = '';
-  if (!standalone && installEvt) install = `<div class="install"><p>Install Seven Minutes on your home screen. It works offline.</p><button class="btn" data-a="install">Install</button></div>`;
+  if (!standalone && installEvt) install = `<div class="install"><p>Install BibleLearn on your home screen. It works offline.</p><button class="btn" data-a="install">Install</button></div>`;
   else if (!standalone && ios) install = `<div class="install"><p>To install, tap <b>Share</b>, then <b>Add to Home Screen</b>. It works offline.</p></div>`;
-  return `<div class="bar"><div class="brand"><i>7</i>Seven Minutes</div><button class="link" data-a="about">About</button></div>
+  return `<div class="bar"><div class="brand"><i>7</i>BibleLearn</div><button class="link" data-a="about">About</button></div>
     <section class="today">${card}</section>
     ${install}
     <h2>Seven passages</h2><ul class="track">${rows}</ul>
@@ -134,7 +134,7 @@ function homeView() {
 
 function aboutView() {
   return `<div class="bar"><button class="link" data-a="home">‹ Back</button></div>
-  <div class="about"><h1 class="ptitle">About Seven Minutes</h1>
+  <div class="about"><h1 class="ptitle">About BibleLearn</h1>
   <p>Seven-minute sessions for learning key passages of scripture by heart: settle, read, understand, check, recall, put in order, and carry one line into the day.</p>
   <h2>The text</h2><p>Scripture quotations are from the Berean Standard Bible (BSB), which has been dedicated to the public domain. Notes draw on the BSB footnotes and on word data from STEPBible.org (CC BY 4.0).</p>
   <h2>The approach</h2><p>The notes are written to be useful across Christian traditions. Where the original is ambiguous, they say so. Where a passage has been used to harm, they name that.</p>

@@ -1,4 +1,6 @@
-# Seven Minutes
+# BibleLearn
+
+**https://biblelearn.pro/**
 
 An installable mobile web app for learning key scripture passages by heart in
 seven-minute sessions, using the Berean Standard Bible (BSB).
@@ -78,9 +80,9 @@ python3 tools/usfm.py /tmp/bsb > content/scripture.json
 ## Hosting
 
 The app is published to GitHub Pages by `.github/workflows/pages.yml` on every
-push to `main`:
-
-**https://johnfairless-byte.github.io/BibleApp/**
+push to `main`, at the custom domain **https://biblelearn.pro/** (set under
+Settings → Pages → Custom domain). The old address,
+`johnfairless-byte.github.io/BibleApp/`, redirects there.
 
 The workflow reruns `tools/build.py`, so a quiz item that no longer matches the
 BSB text stops the deploy. Commit the rebuilt `app/passages.json` along with
@@ -103,12 +105,12 @@ copies pick up the update.
 
 `share/` has what you need to invite people:
 
-- `seven-minutes-handout.pdf`: a one-page US Letter handout with the QR code
+- `biblelearn-handout.pdf`: a one-page US Letter handout with the QR code
   and install steps for iPhone and Android.
-- `seven-minutes-handout.png`: the same page as an image, for email or a slide.
-- `seven-minutes-handout-half.pdf`: two half-page cards (5.5 x 8.5 in) on one
+- `biblelearn-handout.png`: the same page as an image, for email or a slide.
+- `biblelearn-handout-half.pdf`: two half-page cards (5.5 x 8.5 in) on one
   landscape Letter sheet, with a cut line, for bulletin inserts.
-- `seven-minutes-qr.png` and `seven-minutes-qr.svg`: the QR code alone, for
+- `biblelearn-qr.png` and `biblelearn-qr.svg`: the QR code alone, for
   bulletins and slides. Use the SVG for print at any size.
 
 To change a handout, edit `share/handout.html` or `share/handout-half.html`,

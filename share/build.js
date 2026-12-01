@@ -1,17 +1,17 @@
 // Builds the install handouts from their HTML sources, with the QR code inlined:
-//   handout.html      -> seven-minutes-handout.pdf (+ .png)       one US Letter page
-//   handout-half.html -> seven-minutes-handout-half.pdf (+ .png)  two 5.5 x 8.5 in cards on landscape Letter
+//   handout.html      -> biblelearn-handout.pdf (+ .png)       one US Letter page
+//   handout-half.html -> biblelearn-handout-half.pdf (+ .png)  two 5.5 x 8.5 in cards on landscape Letter
 // Then checks that every card fits and that each printed QR code decodes to the app's address.
 // Run from the repo root: node share/build.js   (needs: npm i qrcode jsqr pngjs)
 const fs = require('fs'), path = require('path');
 const QR = require('qrcode'), jsQR = require('jsqr'), {PNG} = require('pngjs');
 const {chromium} = require('playwright');
 
-const URL = 'https://johnfairless-byte.github.io/BibleApp/';
+const URL = 'https://biblelearn.pro/';
 const DIR = __dirname;
 const JOBS = [
-  {src: 'handout.html', out: 'seven-minutes-handout', width: 816, height: 1056, card: '.page', pdf: {format: 'Letter'}},
-  {src: 'handout-half.html', out: 'seven-minutes-handout-half', width: 1056, height: 816, card: '.card', pdf: {width: '11in', height: '8.5in'}},
+  {src: 'handout.html', out: 'biblelearn-handout', width: 816, height: 1056, card: '.page', pdf: {format: 'Letter'}},
+  {src: 'handout-half.html', out: 'biblelearn-handout-half', width: 1056, height: 816, card: '.card', pdf: {width: '11in', height: '8.5in'}},
 ];
 
 // Decode the QR code inside one horizontal slice of the page image.
@@ -26,8 +26,15 @@ function decodeSlice(img, x0, x1) {
 
 (async () => {
   const svg = await QR.toString(URL, {type: 'svg', errorCorrectionLevel: 'Q', margin: 0, color: {dark: '#141a33', light: '#ffffff'}});
+  // The QR code on its own, for bulletins and slides (PNG for screens, SVG for print at any size).
+  const qrOpt = {errorCorrectionLevel: 'Q', margin: 4, color: {dark: '#141a33', light: '#ffffff'}};
+  await QR.toFile(path.join(DIR, 'biblelearn-qr.png'), URL, {...qrOpt, width: 1200});
+  fs.writeFileSync(path.join(DIR, 'biblelearn-qr.svg'), await QR.toString(URL, {...qrOpt, type: 'svg'}));
+  const solo = PNG.sync.read(fs.readFileSync(path.join(DIR, 'biblelearn-qr.png')));
+  const soloHit = decodeSlice(solo, 0, solo.width);
+  console.log(`biblelearn-qr.png: QR ${soloHit === URL ? 'scans to the app' : 'FAILED: ' + soloHit}`);
+  let failed = soloHit !== URL;
   const browser = await chromium.launch();
-  let failed = false;
   for (const job of JOBS) {
     const html = fs.readFileSync(path.join(DIR, job.src), 'utf8').replace('<!--QR-->', svg);
     const tmp = path.join(DIR, '.built-' + job.src);

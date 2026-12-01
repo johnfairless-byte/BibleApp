@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Seven Minutes: Scripture by Heart",
-  "short_name": "Seven Minutes",
+  "name": "BibleLearn: Scripture by Heart",
+  "short_name": "BibleLearn",
   "description": "Seven-minute sessions for learning key passages of scripture by heart, in the Berean Standard Bible.",
   "start_url": "./",
   "scope": "./",

@@ -1,4 +1,4 @@
-# Seven Minutes: project conventions
+# BibleLearn: project conventions
 
 ## Language: US English
 
