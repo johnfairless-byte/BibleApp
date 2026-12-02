@@ -10,16 +10,15 @@ permissions:
   pages: write
   id-token: write
 
+# One deployment at a time; a newer push waits rather than cancelling one already deploying.
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
-  deploy:
+  # Build and check the content, then upload the app folder.
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -34,5 +33,16 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: app
+
+  # Deploy in a separate job, after the upload has finished. Deploying in the
+  # same job as the upload sometimes failed with "No artifacts named github-pages
+  # were found", because the new upload wasn't visible yet.
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v5
