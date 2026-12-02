@@ -225,4 +225,4 @@ doesn't match the passage or its reviewed notes, or if a page overflows.
 
 | Guide | Weeks | Status |
 |---|---|---|
-| Foundations | 1–14 | Draft |
+| Foundations | 1–14 | Approved (open to pastor cohort feedback) |

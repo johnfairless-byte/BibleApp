@@ -4,8 +4,11 @@
   {
    "id": "foundations",
    "name": "Foundations",
-   "weeks": [1, 14],
-   "draft": true,
+   "weeks": [
+    1,
+    14
+   ],
+   "draft": false,
    "passages": {
     "lords-prayer": {
      "talk": [
@@ -119,7 +122,8 @@
      ],
      "pray": "Pray for one another by name, asking for the quality each person most needs in this season."
     }
-   }
+   },
+   "approved": "2026-12-02, pending feedback from the pastor advisory cohort"
   }
  ]
 }
