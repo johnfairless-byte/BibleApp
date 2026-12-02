@@ -35,6 +35,12 @@ Testers can try any exercise from the About screen. After each session the app
 asks "How did today feel?" (Fresh, Fine, or Same as last week, plus an optional
 note). Answers stay on the device until the tester taps Share my feedback.
 
+The finish screen of each passage session offers an optional calendar reminder
+for the next session with that passage (day 3, day 7, or the next refresher),
+at a time the learner picks. The app makes the calendar file on the phone and
+hands it to the phone's calendar; nothing is sent anywhere, and the time is
+remembered for next time.
+
 ## The passages
 
 | Week | Passage | Reference |

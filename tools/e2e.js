@@ -146,6 +146,19 @@ const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
       await page.fill('#fb-note', 'Loved the breathing step.');
       await page.click('#noteform button');
       ok(await page.locator('.feedback').innerText().then(t => t.includes('Note saved')), 'feedback: note saved');
+      // A calendar reminder for the next session, made on the device: day 1 is Dec 1, so day 3 is Dec 3.
+      ok((await page.locator('#remindform').innerText()).includes('December 3'), 'reminder offered for the day 3 date');
+      await page.fill('#remind-at', '07:30');
+      const [dl] = await Promise.all([page.waitForEvent('download'), page.click('#remindform button')]);
+      const ics = fs.readFileSync(await dl.path(), 'utf8');
+      ok(dl.suggestedFilename() === `biblelearn-${p.id}-2026-12-03.ics`, 'reminder file name: ' + dl.suggestedFilename());
+      ok(ics.includes('DTSTART:20261203T073000\r\n') && ics.includes(`SUMMARY:BibleLearn: ${p.title.replace(/,/g, '\\,')}\r\n`) && ics.includes('BEGIN:VALARM'), 'reminder file: date, time, title, and alert');
+      ok(ics.split('\r\n').every(l => Buffer.byteLength(l) <= 75), 'reminder file: lines folded to 75 bytes');
+      ok((await page.locator('#remindform').innerText()).includes('Open the calendar file'), 'reminder: tells how to finish');
+      ok(await page.evaluate(() => JSON.parse(localStorage.getItem('sevenminutes.v1')).remindAt) === '07:30', 'reminder time remembered');
+    }
+    if (p === data.passages[1]) {
+      ok(await page.inputValue('#remind-at') === '07:30', 'next reminder starts at the remembered time');
     }
     await page.locator('[data-a=home]').click();
   }
@@ -201,6 +214,7 @@ const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
     await page.click(`[data-a=sample][data-x=${x}]`);
     const r = await drive(page, {width: 320});
     ok(same(r.seen, [x]), `practice ${x}: steps ${r.seen.join(',')}`);
+    ok(await page.locator('#remindform').count() === 0, `practice ${x}: no reminder offered`);
     ok((await page.locator('.stage-sub').innerText()).includes('Practice complete'), `practice ${x}: finish screen`);
     console.log(`ok  practice ${x.padEnd(15)} ${r.results.replace(/\n/g, ' · ')}`);
     await page.click('[data-feel="Fine"]');

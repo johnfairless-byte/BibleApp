@@ -400,6 +400,8 @@ function doneView() {
   return `${steps(r.total, r.total)}<div class="top"><div><div class="stage-sub">${top}</div><div class="stage-name">${esc(r.title)}</div></div></div>
   <div class="body done"><ul class="results">${r.results.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
   ${r.line ? `<div class="takeaway">“${esc(r.line)}”</div><p class="hint">Your line for today.${nd ? ` Next session with this passage ${when(nd)}.` : ''}</p>` : ''}
+  ${nd ? `<form class="remind" id="remindform"><label for="remind-at" class="hint">${r.reminded ? 'Open the calendar file to add the reminder.' : `Add a reminder for ${esc(longDay(nd))}:`}</label>
+    <div class="type"><input type="time" id="remind-at" value="${esc(store.remindAt || '08:00')}" required><button class="ghost" type="submit">${r.reminded ? 'Make it again' : 'Add to my calendar'}</button></div></form>` : ''}
   <div class="feedback">${feel}</div>
   <div class="foot" style="justify-content:center"><button class="btn" data-a="home">Done</button></div></div>`;
 }
@@ -447,6 +449,42 @@ async function shareFeedback() {
     shareMsg = e && e.name === 'AbortError' ? '' : 'Couldn’t share from here. Open “Show what will be shared” and copy the text.';
   }
   render();
+}
+
+// A reminder for the next session with a passage: a calendar file made on the device and handed to the
+// phone's calendar. Nothing is sent anywhere. The chosen time is remembered for next time.
+function longDay(day) { const [y, m, d] = day.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString(undefined, {weekday: 'long', month: 'long', day: 'numeric'}); }
+const icsText = t => String(t).replace(/\\/g, '\\\\').replace(/;/g, '\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n');
+// Calendar lines longer than 75 bytes continue on the next line after a space.
+function icsFold(line) {
+  const enc = new TextEncoder();
+  let out = '', cur = '', n = 0;
+  for (const ch of line) { const b = enc.encode(ch).length; if (n + b > 74) { out += cur + '\r\n '; cur = ''; n = 1; } cur += ch; n += b; }
+  return out + cur;
+}
+function calendarFile(p, day, time) {
+  const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+Z$/, 'Z');
+  const title = `BibleLearn: ${p.title}`;
+  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//BibleLearn//Session reminder//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    'BEGIN:VEVENT', `UID:${p.id}-${day}@biblelearn.pro`, `DTSTAMP:${stamp}`,
+    // A floating local time: the reminder comes at that time wherever the phone is.
+    `DTSTART:${day.replace(/-/g, '')}T${time.replace(':', '')}00`, 'DURATION:PT10M',
+    `SUMMARY:${icsText(title)}`, `DESCRIPTION:${icsText(`About seven minutes with ${p.ref}. Open BibleLearn from your home screen.`)}`,
+    'URL:https://biblelearn.pro/',
+    'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${icsText(title)}`, 'TRIGGER:PT0M', 'END:VALARM',
+    'END:VEVENT', 'END:VCALENDAR'].map(icsFold).join('\r\n') + '\r\n';
+}
+function addReminder(time) {
+  const r = store.lastResult, p = r && P[r.pid], day = p && nextDue(p.id);
+  if (!day) return;
+  if (!/^\d{2}:\d{2}$/.test(time)) time = '08:00';
+  store.remindAt = time;
+  const url = URL.createObjectURL(new Blob([calendarFile(p, day, time)], {type: 'text/calendar;charset=utf-8'}));
+  const a = document.createElement('a');
+  a.href = url; a.download = `biblelearn-${p.id}-${day}.ics`;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 60000);
+  r.reminded = true; save(); render();
 }
 
 document.addEventListener('click', e => {
@@ -517,6 +555,7 @@ document.addEventListener('click', e => {
   if (t.dataset.pick !== undefined) { s.pick = +t.dataset.pick; save(); render(); }
 });
 document.addEventListener('submit', e => {
+  if (e.target.id === 'remindform') { e.preventDefault(); addReminder($('#remind-at').value); return; }
   if (e.target.id === 'noteform') {
     e.preventDefault();
     const r = store.lastResult, note = $('#fb-note').value.trim();
