@@ -3909,14 +3909,13 @@
  {
   "id": "call-of-isaiah",
   "week": 30,
-  "draft": true,
   "title": "The Call of Isaiah",
   "ref": "Isaiah 6:1–3, 8",
   "settle": "Isaiah dates his vision to “the year that King Uzziah died,” when Judah had lost its king of many years. What he sees is the true King.",
   "notes": [
    {
     "phrase": "I saw the Lord seated on a throne, high and exalted",
-    "text": "Judah’s king has died, but heaven’s throne is not empty. Only the train of God’s robe fills the temple; the BSB footnote gives “the hem of His robe.”",
+    "text": "Judah’s king has died, but heaven’s throne is not empty. Only the train of God’s robe (the part that trails behind, like a bridal train) fills the temple; the BSB footnote gives “the hem of His robe.”",
     "sources": [
      "BSB footnote on Isaiah 6:1"
     ]
@@ -4046,7 +4045,6 @@
  {
   "id": "unto-us-a-child",
   "week": 31,
-  "draft": true,
   "title": "Unto Us a Child Is Born",
   "ref": "Isaiah 9:6–7",
   "settle": "These verses follow a promise of light: “The people walking in darkness have seen a great light” (Isaiah 9:2). Many know them from Christmas services and from Handel’s Messiah.",
@@ -4718,7 +4716,6 @@
  {
   "id": "magnificat",
   "week": 36,
-  "draft": true,
   "title": "The Magnificat",
   "ref": "Luke 1:46–53",
   "leadIn": "Then Mary said:",
@@ -4726,7 +4723,7 @@
   "notes": [
    {
     "phrase": "My soul magnifies the Lord",
-    "text": "“Magnifies” (megalunō) means to make great. In Latin the song begins “Magnificat,” which gives it its name. It echoes Hannah’s prayer when her son Samuel was given: “My heart rejoices in the LORD” (1 Samuel 2:1).",
+    "text": "“Magnifies” (megalunō) means to make great. In Latin the song begins “Magnificat,” which gives it its name in popular usage. It echoes Hannah’s prayer when her son Samuel was given: “My heart rejoices in the LORD” (1 Samuel 2:1).",
     "sources": [
      "1 Samuel 2:1"
     ]
@@ -4858,7 +4855,6 @@
  {
   "id": "shepherds-in-the-fields",
   "week": 37,
-  "draft": true,
   "title": "Shepherds in the Fields",
   "ref": "Luke 2:8–14",
   "settle": "Joseph and Mary have traveled to Bethlehem, the city of David, and Mary has laid her newborn son in a manger (Luke 2:4–7). Out in the fields nearby, shepherds are working through the night.",
@@ -4996,7 +4992,6 @@
  {
   "id": "god-so-loved",
   "week": 38,
-  "draft": true,
   "title": "For God So Loved the World",
   "ref": "John 3:16–17",
   "settle": "Nicodemus, a Pharisee and “a leader of the Jews,” has come to Jesus at night with questions (John 3:1–2). Jesus answers him, and these words follow.",
@@ -5132,7 +5127,6 @@
  {
   "id": "come-to-me",
   "week": 39,
-  "draft": true,
   "title": "Come to Me",
   "ref": "Matthew 11:28–30",
   "settle": "Jesus has just thanked the Father for revealing His ways to “little children” rather than to “the wise and learned” (Matthew 11:25). Then He turns and offers an invitation.",
@@ -5268,7 +5262,6 @@
  {
   "id": "greatest-commandment",
   "week": 40,
-  "draft": true,
   "title": "The Greatest Commandment",
   "ref": "Mark 12:28–31",
   "settle": "In Jerusalem, in the days before His death, Jesus has been teaching in the temple courts and answering hard questions (Mark 11:27). A scribe has been listening.",
@@ -5408,7 +5401,6 @@
  {
   "id": "least-of-these",
   "week": 41,
-  "draft": true,
   "title": "The Least of These",
   "ref": "Matthew 25:35–40",
   "settle": "Jesus tells of the Son of Man gathering all the nations and separating them “as a shepherd separates the sheep from the goats” (Matthew 25:31–32). The King speaks to those on His right.",
@@ -5543,7 +5535,6 @@
  {
   "id": "new-commandment",
   "week": 42,
-  "draft": true,
   "title": "A New Commandment",
   "ref": "John 13:34–35",
   "settle": "On the night before His death, Jesus has washed His disciples’ feet and told them to do the same for one another (John 13:14–15). Judas has gone out into the night (John 13:30), and Jesus speaks to the rest as “little children.”",
@@ -5683,7 +5674,6 @@
  {
   "id": "vine-and-branches",
   "week": 43,
-  "draft": true,
   "title": "The Vine and the Branches",
   "ref": "John 15:4–5",
   "settle": "On His last night with His disciples, Jesus has told them, “I am the true vine, and My Father is the keeper of the vineyard” (John 15:1). He goes on with the picture.",
@@ -5820,7 +5810,6 @@
  {
   "id": "resurrection-and-life",
   "week": 44,
-  "draft": true,
   "title": "The Resurrection and the Life",
   "ref": "John 11:25–26",
   "settle": "Lazarus, the brother of Martha and Mary, has been in the tomb four days when Jesus arrives (John 11:17). Martha goes out to meet Him: “Lord, if You had been here, my brother would not have died” (John 11:21).",
@@ -5958,7 +5947,6 @@
  {
   "id": "pentecost",
   "week": 45,
-  "draft": true,
   "title": "Pentecost",
   "ref": "Acts 2:1–4",
   "settle": "Jesus has been taken up from His followers’ sight (Acts 1:9), promising, “you will receive power when the Holy Spirit comes upon you” (Acts 1:8). They wait in Jerusalem, praying together: the apostles, the women, Mary the mother of Jesus, and His brothers (Acts 1:14).",
@@ -6101,7 +6089,6 @@
  {
   "id": "be-transformed",
   "week": 46,
-  "draft": true,
   "title": "Be Transformed",
   "ref": "Romans 12:1–2",
   "settle": "Paul has spent eleven chapters on God’s mercy, ending in praise: “For from Him and through Him and to Him are all things” (Romans 11:36). Now he turns to how to live.",
@@ -6234,7 +6221,6 @@
  {
   "id": "new-creation",
   "week": 47,
-  "draft": true,
   "title": "A New Creation",
   "ref": "2 Corinthians 5:17–18",
   "settle": "Paul writes again to the church in Corinth (week 6). He has just said, “from now on we regard no one according to the flesh” (2 Corinthians 5:16): no one is to be sized up by worldly standards anymore.",
@@ -6367,7 +6353,6 @@
  {
   "id": "mind-of-christ",
   "week": 48,
-  "draft": true,
   "title": "The Mind of Christ",
   "ref": "Philippians 2:5–11",
   "settle": "Paul writes from prison (Philippians 1:13) to a church he loves. He has just urged them, “in humility consider others more important than yourselves” (Philippians 2:3). Then he points to Christ.",
@@ -6500,7 +6485,6 @@
  {
   "id": "rejoice-in-the-lord",
   "week": 49,
-  "draft": true,
   "title": "Rejoice in the Lord",
   "ref": "Philippians 4:4–7",
   "settle": "Paul is “in chains for Christ” as he writes (Philippians 1:13). He has just urged two women of the church, Euodia and Syntyche, “to agree with each other in the Lord” (Philippians 4:2).",
@@ -6635,7 +6619,6 @@
  {
   "id": "clothe-yourselves",
   "week": 50,
-  "draft": true,
   "title": "Clothe Yourselves with Love",
   "ref": "Colossians 3:12–14",
   "settle": "This letter bears Paul’s name; scholars differ on whether he wrote it himself or a close follower wrote in his name. It has just said that in Christ “there is no Greek or Jew, circumcised or uncircumcised, barbarian, Scythian, slave, or free” (Colossians 3:11). Now it describes how such a mixed community can live together.",
@@ -6772,7 +6755,6 @@
  {
   "id": "let-us-love",
   "week": 51,
-  "draft": true,
   "title": "Let Us Love One Another",
   "ref": "1 John 4:7–12",
   "settle": "This letter, long linked with John’s Gospel, was written to a community that had been through a painful split: “They went out from us” (1 John 2:19). The writer calls the readers “my little children” (1 John 2:1) and writes to them about love.",
@@ -6909,7 +6891,6 @@
  {
   "id": "all-things-new",
   "week": 52,
-  "draft": true,
   "title": "All Things New",
   "ref": "Revelation 21:1–5",
   "settle": "Revelation was written by a man named John, on the island of Patmos “because of the word of God” (Revelation 1:9), to churches under pressure. After many visions of struggle, the book ends with this one.",

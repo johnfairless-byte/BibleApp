@@ -74,29 +74,29 @@ remembered for next time.
 | 27 | You Have Searched Me | Psalm 139:1–6 |
 | 28 | Trust in the LORD | Proverbs 3:5–6 |
 | 29 | Swords into Plowshares | Isaiah 2:2–4 |
-| 30 | The Call of Isaiah (draft) | Isaiah 6:1–3, 8 |
-| 31 | Unto Us a Child Is Born (draft) | Isaiah 9:6–7 |
+| 30 | The Call of Isaiah | Isaiah 6:1–3, 8 |
+| 31 | Unto Us a Child Is Born | Isaiah 9:6–7 |
 | 32 | Called by Name | Isaiah 43:1–3 |
 | 33 | A New Covenant | Jeremiah 31:31–33 |
 | 34 | The LORD’s Loving Devotion | Lamentations 3:22–24 |
 | 35 | Let Justice Roll | Amos 5:21–24 |
-| 36 | The Magnificat (draft) | Luke 1:46–53 |
-| 37 | Shepherds in the Fields (draft) | Luke 2:8–14 |
-| 38 | For God So Loved the World (draft) | John 3:16–17 |
-| 39 | Come to Me (draft) | Matthew 11:28–30 |
-| 40 | The Greatest Commandment (draft) | Mark 12:28–31 |
-| 41 | The Least of These (draft) | Matthew 25:35–40 |
-| 42 | A New Commandment (draft) | John 13:34–35 |
-| 43 | The Vine and the Branches (draft) | John 15:4–5 |
-| 44 | The Resurrection and the Life (draft) | John 11:25–26 |
-| 45 | Pentecost (draft) | Acts 2:1–4 |
-| 46 | Be Transformed (draft) | Romans 12:1–2 |
-| 47 | A New Creation (draft) | 2 Corinthians 5:17–18 |
-| 48 | The Mind of Christ (draft) | Philippians 2:5–11 |
-| 49 | Rejoice in the Lord (draft) | Philippians 4:4–7 |
-| 50 | Clothe Yourselves with Love (draft) | Colossians 3:12–14 |
-| 51 | Let Us Love One Another (draft) | 1 John 4:7–12 |
-| 52 | All Things New (draft) | Revelation 21:1–5 |
+| 36 | The Magnificat | Luke 1:46–53 |
+| 37 | Shepherds in the Fields | Luke 2:8–14 |
+| 38 | For God So Loved the World | John 3:16–17 |
+| 39 | Come to Me | Matthew 11:28–30 |
+| 40 | The Greatest Commandment | Mark 12:28–31 |
+| 41 | The Least of These | Matthew 25:35–40 |
+| 42 | A New Commandment | John 13:34–35 |
+| 43 | The Vine and the Branches | John 15:4–5 |
+| 44 | The Resurrection and the Life | John 11:25–26 |
+| 45 | Pentecost | Acts 2:1–4 |
+| 46 | Be Transformed | Romans 12:1–2 |
+| 47 | A New Creation | 2 Corinthians 5:17–18 |
+| 48 | The Mind of Christ | Philippians 2:5–11 |
+| 49 | Rejoice in the Lord | Philippians 4:4–7 |
+| 50 | Clothe Yourselves with Love | Colossians 3:12–14 |
+| 51 | Let Us Love One Another | 1 John 4:7–12 |
+| 52 | All Things New | Revelation 21:1–5 |
 
 New passages start as drafts (`"draft": true` in `content/sessions.json`).
 Drafts appear on the review page but not in the live app. After review,

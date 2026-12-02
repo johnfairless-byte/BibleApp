@@ -8546,7 +8546,7 @@
   {
    "id": "call-of-isaiah",
    "week": 30,
-   "draft": true,
+   "draft": false,
    "title": "The Call of Isaiah",
    "ref": "Isaiah 6:1–3, 8",
    "leadIn": null,
@@ -8624,14 +8624,14 @@
     {
      "id": "call-of-isaiah/note/1",
      "phrase": "I saw the Lord seated on a throne, high and exalted",
-     "text": "Judah’s king has died, but heaven’s throne is not empty. Only the train of God’s robe fills the temple; the BSB footnote gives “the hem of His robe.”",
+     "text": "Judah’s king has died, but heaven’s throne is not empty. Only the train of God’s robe (the part that trails behind, like a bridal train) fills the temple; the BSB footnote gives “the hem of His robe.”",
      "sources": [
       "BSB footnote on Isaiah 6:1"
      ],
      "review": {
-      "status": "change requested",
+      "status": "approved",
       "reviewed": "2026-12-02",
-      "note": "Marked for change with no wording; held as draft."
+      "note": "Reviewer's rewording applied."
      }
     },
     {
@@ -8841,7 +8841,7 @@
   {
    "id": "unto-us-a-child",
    "week": 31,
-   "draft": true,
+   "draft": false,
    "title": "Unto Us a Child Is Born",
    "ref": "Isaiah 9:6–7",
    "leadIn": null,
@@ -8968,9 +8968,9 @@
       "Amos 5:24"
      ],
      "review": {
-      "status": "change requested",
+      "status": "approved",
       "reviewed": "2026-12-02",
-      "note": "Marked for change with no wording; held as draft."
+      "note": "Approved as written."
      }
     },
     {
@@ -10321,7 +10321,7 @@
   {
    "id": "magnificat",
    "week": 36,
-   "draft": true,
+   "draft": false,
    "title": "The Magnificat",
    "ref": "Luke 1:46–53",
    "leadIn": "Then Mary said:",
@@ -10441,10 +10441,15 @@
     {
      "id": "magnificat/note/1",
      "phrase": "My soul magnifies the Lord",
-     "text": "“Magnifies” (megalunō) means to make great. In Latin the song begins “Magnificat,” which gives it its name. It echoes Hannah’s prayer when her son Samuel was given: “My heart rejoices in the LORD” (1 Samuel 2:1).",
+     "text": "“Magnifies” (megalunō) means to make great. In Latin the song begins “Magnificat,” which gives it its name in popular usage. It echoes Hannah’s prayer when her son Samuel was given: “My heart rejoices in the LORD” (1 Samuel 2:1).",
      "sources": [
       "1 Samuel 2:1"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02",
+      "note": "Reviewer's rewording applied."
+     }
     },
     {
      "id": "magnificat/note/2",
@@ -10453,13 +10458,21 @@
      "sources": [
       "Luke 1:38",
       "Luke 1:26–27"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "magnificat/note/3",
      "phrase": "From now on all generations will call me blessed",
      "text": "Christians honor Mary in different ways. Catholic and Orthodox Christians give her special honor in prayer and worship; many Protestants honor her as a model of faith and trust. All of them read this line.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "magnificat/note/4",
@@ -10467,7 +10480,11 @@
      "text": "Mary sings of a great reversal, as Hannah did: “He humbles and He exalts” (1 Samuel 2:7). She uses the past tense for things not yet complete, as if God’s promise were already done.",
      "sources": [
       "1 Samuel 2:7"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "magnificat/note/5",
@@ -10476,14 +10493,22 @@
      "sources": [
       "Luke 4:18",
       "Luke 6:21"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "magnificat/note/6",
      "phrase": "but has sent the rich away empty",
      "kind": "care",
      "text": "The song names God’s justice, not a call for revenge. It is a hope that the hungry will be fed and that pride and power will not have the last word. Readers who have plenty can hear it as an invitation to share, not as a threat.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -10496,7 +10521,11 @@
       "David’s lament for Saul"
      ],
      "answer": 0,
-     "explain": "Hannah also sang of God who “humbles and exalts.”"
+     "explain": "Hannah also sang of God who “humbles and exalts.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "magnificat/check/2",
@@ -10507,7 +10536,11 @@
       "Rulers made stronger"
      ],
      "answer": 0,
-     "explain": "God scatters the proud, lifts the humble, and fills the hungry."
+     "explain": "God scatters the proud, lifts the humble, and fills the hungry.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -10518,7 +10551,11 @@
      "distractors": [
       "praises",
       "blesses"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "magnificat/cloze/2",
@@ -10527,7 +10564,11 @@
      "distractors": [
       "Shepherd",
       "King"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "magnificat/cloze/3",
@@ -10536,7 +10577,11 @@
      "distractors": [
       "favored",
       "holy"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "magnificat/cloze/4",
@@ -10545,7 +10590,11 @@
      "distractors": [
       "palaces",
       "places"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "magnificat/cloze/5",
@@ -10554,7 +10603,11 @@
      "distractors": [
       "poor",
       "humble"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -10568,30 +10621,46 @@
      "but has exalted the humble",
      "He has filled the hungry with good things",
      "but has sent the rich away empty"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "magnificat/carry/1",
      "line": "My soul magnifies the Lord",
-     "question": "What could I make room to praise God for today?"
+     "question": "What could I make room to praise God for today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "magnificat/carry/2",
      "line": "He has looked with favor on the humble state of His servant",
-     "question": "Who around me is easy to overlook, and how could I notice them?"
+     "question": "Who around me is easy to overlook, and how could I notice them?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "magnificat/carry/3",
      "line": "He has filled the hungry with good things",
-     "question": "How could I help someone have enough today?"
+     "question": "How could I help someone have enough today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
   {
    "id": "shepherds-in-the-fields",
    "week": 37,
-   "draft": true,
+   "draft": false,
    "title": "Shepherds in the Fields",
    "ref": "Luke 2:8–14",
    "leadIn": null,
@@ -10684,7 +10753,11 @@
      "text": "The first to hear the news are working people on the night shift, not the powerful. David, Israel’s great king from Bethlehem, was the youngest son out “tending the sheep” when Samuel came for him (1 Samuel 16:11).",
      "sources": [
       "1 Samuel 16:11"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "shepherds-in-the-fields/note/2",
@@ -10693,13 +10766,21 @@
      "sources": [
       "Luke 1:13",
       "Luke 1:30"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "shepherds-in-the-fields/note/3",
      "phrase": "I bring you good news of great joy that will be for all the people",
      "text": "“I bring you good news” is one Greek verb, euangelizomai. English gets “evangelize” from it, and “gospel” translates the same idea. The news is “for all the people,” not for a chosen few.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "shepherds-in-the-fields/note/4",
@@ -10707,13 +10788,21 @@
      "text": "Luke has just named Caesar Augustus (Luke 2:1), and many scholars note that titles like “savior” were used of the emperor. Luke gives them to a baby born in a small town. “Christ” means the anointed one, the Messiah.",
      "sources": [
       "Luke 2:1"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "shepherds-in-the-fields/note/5",
      "phrase": "lying in a manger",
      "text": "A manger is a feeding trough for animals. The sign the angel gives is not a palace or a miracle but something ordinary and poor: a newborn where the animals eat.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "shepherds-in-the-fields/note/6",
@@ -10722,7 +10811,11 @@
      "text": "Older English versions read “good will toward men,” following the Greek of many later manuscripts; the BSB follows the earliest ones. Either way, this is not a line drawn around who is in and who is out: the news is “for all the people” (Luke 2:10). The Greek word for “men” means human beings, women and men alike.",
      "sources": [
       "Luke 2:10"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -10735,7 +10828,11 @@
       "The king in Jerusalem"
      ],
      "answer": 0,
-     "explain": "The news comes first to ordinary working people."
+     "explain": "The news comes first to ordinary working people.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "shepherds-in-the-fields/check/2",
@@ -10746,7 +10843,11 @@
       "A voice from heaven"
      ],
      "answer": 0,
-     "explain": "The sign is something humble: a newborn in a feeding trough."
+     "explain": "The sign is something humble: a newborn in a feeding trough.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -10757,7 +10858,11 @@
      "distractors": [
       "sheep",
       "fields"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "shepherds-in-the-fields/cloze/2",
@@ -10766,7 +10871,11 @@
      "distractors": [
       "troubled",
       "silent"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "shepherds-in-the-fields/cloze/3",
@@ -10775,7 +10884,11 @@
      "distractors": [
       "peace",
       "hope"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "shepherds-in-the-fields/cloze/4",
@@ -10784,7 +10897,11 @@
      "distractors": [
       "stable",
       "cradle"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "shepherds-in-the-fields/cloze/5",
@@ -10793,7 +10910,11 @@
      "distractors": [
       "heavens",
       "temple"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -10807,30 +10928,46 @@
      "You will find a baby wrapped in swaddling cloths",
      "Glory to God in the highest",
      "and on earth peace to men on whom His favor rests!"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "shepherds-in-the-fields/carry/1",
      "line": "Do not be afraid!",
-     "question": "What fear could I set down today?"
+     "question": "What fear could I set down today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "shepherds-in-the-fields/carry/2",
      "line": "good news of great joy that will be for all the people",
-     "question": "Who could use some good news from me today?"
+     "question": "Who could use some good news from me today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "shepherds-in-the-fields/carry/3",
      "line": "on earth peace to men on whom His favor rests",
-     "question": "Where could I make peace today?"
+     "question": "Where could I make peace today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
   {
    "id": "god-so-loved",
    "week": 38,
-   "draft": true,
+   "draft": false,
    "title": "For God So Loved the World",
    "ref": "John 3:16–17",
    "leadIn": null,
@@ -10865,7 +11002,11 @@
      "id": "god-so-loved/note/1",
      "phrase": "For God so loved the world",
      "text": "“So” (houtōs) usually means “in this way”: God loved the world like this, by giving. It can also carry the sense of “so much.” Both are true to the verse. The original has no quotation marks; the BSB prints these lines as Jesus’ words, while some readers take them as John’s own reflection.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "god-so-loved/note/2",
@@ -10873,7 +11014,11 @@
      "text": "In John, “the world” (kosmos) is often the world that does not know God: “the world did not recognize Him” (John 1:10). God loves even the world that turns away.",
      "sources": [
       "John 1:10"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "god-so-loved/note/3",
@@ -10881,13 +11026,21 @@
      "text": "“One and only” is monogenēs, “unique.” The BSB footnote gives “only begotten or unique,” and older translations say “only begotten.” The same word describes the Son in John 1:14 (week 7).",
      "sources": [
       "John 1:14"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "god-so-loved/note/4",
      "phrase": "everyone who believes in Him",
      "text": "John’s Gospel never uses the noun “faith”; it always uses the verb, “believe,” about a hundred times. Believing is something you do: trusting, coming to Jesus, and staying with Him.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "god-so-loved/note/5",
@@ -10895,7 +11048,11 @@
      "text": "In John, eternal life is not only life after death. It begins now: “this is eternal life, that they may know You, the only true God” (John 17:3).",
      "sources": [
       "John 17:3"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "god-so-loved/note/6",
@@ -10904,7 +11061,11 @@
      "text": "Verse 17 belongs with verse 16: the purpose is to save, not to condemn. The next verse speaks of those who do not believe as “already condemned” (John 3:18), and Christians understand that differently: some hold that only those who confess Christ are saved, and others hope more widely in God’s mercy. Whatever one’s view, this passage gives no one license to condemn others.",
      "sources": [
       "John 3:18"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -10917,7 +11078,11 @@
       "To rule over the world"
      ],
      "answer": 0,
-     "explain": "Verse 17 states the purpose plainly: to save the world through Him."
+     "explain": "Verse 17 states the purpose plainly: to save the world through Him.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "god-so-loved/check/2",
@@ -10928,7 +11093,11 @@
       "Beloved"
      ],
      "answer": 0,
-     "explain": "The Greek word, monogenēs, means unique, one of a kind."
+     "explain": "The Greek word, monogenēs, means unique, one of a kind.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -10939,7 +11108,11 @@
      "distractors": [
       "blessed",
       "made"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "god-so-loved/cloze/2",
@@ -10948,7 +11121,11 @@
      "distractors": [
       "Word",
       "Child"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "god-so-loved/cloze/3",
@@ -10957,7 +11134,11 @@
      "distractors": [
       "fall",
       "fail"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "god-so-loved/cloze/4",
@@ -10966,7 +11147,11 @@
      "distractors": [
       "peace",
       "joy"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "god-so-loved/cloze/5",
@@ -10975,7 +11160,11 @@
      "distractors": [
       "judge",
       "rule"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -10988,30 +11177,46 @@
      "For God did not send His Son into the world",
      "to condemn the world",
      "but to save the world through Him"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "god-so-loved/carry/1",
      "line": "For God so loved the world",
-     "question": "How could I love the world God loves, in one small way today?"
+     "question": "How could I love the world God loves, in one small way today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "god-so-loved/carry/2",
      "line": "to condemn the world, but to save the world",
-     "question": "Where am I quick to judge, and how could I help instead?"
+     "question": "Where am I quick to judge, and how could I help instead?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "god-so-loved/carry/3",
      "line": "everyone who believes in Him shall not perish",
-     "question": "What would it look like to trust God a little more today?"
+     "question": "What would it look like to trust God a little more today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
   {
    "id": "come-to-me",
    "week": 39,
-   "draft": true,
+   "draft": false,
    "title": "Come to Me",
    "ref": "Matthew 11:28–30",
    "leadIn": null,
@@ -11056,19 +11261,31 @@
      "text": "“Weary” (kopiaō) means worn out from hard work; “burdened” (phortizō) means loaded down. The invitation is for anyone worn out, by work or by life. Later Jesus faults teachers who “tie up heavy, burdensome loads” on others (Matthew 23:4).",
      "sources": [
       "Matthew 23:4"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "come-to-me/note/2",
      "phrase": "and I will give you rest",
      "text": "Jesus doesn’t begin with a demand. He begins with a gift: rest, given by Him, to those who come.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "come-to-me/note/3",
      "phrase": "Take My yoke upon you and learn from Me",
      "text": "A yoke is the wooden frame that lets animals pull a load together. Jewish teachers of the time could speak of “the yoke” of God’s teaching as a way of life; Jesus offers His own. To take a yoke is to learn by walking alongside.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "come-to-me/note/4",
@@ -11077,7 +11294,11 @@
      "sources": [
       "Matthew 5:5",
       "Luke 1:52"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "come-to-me/note/5",
@@ -11085,14 +11306,22 @@
      "text": "Jesus echoes Jeremiah: “Ask for the ancient paths… Then walk in it, and you will find rest for your souls” (Jeremiah 6:16).",
      "sources": [
       "Jeremiah 6:16"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "come-to-me/note/6",
      "phrase": "For My yoke is easy and My burden is light.",
      "kind": "care",
      "text": "This is not a promise that life will be easy, or that faith means never being tired. A yoke is still for work. The rest Jesus offers is in sharing the load with someone gentle, not in pretending burdens away. For anyone facing exhaustion, illness, or depression, these words are an invitation, not a test of faith.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -11105,7 +11334,11 @@
       "A shepherd’s staff"
      ],
      "answer": 0,
-     "explain": "To take a yoke is to share the work and walk alongside."
+     "explain": "To take a yoke is to share the work and walk alongside.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "come-to-me/check/2",
@@ -11116,7 +11349,11 @@
       "Only those who never tire"
      ],
      "answer": 0,
-     "explain": "The invitation is open to everyone who is worn out."
+     "explain": "The invitation is open to everyone who is worn out.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -11127,7 +11364,11 @@
      "distractors": [
       "tired",
       "troubled"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "come-to-me/cloze/2",
@@ -11136,7 +11377,11 @@
      "distractors": [
       "peace",
       "strength"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "come-to-me/cloze/3",
@@ -11145,7 +11390,11 @@
      "distractors": [
       "cross",
       "load"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "come-to-me/cloze/4",
@@ -11154,7 +11403,11 @@
      "distractors": [
       "kind",
       "pure"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "come-to-me/cloze/5",
@@ -11163,7 +11416,11 @@
      "distractors": [
       "small",
       "kind"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -11177,30 +11434,46 @@
      "and you will find rest for your souls",
      "For My yoke is easy",
      "and My burden is light"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "come-to-me/carry/1",
      "line": "Come to Me, all you who are weary and burdened",
-     "question": "What weariness could I bring to God today?"
+     "question": "What weariness could I bring to God today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "come-to-me/carry/2",
      "line": "learn from Me, for I am gentle and humble in heart",
-     "question": "Where could I be gentler with someone, or with myself?"
+     "question": "Where could I be gentler with someone, or with myself?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "come-to-me/carry/3",
      "line": "My yoke is easy and My burden is light",
-     "question": "What load could I share today instead of carrying it alone?"
+     "question": "What load could I share today instead of carrying it alone?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
   {
    "id": "greatest-commandment",
    "week": 40,
-   "draft": true,
+   "draft": false,
    "title": "The Greatest Commandment",
    "ref": "Mark 12:28–31",
    "leadIn": null,
@@ -11257,7 +11530,11 @@
      "id": "greatest-commandment/note/1",
      "phrase": "Which commandment is the most important of all?",
      "text": "Scribes were scholars of the Law of Moses, and teachers of the time discussed which commandments carried the most weight. This question seems sincere: the scribe asks because he noticed “how well Jesus had answered.”",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "greatest-commandment/note/2",
@@ -11265,7 +11542,11 @@
      "text": "Jesus begins with the Shema (Deuteronomy 6:4–5, week 18), the prayer many Jews say morning and evening. The most important commandment starts with listening.",
      "sources": [
       "Deuteronomy 6:4–5"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "greatest-commandment/note/3",
@@ -11273,7 +11554,11 @@
      "text": "Deuteronomy names heart, soul, and strength (Deuteronomy 6:5). Mark’s version adds “mind.” Loving God includes our thinking, our questions, and our understanding.",
      "sources": [
       "Deuteronomy 6:5"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "greatest-commandment/note/4",
@@ -11282,7 +11567,11 @@
      "sources": [
       "Leviticus 19:18",
       "Leviticus 19:34"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "greatest-commandment/note/5",
@@ -11290,7 +11579,11 @@
      "text": "Asked for one commandment, Jesus gives two, and they belong together. Paul says the same: “love is the fulfillment of the law” (Romans 13:10).",
      "sources": [
       "Romans 13:10"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "greatest-commandment/note/6",
@@ -11299,7 +11592,11 @@
      "text": "Both commandments come from the Hebrew Scriptures. Jesus answers as a Jewish teacher, and the scribe agrees with Him (Mark 12:32–33); Jesus tells him, “You are not far from the kingdom of God” (Mark 12:34). This scene is not Jesus against the Jewish law but a shared answer to the heart of it.",
      "sources": [
       "Mark 12:32–34"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -11312,7 +11609,11 @@
       "They were new teachings of Jesus"
      ],
      "answer": 0,
-     "explain": "Deuteronomy 6:4–5 and Leviticus 19:18."
+     "explain": "Deuteronomy 6:4–5 and Leviticus 19:18.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "greatest-commandment/check/2",
@@ -11323,7 +11624,11 @@
       "Will"
      ],
      "answer": 0,
-     "explain": "Heart, soul, mind, and strength: love God with everything."
+     "explain": "Heart, soul, mind, and strength: love God with everything.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -11334,7 +11639,11 @@
      "distractors": [
       "holy",
       "ancient"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "greatest-commandment/cloze/2",
@@ -11343,7 +11652,11 @@
      "distractors": [
       "King",
       "near"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "greatest-commandment/cloze/3",
@@ -11352,7 +11665,11 @@
      "distractors": [
       "will",
       "life"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "greatest-commandment/cloze/4",
@@ -11361,7 +11678,11 @@
      "distractors": [
       "brother",
       "friend"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "greatest-commandment/cloze/5",
@@ -11370,7 +11691,11 @@
      "distractors": [
       "higher",
       "older"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -11384,30 +11709,46 @@
      "and with all your strength",
      "Love your neighbor as yourself",
      "No other commandment is greater than these"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "greatest-commandment/carry/1",
      "line": "Love the Lord your God with all your heart",
-     "question": "What could I do today with my whole heart, as an act of love for God?"
+     "question": "What could I do today with my whole heart, as an act of love for God?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "greatest-commandment/carry/2",
      "line": "Love your neighbor as yourself",
-     "question": "Who is my neighbor today, and how could I show it?"
+     "question": "Who is my neighbor today, and how could I show it?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "greatest-commandment/carry/3",
      "line": "with all your mind",
-     "question": "How could I love God with my thinking today?"
+     "question": "How could I love God with my thinking today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
   {
    "id": "least-of-these",
    "week": 41,
-   "draft": true,
+   "draft": false,
    "title": "The Least of These",
    "ref": "Matthew 25:35–40",
    "leadIn": null,
@@ -11480,7 +11821,11 @@
      "id": "least-of-these/note/1",
      "phrase": "For I was hungry and you gave Me something to eat",
      "text": "Six needs are named: hunger, thirst, being a stranger, having no clothes, sickness, and prison. Christian tradition has long built on this list, calling such acts “works of mercy.”",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "least-of-these/note/2",
@@ -11488,19 +11833,31 @@
      "text": "“Stranger” (xenos) is a foreigner or outsider. The law of Moses already commanded love for the foreigner: “love him as yourself” (Leviticus 19:34).",
      "sources": [
       "Leviticus 19:34"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "least-of-these/note/3",
      "phrase": "I was sick and you looked after Me, I was in prison and you visited Me",
      "text": "Visiting isn’t rescuing. Those praised here didn’t heal the sick or open the prisons; they showed up. Presence counts.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "least-of-these/note/4",
      "phrase": "Lord, when did we see You hungry",
      "text": "The righteous are surprised. They didn’t help in order to be rewarded, or because they recognized the King; they helped because people were in need.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "least-of-these/note/5",
@@ -11508,7 +11865,11 @@
      "text": "“Least” is elachistos, the smallest. Interpreters differ on who the “brothers” are. Many read them as anyone in need; others as Jesus’ followers, whom He calls “My brother and sister and mother” (Matthew 12:50). Either way, Christ is found in people the world counts least.",
      "sources": [
       "Matthew 12:50"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "least-of-these/note/6",
@@ -11517,7 +11878,11 @@
      "text": "The scene goes on to judgment, with “eternal fire” for those who did not help (Matthew 25:41). It is picture language, and traditions read it differently. Its aim is not to frighten but to show where Christ is found. It is also not a tool for judging others: even the righteous didn’t know what they had done.",
      "sources": [
       "Matthew 25:41"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -11530,7 +11895,11 @@
       "They had never met anyone in need"
      ],
      "answer": 0,
-     "explain": "They helped people in need without knowing they were serving Christ."
+     "explain": "They helped people in need without knowing they were serving Christ.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "least-of-these/check/2",
@@ -11541,7 +11910,11 @@
       "Among the rulers"
      ],
      "answer": 0,
-     "explain": "“Whatever you did for one of the least of these brothers of Mine, you did for Me.”"
+     "explain": "“Whatever you did for one of the least of these brothers of Mine, you did for Me.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -11552,7 +11925,11 @@
      "distractors": [
       "keep",
       "wear"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "least-of-these/cloze/2",
@@ -11561,7 +11938,11 @@
      "distractors": [
       "traveler",
       "widow"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "least-of-these/cloze/3",
@@ -11570,7 +11951,11 @@
      "distractors": [
       "covered",
       "warmed"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "least-of-these/cloze/4",
@@ -11579,7 +11964,11 @@
      "distractors": [
       "exile",
       "mourning"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "least-of-these/cloze/5",
@@ -11588,7 +11977,11 @@
      "distractors": [
       "poorest",
       "smallest"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -11602,30 +11995,46 @@
      "I was in prison and you visited Me",
      "Lord, when did we see You hungry",
      "whatever you did for one of the least of these brothers of Mine"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "least-of-these/carry/1",
      "line": "I was a stranger and you took Me in",
-     "question": "Who is new or alone around me, and how could I welcome them?"
+     "question": "Who is new or alone around me, and how could I welcome them?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "least-of-these/carry/2",
      "line": "I was sick and you looked after Me",
-     "question": "Who could I check on today?"
+     "question": "Who could I check on today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "least-of-these/carry/3",
      "line": "whatever you did for one of the least of these brothers of Mine, you did for Me",
-     "question": "Where might I meet Christ in someone today?"
+     "question": "Where might I meet Christ in someone today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
   {
    "id": "new-commandment",
    "week": 42,
-   "draft": true,
+   "draft": false,
    "title": "A New Commandment",
    "ref": "John 13:34–35",
    "leadIn": null,
@@ -11660,7 +12069,11 @@
      "text": "“New” is kainos. Loving your neighbor is an old command (Leviticus 19:18, week 40). What is new is the measure: “As I have loved you.”",
      "sources": [
       "Leviticus 19:18"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-commandment/note/2",
@@ -11668,7 +12081,11 @@
      "text": "Jesus says it three times in two verses. Later the same night He repeats it: “This is My commandment, that you love one another as I have loved you” (John 15:12).",
      "sources": [
       "John 15:12"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-commandment/note/3",
@@ -11677,7 +12094,11 @@
      "sources": [
       "John 13:14–15",
       "John 15:13"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-commandment/note/4",
@@ -11685,13 +12106,21 @@
      "text": "The command begins with what has been received. A later letter puts it simply: “We love because He first loved us” (1 John 4:19).",
      "sources": [
       "1 John 4:19"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-commandment/note/5",
      "phrase": "By this everyone will know that you are My disciples",
      "text": "The sign of a disciple, Jesus says, is something everyone can see: how His followers treat one another.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-commandment/note/6",
@@ -11701,7 +12130,11 @@
      "sources": [
       "John 3:16",
       "John 13:33"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -11714,7 +12147,11 @@
       "It replaces the Ten Commandments"
      ],
      "answer": 0,
-     "explain": "Love of neighbor is old; the measure, “as I have loved you,” is new."
+     "explain": "Love of neighbor is old; the measure, “as I have loved you,” is new.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-commandment/check/2",
@@ -11725,7 +12162,11 @@
       "By what they wear"
      ],
      "answer": 0,
-     "explain": "“By this everyone will know that you are My disciples, if you love one another.”"
+     "explain": "“By this everyone will know that you are My disciples, if you love one another.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -11736,7 +12177,11 @@
      "distractors": [
       "great",
       "first"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-commandment/cloze/2",
@@ -11745,7 +12190,11 @@
      "distractors": [
       "taught",
       "served"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-commandment/cloze/3",
@@ -11754,7 +12203,11 @@
      "distractors": [
       "see",
       "say"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-commandment/cloze/4",
@@ -11763,7 +12216,11 @@
      "distractors": [
       "friends",
       "servants"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-commandment/cloze/5",
@@ -11772,7 +12229,11 @@
      "distractors": [
       "serve",
       "help"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -11785,30 +12246,46 @@
      "By this everyone will know",
      "that you are My disciples",
      "if you love one another"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "new-commandment/carry/1",
      "line": "As I have loved you, so you also must love one another",
-     "question": "How have I been loved, and how could I pass it on today?"
+     "question": "How have I been loved, and how could I pass it on today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-commandment/carry/2",
      "line": "By this everyone will know that you are My disciples",
-     "question": "What would someone learn about my faith from how I treat people today?"
+     "question": "What would someone learn about my faith from how I treat people today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-commandment/carry/3",
      "line": "Love one another",
-     "question": "Who is hard for me to love, and what is one kind thing I could do?"
+     "question": "Who is hard for me to love, and what is one kind thing I could do?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
   {
    "id": "vine-and-branches",
    "week": 43,
-   "draft": true,
+   "draft": false,
    "title": "The Vine and the Branches",
    "ref": "John 15:4–5",
    "leadIn": null,
@@ -11841,13 +12318,21 @@
      "id": "vine-and-branches/note/1",
      "phrase": "Remain in Me",
      "text": "“Remain” is menō, to stay. Older translations say “abide.” It is one of John’s favorite words, and it comes again and again in this chapter.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "vine-and-branches/note/2",
      "phrase": "and I will remain in you",
      "text": "The staying goes both ways. Jesus doesn’t only ask the disciples to stay close; He promises to stay close to them.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "vine-and-branches/note/3",
@@ -11856,13 +12341,21 @@
      "sources": [
       "Psalm 80:8",
       "Isaiah 5:7"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "vine-and-branches/note/4",
      "phrase": "I am the vine and you are the branches.",
      "text": "The branches are many, and they all draw life from the same vine. Faith here is not a solo project; it is shared life.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "vine-and-branches/note/5",
@@ -11871,7 +12364,11 @@
      "sources": [
       "John 15:12",
       "Galatians 5:22"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "vine-and-branches/note/6",
@@ -11880,7 +12377,11 @@
      "text": "This describes the disciples’ life with Jesus; it is not a claim that people outside the church can do no good. The next verse pictures cut-off branches gathered and burned (John 15:6), an image from ordinary vineyard work that traditions read in different ways. The heart of the passage is an invitation to stay close, not a threat.",
      "sources": [
       "John 15:6"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -11893,7 +12394,11 @@
       "To stay behind after others leave"
      ],
      "answer": 0,
-     "explain": "Menō means to stay; older translations say “abide.”"
+     "explain": "Menō means to stay; older translations say “abide.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "vine-and-branches/check/2",
@@ -11904,7 +12409,11 @@
       "The temple priests"
      ],
      "answer": 0,
-     "explain": "Psalm 80 and Isaiah 5 both picture Israel as God’s vine."
+     "explain": "Psalm 80 and Isaiah 5 both picture Israel as God’s vine.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -11915,7 +12424,11 @@
      "distractors": [
       "Rest",
       "Trust"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "vine-and-branches/cloze/2",
@@ -11924,7 +12437,11 @@
      "distractors": [
       "leaves",
       "weight"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "vine-and-branches/cloze/3",
@@ -11933,7 +12450,11 @@
      "distractors": [
       "tree",
       "ground"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "vine-and-branches/cloze/4",
@@ -11942,7 +12463,11 @@
      "distractors": [
       "leaves",
       "roots"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "vine-and-branches/cloze/5",
@@ -11951,7 +12476,11 @@
      "distractors": [
       "little",
       "wrong"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -11965,30 +12494,46 @@
      "I am the vine and you are the branches",
      "The one who remains in Me, and I in him, will bear much fruit",
      "For apart from Me you can do nothing"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "vine-and-branches/carry/1",
      "line": "Remain in Me, and I will remain in you.",
-     "question": "How could I stay close to God in the middle of today?"
+     "question": "How could I stay close to God in the middle of today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "vine-and-branches/carry/2",
      "line": "I am the vine and you are the branches.",
-     "question": "Who am I connected to, and how do we help each other grow?"
+     "question": "Who am I connected to, and how do we help each other grow?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "vine-and-branches/carry/3",
      "line": "will bear much fruit",
-     "question": "What good could grow from my day today?"
+     "question": "What good could grow from my day today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
   {
    "id": "resurrection-and-life",
    "week": 44,
-   "draft": true,
+   "draft": false,
    "title": "The Resurrection and the Life",
    "ref": "John 11:25–26",
    "leadIn": null,
@@ -12023,7 +12568,11 @@
      "text": "Jesus says these words to a grieving friend, not to a crowd. Martha has just said she believes her brother “will rise again in the resurrection at the last day” (John 11:24).",
      "sources": [
       "John 11:24"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "resurrection-and-life/note/2",
@@ -12031,13 +12580,21 @@
      "text": "This is one of the “I am” sayings in John, along with “I am the vine” (John 15:5, week 43). Martha speaks of resurrection as a future event; Jesus speaks of it as a person, present with her now.",
      "sources": [
       "John 15:5"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "resurrection-and-life/note/3",
      "phrase": "Whoever believes in Me will live, even though he dies.",
      "text": "Jesus doesn’t deny that death is real. He promises that life with God goes on through it.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "resurrection-and-life/note/4",
@@ -12045,7 +12602,11 @@
      "text": "In John, eternal life begins now (John 17:3), so “never die” can mean a life with God that death cannot end. Readers hear both a present hope and a future one in these words.",
      "sources": [
       "John 17:3"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "resurrection-and-life/note/5",
@@ -12053,7 +12614,11 @@
      "text": "Jesus asks Martha directly. She answers with one of the clearest confessions in John: “I believe that You are the Christ, the Son of God” (John 11:27).",
      "sources": [
       "John 11:27"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "resurrection-and-life/note/6",
@@ -12062,7 +12627,11 @@
      "text": "These words are often read at funerals. They don’t ask grieving people to hide their sorrow: soon after, at Lazarus’s tomb, “Jesus wept” (John 11:35). Hope and grief belong together. “He” here means anyone, woman or man.",
      "sources": [
       "John 11:35"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -12075,7 +12644,11 @@
       "His disciples at supper"
      ],
      "answer": 0,
-     "explain": "He speaks to a grieving friend."
+     "explain": "He speaks to a grieving friend.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "resurrection-and-life/check/2",
@@ -12086,7 +12659,11 @@
       "He leaves the town"
      ],
      "answer": 0,
-     "explain": "“Jesus wept” (John 11:35): hope and grief belong together."
+     "explain": "“Jesus wept” (John 11:35): hope and grief belong together.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -12097,7 +12674,11 @@
      "distractors": [
       "light",
       "way"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "resurrection-and-life/cloze/2",
@@ -12106,7 +12687,11 @@
      "distractors": [
       "trusts",
       "remains"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "resurrection-and-life/cloze/3",
@@ -12115,7 +12700,11 @@
      "distractors": [
       "falls",
       "sleeps"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "resurrection-and-life/cloze/4",
@@ -12124,7 +12713,11 @@
      "distractors": [
       "fall",
       "fear"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "resurrection-and-life/cloze/5",
@@ -12133,7 +12726,11 @@
      "distractors": [
       "know",
       "see"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -12146,30 +12743,46 @@
      "And everyone who lives and believes in Me",
      "will never die",
      "Do you believe this?"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "resurrection-and-life/carry/1",
      "line": "I am the resurrection and the life.",
-     "question": "Where do I need new life or hope today?"
+     "question": "Where do I need new life or hope today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "resurrection-and-life/carry/2",
      "line": "Do you believe this?",
-     "question": "What is my honest answer today?"
+     "question": "What is my honest answer today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "resurrection-and-life/carry/3",
      "line": "Whoever believes in Me will live, even though he dies.",
-     "question": "Whom do I miss, and how can I hold hope and grief together today?"
+     "question": "Whom do I miss, and how can I hold hope and grief together today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
   {
    "id": "pentecost",
    "week": 45,
-   "draft": true,
+   "draft": false,
    "title": "Pentecost",
    "ref": "Acts 2:1–4",
    "leadIn": null,
@@ -12227,7 +12840,11 @@
      "sources": [
       "Leviticus 23:15–16",
       "Acts 2:5"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "pentecost/note/2",
@@ -12235,7 +12852,11 @@
      "text": "Just before this, the group praying together included women as well as men (Acts 1:14). The Spirit comes to a community gathered and waiting, not to one hero alone.",
      "sources": [
       "Acts 1:14"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "pentecost/note/3",
@@ -12243,7 +12864,11 @@
      "text": "In Greek, the words for wind, breath, and spirit are closely related: “wind” here is pnoē, and “Spirit” in verse 4 is pneuma. Jesus made the same link: “The wind blows where it wishes… So it is with everyone born of the Spirit” (John 3:8).",
      "sources": [
       "John 3:8"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "pentecost/note/4",
@@ -12251,7 +12876,11 @@
      "text": "Fire often marks God’s presence, as at Mount Sinai, when “the LORD had descended on it in fire” (Exodus 19:18). Notice the word “like”: Luke reaches for comparisons to describe something beyond words.",
      "sources": [
       "Exodus 19:18"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "pentecost/note/5",
@@ -12259,7 +12888,11 @@
      "text": "Not only on the leaders: on each one. Peter soon explains with the prophet Joel: “I will pour out My Spirit on all people. Your sons and daughters will prophesy” (Acts 2:17).",
      "sources": [
       "Acts 2:17"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "pentecost/note/6",
@@ -12269,7 +12902,11 @@
      "sources": [
       "Acts 2:6",
       "Genesis 11:9"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -12282,7 +12919,11 @@
       "Spirit"
      ],
      "answer": 0,
-     "explain": "The Feast of Weeks came fifty days after the count began (Leviticus 23:16)."
+     "explain": "The Feast of Weeks came fifty days after the count began (Leviticus 23:16).",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "pentecost/check/2",
@@ -12293,7 +12934,11 @@
       "A dove and a voice from heaven"
      ],
      "answer": 0,
-     "explain": "A sound “like a mighty rushing wind” and “tongues like flames of fire.”"
+     "explain": "A sound “like a mighty rushing wind” and “tongues like flames of fire.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -12304,7 +12949,11 @@
      "distractors": [
       "Passover",
       "Sabbath"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "pentecost/cloze/2",
@@ -12313,7 +12962,11 @@
      "distractors": [
       "room",
       "voice"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "pentecost/cloze/3",
@@ -12322,7 +12975,11 @@
      "distractors": [
       "storm",
       "river"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "pentecost/cloze/4",
@@ -12331,7 +12988,11 @@
      "distractors": [
       "light",
       "gold"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "pentecost/cloze/5",
@@ -12340,7 +13001,11 @@
      "distractors": [
       "words",
       "voices"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -12354,30 +13019,46 @@
      "that separated and came to rest on each of them",
      "And they were all filled with the Holy Spirit",
      "and began to speak in other tongues"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "pentecost/carry/1",
      "line": "they were all together in one place",
-     "question": "Whom could I gather with, or reach out to, today?"
+     "question": "Whom could I gather with, or reach out to, today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "pentecost/carry/2",
      "line": "came to rest on each of them",
-     "question": "What gift has God given me to share today?"
+     "question": "What gift has God given me to share today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "pentecost/carry/3",
      "line": "as the Spirit enabled them",
-     "question": "Where do I need God’s help to do what I can’t do alone?"
+     "question": "Where do I need God’s help to do what I can’t do alone?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
   {
    "id": "be-transformed",
    "week": 46,
-   "draft": true,
+   "draft": false,
    "title": "Be Transformed",
    "ref": "Romans 12:1–2",
    "leadIn": null,
@@ -12414,25 +13095,41 @@
      "text": "“Therefore” points back to everything before. The call to live differently rests on mercy already given, not on earning it. “Brothers” (adelphoi) was used for mixed groups of men and women, and the church in Rome included women such as Phoebe and Prisca (Romans 16:1–3).",
      "sources": [
       "Romans 16:1–3"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "be-transformed/note/2",
      "phrase": "holy and pleasing to God",
      "text": "Paul borrows the language of temple offerings and applies it to ordinary life. Worship is not only what happens in a sanctuary; it is work, meals, rest, and care for others, offered to God.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "be-transformed/note/3",
      "phrase": "which is your spiritual service of worship",
      "text": "“Spiritual” is logikos, which can also mean reasonable or fitting; the BSB footnote gives “your reasonable service,” the older wording. “Worship” (latreia) was the word for service in the temple. Both senses are in play: worship that engages the whole person, mind included.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "be-transformed/note/4",
      "phrase": "Do not be conformed to this world",
      "text": "“Conformed” means to take on the shape or pattern of something. “World” here is aiōn, “this age”: not the created world, which God loves, but the habits and pressures of the present time.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "be-transformed/note/5",
@@ -12440,14 +13137,22 @@
      "text": "“Transformed” is metamorphoō, the root of “metamorphosis.” The same verb describes Jesus being “transfigured” (Matthew 17:2). In Greek it is an ongoing command: keep being transformed. Change works from the inside out, and it takes time.",
      "sources": [
       "Matthew 17:2"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "be-transformed/note/6",
      "phrase": "to offer your bodies as living sacrifices",
      "kind": "care",
      "text": "This verse has sometimes been used to push people to give until they break, or to treat their bodies with contempt. Paul says the opposite: the body is part of worship, and a living sacrifice stays alive. Offering yourself to God includes rest and care. “Test and approve” in verse 2 also invites thoughtful discernment, not blind conformity to any group.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -12460,7 +13165,11 @@
       "The temple sacrifices"
      ],
      "answer": 0,
-     "explain": "The call to live differently rests on mercy already given."
+     "explain": "The call to live differently rests on mercy already given.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "be-transformed/check/2",
@@ -12471,7 +13180,11 @@
       "Translation"
      ],
      "answer": 0,
-     "explain": "Metamorphoō: a change from the inside out."
+     "explain": "Metamorphoō: a change from the inside out.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -12482,7 +13195,11 @@
      "distractors": [
       "offerings",
       "temples"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "be-transformed/cloze/2",
@@ -12491,7 +13208,11 @@
      "distractors": [
       "faithful",
       "given"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "be-transformed/cloze/3",
@@ -12500,7 +13221,11 @@
      "distractors": [
       "chained",
       "bound"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "be-transformed/cloze/4",
@@ -12509,7 +13234,11 @@
      "distractors": [
       "heart",
       "spirit"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "be-transformed/cloze/5",
@@ -12518,7 +13247,11 @@
      "distractors": [
       "holy",
       "gracious"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -12532,30 +13265,46 @@
      "but be transformed by the renewing of your mind",
      "Then you will be able to test and approve",
      "what is the good, pleasing, and perfect will of God"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "be-transformed/carry/1",
      "line": "be transformed by the renewing of your mind",
-     "question": "What thought could I let God renew today?"
+     "question": "What thought could I let God renew today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "be-transformed/carry/2",
      "line": "Do not be conformed to this world",
-     "question": "Where am I just going along with the crowd?"
+     "question": "Where am I just going along with the crowd?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "be-transformed/carry/3",
      "line": "offer your bodies as living sacrifices",
-     "question": "How could my ordinary work today be an offering?"
+     "question": "How could my ordinary work today be an offering?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
   {
    "id": "new-creation",
    "week": 47,
-   "draft": true,
+   "draft": false,
    "title": "A New Creation",
    "ref": "2 Corinthians 5:17–18",
    "leadIn": null,
@@ -12590,13 +13339,21 @@
      "id": "new-creation/note/1",
      "phrase": "Therefore if anyone is in Christ",
      "text": "“In Christ” is one of Paul’s favorite phrases: life lived within Christ and shared with others. “Anyone” opens the door wide.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-creation/note/2",
      "phrase": "he is a new creation",
      "text": "The Greek has no “he is”; it says, in effect, “if anyone is in Christ: new creation!” It can describe the person (the BSB footnote gives “a new creature”) or something larger: where anyone is in Christ, God’s new creation has begun. “New” is kainos, the word in “new commandment” (John 13:34, week 42).",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-creation/note/3",
@@ -12604,19 +13361,31 @@
      "text": "Paul echoes Isaiah: “Do not call to mind the former things… Behold, I am about to do something new” (Isaiah 43:18–19), from the same chapter as week 32.",
      "sources": [
       "Isaiah 43:18–19"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-creation/note/4",
      "phrase": "All this is from God",
      "text": "The change is God’s work, not a self-improvement project. It is received before it is lived.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-creation/note/5",
      "phrase": "who reconciled us to Himself through Christ",
      "text": "“Reconcile” (katallassō) means to restore a broken relationship, to turn estranged people back into friends. Here God makes the first move.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-creation/note/6",
@@ -12626,7 +13395,11 @@
      "sources": [
       "2 Corinthians 5:19",
       "2 Corinthians 5:16"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -12639,7 +13412,11 @@
       "To forget the past"
      ],
      "answer": 0,
-     "explain": "Katallassō: to turn estranged people back into friends."
+     "explain": "Katallassō: to turn estranged people back into friends.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-creation/check/2",
@@ -12650,7 +13427,11 @@
       "The church’s leaders"
      ],
      "answer": 0,
-     "explain": "“All this is from God, who reconciled us to Himself.”"
+     "explain": "“All this is from God, who reconciled us to Himself.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -12661,7 +13442,11 @@
      "distractors": [
       "person",
       "beginning"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-creation/cloze/2",
@@ -12670,7 +13455,11 @@
      "distractors": [
       "past",
       "world"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-creation/cloze/3",
@@ -12679,7 +13468,11 @@
      "distractors": [
       "day",
       "light"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-creation/cloze/4",
@@ -12688,7 +13481,11 @@
      "distractors": [
       "called",
       "drew"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-creation/cloze/5",
@@ -12697,7 +13494,11 @@
      "distractors": [
       "peace",
       "mercy"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -12710,30 +13511,46 @@
      "All this is from God",
      "who reconciled us to Himself through Christ",
      "and gave us the ministry of reconciliation"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "new-creation/carry/1",
      "line": "if anyone is in Christ, he is a new creation",
-     "question": "Where could I let God start something new in me today?"
+     "question": "Where could I let God start something new in me today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-creation/carry/2",
      "line": "The old has passed away.",
-     "question": "What old regret or grudge could I set down today?"
+     "question": "What old regret or grudge could I set down today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-creation/carry/3",
      "line": "gave us the ministry of reconciliation",
-     "question": "Where could I take one step toward peace with someone?"
+     "question": "Where could I take one step toward peace with someone?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
   {
    "id": "mind-of-christ",
    "week": 48,
-   "draft": true,
+   "draft": false,
    "title": "The Mind of Christ",
    "ref": "Philippians 2:5–11",
    "leadIn": null,
@@ -12858,13 +13675,21 @@
      "id": "mind-of-christ/note/1",
      "phrase": "Let this mind be in you which was also in Christ Jesus",
      "text": "“Mind” here is a way of thinking, an attitude. Many scholars think the lines that follow are an early Christian hymn that Paul quotes or wrote himself; they fall into balanced pairs, and the BSB sets them as poetry.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "mind-of-christ/note/2",
      "phrase": "Who, existing in the form of God",
      "text": "“Form” is morphē. The same word returns in “the form of a servant,” and the two lines mirror each other: from the form of God to the form of a servant.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "mind-of-christ/note/3",
@@ -12872,19 +13697,31 @@
      "text": "The Greek word is rare, and its sense is debated: something to grasp at, or something to use for one’s own advantage (the BSB footnote gives “something to be exploited”). Some readers contrast Christ with Adam and Eve, who were tempted to “be like God” (Genesis 3:5).",
      "sources": [
       "Genesis 3:5"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "mind-of-christ/note/4",
      "phrase": "but emptied Himself",
      "text": "“Emptied” is kenoō. Christians have long discussed what Christ emptied Himself of; the next line answers in part: “taking the form of a servant.” Status and privilege are set aside for the sake of others.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "mind-of-christ/note/5",
      "phrase": "even death on a cross",
      "text": "Crucifixion was a Roman punishment meant to shame, used for slaves and rebels. This is the hymn’s lowest point, and then it turns: “Therefore God exalted Him.”",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "mind-of-christ/note/6",
@@ -12893,7 +13730,11 @@
      "text": "These lines echo Isaiah, where God says, “Every knee will bow before Me” (Isaiah 45:23). The hymn celebrates humility honored by God; it has sometimes been used to justify forcing faith on others, which turns it upside down. Christians also differ on what this final scene means for all people, from a day of judgment to a hope that all will at last be reconciled to God.",
      "sources": [
       "Isaiah 45:23"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -12906,7 +13747,11 @@
       "Distance: He stayed apart from people"
      ],
      "answer": 0,
-     "explain": "The hymn moves from the form of God to the form of a servant."
+     "explain": "The hymn moves from the form of God to the form of a servant.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "mind-of-christ/check/2",
@@ -12917,7 +13762,11 @@
       "Amos"
      ],
      "answer": 0,
-     "explain": "“Every knee will bow before Me” (Isaiah 45:23)."
+     "explain": "“Every knee will bow before Me” (Isaiah 45:23).",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -12928,7 +13777,11 @@
      "distractors": [
       "heart",
       "love"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "mind-of-christ/cloze/2",
@@ -12937,7 +13790,11 @@
      "distractors": [
       "gave",
       "offered"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "mind-of-christ/cloze/3",
@@ -12946,7 +13803,11 @@
      "distractors": [
       "stranger",
       "shepherd"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "mind-of-christ/cloze/4",
@@ -12955,7 +13816,11 @@
      "distractors": [
       "God",
       "love"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "mind-of-christ/cloze/5",
@@ -12964,7 +13829,11 @@
      "distractors": [
       "King",
       "risen"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -12978,30 +13847,46 @@
      "Therefore God exalted Him to the highest place",
      "that at the name of Jesus every knee should bow",
      "and every tongue confess that Jesus Christ is Lord"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "mind-of-christ/carry/1",
      "line": "Let this mind be in you which was also in Christ Jesus",
-     "question": "What would humility look like in one conversation today?"
+     "question": "What would humility look like in one conversation today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "mind-of-christ/carry/2",
      "line": "taking the form of a servant",
-     "question": "How could I serve someone today without being asked?"
+     "question": "How could I serve someone today without being asked?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "mind-of-christ/carry/3",
      "line": "He humbled Himself",
-     "question": "Where could I let go of needing to be first?"
+     "question": "Where could I let go of needing to be first?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
   {
    "id": "rejoice-in-the-lord",
    "week": 49,
-   "draft": true,
+   "draft": false,
    "title": "Rejoice in the Lord",
    "ref": "Philippians 4:4–7",
    "leadIn": null,
@@ -13056,13 +13941,21 @@
      "text": "Paul writes this from prison. The joy he means is not a feeling on demand but a confidence rooted “in the Lord,” which circumstances cannot take away. A few lines later he says, “I have learned to be content regardless of my circumstances” (Philippians 4:11).",
      "sources": [
       "Philippians 4:11"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "rejoice-in-the-lord/note/2",
      "phrase": "Let your gentleness be apparent to all.",
      "text": "“Gentleness” (epieikēs) suggests being reasonable and not insisting on your own way. “To all” means everyone, not only fellow believers.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "rejoice-in-the-lord/note/3",
@@ -13070,7 +13963,11 @@
      "text": "This can mean near in time, coming soon, or near in place, close at hand. Both may be meant. The psalm says, “The LORD is near to all who call on Him” (Psalm 145:18).",
      "sources": [
       "Psalm 145:18"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "rejoice-in-the-lord/note/4",
@@ -13078,20 +13975,32 @@
      "text": "“Be anxious” is merimnaō, to worry, the word Jesus uses in “do not worry about your life” (Matthew 6:25). Paul’s answer to worry is not willpower but prayer.",
      "sources": [
       "Matthew 6:25"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "rejoice-in-the-lord/note/5",
      "phrase": "with thanksgiving, present your requests to God",
      "text": "Thanks comes along with the requests, not only after the answers. Nothing is too small to bring: “in everything.”",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "rejoice-in-the-lord/note/6",
      "phrase": "the peace of God, which surpasses all understanding, will guard your hearts",
      "kind": "care",
      "text": "These verses are a comfort, not a diagnosis. Anxiety disorders and depression are real health conditions, not signs of weak faith, and prayer belongs together with good medical and counseling care. The promise is that God’s peace will “guard” (phroureō), like a sentry keeping watch, not that every hard feeling will vanish.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -13104,7 +14013,11 @@
       "At home in Jerusalem"
      ],
      "answer": 0,
-     "explain": "He was “in chains for Christ” (Philippians 1:13)."
+     "explain": "He was “in chains for Christ” (Philippians 1:13).",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "rejoice-in-the-lord/check/2",
@@ -13115,7 +14028,11 @@
       "Keeping busy"
      ],
      "answer": 0,
-     "explain": "“In everything, by prayer and petition, with thanksgiving, present your requests to God.”"
+     "explain": "“In everything, by prayer and petition, with thanksgiving, present your requests to God.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -13126,7 +14043,11 @@
      "distractors": [
       "daily",
       "together"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "rejoice-in-the-lord/cloze/2",
@@ -13135,7 +14056,11 @@
      "distractors": [
       "kindness",
       "goodness"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "rejoice-in-the-lord/cloze/3",
@@ -13144,7 +14069,11 @@
      "distractors": [
       "good",
       "here"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "rejoice-in-the-lord/cloze/4",
@@ -13153,7 +14082,11 @@
      "distractors": [
       "afraid",
       "sorry"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "rejoice-in-the-lord/cloze/5",
@@ -13162,7 +14095,11 @@
      "distractors": [
       "knowledge",
       "wisdom"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -13176,30 +14113,46 @@
      "present your requests to God",
      "And the peace of God, which surpasses all understanding",
      "will guard your hearts and your minds in Christ Jesus"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "rejoice-in-the-lord/carry/1",
      "line": "Rejoice in the Lord always.",
-     "question": "What is one gift I could thank God for today, even in a hard moment?"
+     "question": "What is one gift I could thank God for today, even in a hard moment?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "rejoice-in-the-lord/carry/2",
      "line": "The Lord is near.",
-     "question": "Where do I need to remember that God is close today?"
+     "question": "Where do I need to remember that God is close today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "rejoice-in-the-lord/carry/3",
      "line": "by prayer and petition, with thanksgiving, present your requests to God",
-     "question": "What worry could I turn into a prayer right now?"
+     "question": "What worry could I turn into a prayer right now?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
   {
    "id": "clothe-yourselves",
    "week": 50,
-   "draft": true,
+   "draft": false,
    "title": "Clothe Yourselves with Love",
    "ref": "Colossians 3:12–14",
    "leadIn": null,
@@ -13242,7 +14195,11 @@
      "id": "clothe-yourselves/note/1",
      "phrase": "Therefore, as the elect of God, holy and beloved",
      "text": "The call begins with who you already are: chosen, holy, and loved. The way of life that follows grows out of being loved, not the other way around.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "clothe-yourselves/note/2",
@@ -13251,7 +14208,11 @@
      "sources": [
       "Colossians 3:10",
       "Galatians 3:27"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "clothe-yourselves/note/3",
@@ -13260,7 +14221,11 @@
      "sources": [
       "Galatians 5:22–23",
       "Philippians 2:3"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "clothe-yourselves/note/4",
@@ -13268,20 +14233,32 @@
      "text": "Bearing with each other means making room for differences and annoyances, in a church of very different people (Colossians 3:11). When Peter asked how often to forgive, Jesus answered, “not just seven times, but seventy-seven times!” (Matthew 18:22).",
      "sources": [
       "Matthew 18:21–22"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "clothe-yourselves/note/5",
      "phrase": "put on love, which is the bond of perfect unity",
      "text": "“Bond” (sundesmos) is something that ties things together. Love is the last garment, the one that holds all the others in place.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "clothe-yourselves/note/6",
      "phrase": "Forgive as the Lord forgave you.",
      "kind": "care",
      "text": "Forgiveness is not the same as excusing harm, keeping silent about abuse, or staying in danger. It can take time, and it can go together with boundaries and with seeking justice. The measure, “as the Lord forgave you,” begins with what we have received.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -13294,7 +14271,11 @@
       "Humility"
      ],
      "answer": 0,
-     "explain": "“Over all these virtues put on love.”"
+     "explain": "“Over all these virtues put on love.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "clothe-yourselves/check/2",
@@ -13305,7 +14286,11 @@
       "Building a house"
      ],
      "answer": 0,
-     "explain": "“Clothe yourselves… put on love.”"
+     "explain": "“Clothe yourselves… put on love.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -13316,7 +14301,11 @@
      "distractors": [
       "mercy",
       "courage"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "clothe-yourselves/cloze/2",
@@ -13325,7 +14314,11 @@
      "distractors": [
       "honesty",
       "wisdom"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "clothe-yourselves/cloze/3",
@@ -13334,7 +14327,11 @@
      "distractors": [
       "settle",
       "forget"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "clothe-yourselves/cloze/4",
@@ -13343,7 +14340,11 @@
      "distractors": [
       "loved",
       "taught"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "clothe-yourselves/cloze/5",
@@ -13352,7 +14353,11 @@
      "distractors": [
       "peace",
       "faith"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -13366,30 +14371,46 @@
      "Forgive as the Lord forgave you",
      "And over all these virtues put on love",
      "which is the bond of perfect unity"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "clothe-yourselves/carry/1",
      "line": "clothe yourselves with hearts of compassion",
-     "question": "What could I put on today, along with my clothes?"
+     "question": "What could I put on today, along with my clothes?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "clothe-yourselves/carry/2",
      "line": "Bear with one another",
-     "question": "With whom could I be more patient today?"
+     "question": "With whom could I be more patient today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "clothe-yourselves/carry/3",
      "line": "over all these virtues put on love",
-     "question": "How could love hold my day together?"
+     "question": "How could love hold my day together?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
   {
    "id": "let-us-love",
    "week": 51,
-   "draft": true,
+   "draft": false,
    "title": "Let Us Love One Another",
    "ref": "1 John 4:7–12",
    "leadIn": null,
@@ -13468,13 +14489,21 @@
      "text": "“Beloved” (agapētoi) comes from the same root as “love” (agapē): the writer addresses people already loved before asking them to love. The words echo Jesus’ new commandment (John 13:34, week 42).",
      "sources": [
       "John 13:34"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-us-love/note/2",
      "phrase": "because love comes from God",
      "text": "Love starts with God, not with us. “Everyone who loves… knows God”: here, knowing God shows up in how we love more than in what we can explain.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-us-love/note/3",
@@ -13482,7 +14511,11 @@
      "text": "One of the shortest descriptions of God in the Bible, and the letter says it again in verse 16. It does not say that love is God; it says that love is who God is.",
      "sources": [
       "1 John 4:16"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-us-love/note/4",
@@ -13490,7 +14523,11 @@
      "text": "These words echo John 3:16 (week 38), with the same word, monogenēs; the BSB footnote again gives “only begotten or unique.”",
      "sources": [
       "John 3:16"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-us-love/note/5",
@@ -13498,14 +14535,22 @@
      "text": "John’s Gospel says the same (John 1:18). The letter adds something striking: the unseen God “remains in us” when we love one another, using the word “remain” from the vine and the branches (week 43).",
      "sources": [
       "John 1:18"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-us-love/note/6",
      "phrase": "the atoning sacrifice for our sins",
      "kind": "care",
      "text": "The BSB footnote gives “Or as a propitiation.” Christians understand atonement in several ways: some emphasize Christ bearing the penalty for sin, and others God’s love overcoming sin and death, or Christ’s self-giving example. The verse itself puts the weight on love: “not that we loved God, but that He loved us.”",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -13518,7 +14563,11 @@
       "Keeping every rule"
      ],
      "answer": 0,
-     "explain": "Love begins with God’s love for us."
+     "explain": "Love begins with God’s love for us.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-us-love/check/2",
@@ -13529,7 +14578,11 @@
       "When we keep apart from others"
      ],
      "answer": 0,
-     "explain": "“If we love one another, God remains in us.”"
+     "explain": "“If we love one another, God remains in us.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -13540,7 +14593,11 @@
      "distractors": [
       "loved",
       "chosen"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-us-love/cloze/2",
@@ -13549,7 +14606,11 @@
      "distractors": [
       "near",
       "good"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-us-love/cloze/3",
@@ -13558,7 +14619,11 @@
      "distractors": [
       "walk",
       "rise"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-us-love/cloze/4",
@@ -13567,7 +14632,11 @@
      "distractors": [
       "known",
       "heard"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-us-love/cloze/5",
@@ -13576,7 +14645,11 @@
      "distractors": [
       "shown",
       "found"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -13590,30 +14663,46 @@
      "not that we loved God, but that He loved us",
      "Beloved, if God so loved us, we also ought to love one another",
      "No one has ever seen God"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "let-us-love/carry/1",
      "line": "Beloved, let us love one another",
-     "question": "Whom could I love today, starting from being loved?"
+     "question": "Whom could I love today, starting from being loved?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-us-love/carry/2",
      "line": "God is love.",
-     "question": "How would my day change if I trusted this fully?"
+     "question": "How would my day change if I trusted this fully?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-us-love/carry/3",
      "line": "if we love one another, God remains in us",
-     "question": "Where could someone see God through my love today?"
+     "question": "Where could someone see God through my love today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
   {
    "id": "all-things-new",
    "week": 52,
-   "draft": true,
+   "draft": false,
    "title": "All Things New",
    "ref": "Revelation 21:1–5",
    "leadIn": null,
@@ -13712,7 +14801,11 @@
      "text": "John echoes Isaiah: “I will create new heavens and a new earth” (Isaiah 65:17). “New” is kainos, the word in “new creation” (week 47). The hope is not escape from the earth but a new earth.",
      "sources": [
       "Isaiah 65:17"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "all-things-new/note/2",
@@ -13721,13 +14814,21 @@
      "sources": [
       "Genesis 1:2",
       "Revelation 13:1"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "all-things-new/note/3",
      "phrase": "the new Jerusalem, coming down out of heaven from God",
      "text": "The city comes down. The picture is not people rising up and away, but God’s home coming to earth.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "all-things-new/note/4",
@@ -13736,7 +14837,11 @@
      "sources": [
       "John 1:14",
       "Leviticus 26:11–12"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "all-things-new/note/5",
@@ -13744,14 +14849,22 @@
      "text": "This quotes Isaiah 25:8 (BSB footnote). God doesn’t pretend the tears never happened; God wipes them away, personally.",
      "sources": [
       "Isaiah 25:8"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "all-things-new/note/6",
      "phrase": "Behold, I make all things new.",
      "kind": "care",
      "text": "Revelation has often been read as a timetable for the end of the world, and its images have been used to frighten. Many readers across traditions read it instead as picture language of hope for people who were suffering. God makes “all things new,” not all new things: the world is renewed, not thrown away. That gives a reason to care for the earth and its people now.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -13764,7 +14877,11 @@
       "Across the sea"
      ],
      "answer": 0,
-     "explain": "God’s home comes to earth."
+     "explain": "God’s home comes to earth.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "all-things-new/check/2",
@@ -13775,7 +14892,11 @@
       "Hosea"
      ],
      "answer": 0,
-     "explain": "“I will create new heavens and a new earth” (Isaiah 65:17)."
+     "explain": "“I will create new heavens and a new earth” (Isaiah 65:17).",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -13786,7 +14907,11 @@
      "distractors": [
       "world",
       "city"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "all-things-new/cloze/2",
@@ -13795,7 +14920,11 @@
      "distractors": [
       "Eden",
       "Zion"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "all-things-new/cloze/3",
@@ -13804,7 +14933,11 @@
      "distractors": [
       "resting",
       "meeting"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "all-things-new/cloze/4",
@@ -13813,7 +14946,11 @@
      "distractors": [
       "fear",
       "sorrow"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "all-things-new/cloze/5",
@@ -13822,7 +14959,11 @@
      "distractors": [
       "right",
       "well"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -13836,23 +14977,39 @@
      "He will wipe away every tear from their eyes",
      "and there will be no more death",
      "Behold, I make all things new"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "all-things-new/carry/1",
      "line": "Behold, I make all things new.",
-     "question": "What in my life or my neighborhood needs a new beginning?"
+     "question": "What in my life or my neighborhood needs a new beginning?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "all-things-new/carry/2",
      "line": "He will wipe away every tear from their eyes",
-     "question": "Whose tears could I help wipe away today?"
+     "question": "Whose tears could I help wipe away today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "all-things-new/carry/3",
      "line": "the dwelling place of God is with man",
-     "question": "Where could I notice God close by today?"
+     "question": "Where could I notice God close by today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   }
