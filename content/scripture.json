@@ -3385,5 +3385,679 @@
     "A Lamentation against Israel"
    ]
   ]
+ },
+ {
+  "id": "magnificat",
+  "title": "The Magnificat",
+  "book": "43LUKBSB.usfm",
+  "chapter": 1,
+  "ranges": [
+   [
+    46,
+    53
+   ]
+  ],
+  "verses": [
+   {
+    "v": 46,
+    "lines": [
+     [
+      0,
+      "Then Mary said:"
+     ],
+     [
+      1,
+      "“My soul magnifies the Lord,"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 47,
+    "lines": [
+     [
+      2,
+      "and my spirit rejoices in God my Savior!"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 48,
+    "lines": [
+     [
+      1,
+      "For He has looked with favor on the humble state of His servant."
+     ],
+     [
+      2,
+      "From now on all generations will call me blessed."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 49,
+    "lines": [
+     [
+      1,
+      "For the Mighty One has done great things for me."
+     ],
+     [
+      2,
+      "Holy is His name."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 50,
+    "lines": [
+     [
+      1,
+      "His mercy extends to those who fear Him,"
+     ],
+     [
+      2,
+      "from generation to generation."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 51,
+    "lines": [
+     [
+      1,
+      "He has performed mighty deeds with His arm;"
+     ],
+     [
+      2,
+      "He has scattered those who are proud"
+     ],
+     [
+      2,
+      "in the thoughts of their hearts."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 52,
+    "lines": [
+     [
+      1,
+      "He has brought down rulers from their thrones,"
+     ],
+     [
+      2,
+      "but has exalted the humble."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 53,
+    "lines": [
+     [
+      1,
+      "He has filled the hungry with good things,"
+     ],
+     [
+      2,
+      "but has sent the rich away empty."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "Blessed is she who has believed that the Lordʼs word to her will be fulfilled.”",
+   "after": "He has helped His servant Israel, remembering to be merciful,"
+  },
+  "headings": [
+   [
+    null,
+    "Dedication to Theophilus"
+   ],
+   [
+    null,
+    "(Acts 1:1–3)"
+   ],
+   [
+    45,
+    "Maryʼs Song"
+   ],
+   [
+    45,
+    "(1 Samuel 2:1–11)"
+   ]
+  ]
+ },
+ {
+  "id": "shepherds-in-the-fields",
+  "title": "Shepherds in the Fields",
+  "book": "43LUKBSB.usfm",
+  "chapter": 2,
+  "ranges": [
+   [
+    8,
+    14
+   ]
+  ],
+  "verses": [
+   {
+    "v": 8,
+    "lines": [
+     [
+      0,
+      "And there were shepherds residing in the fields nearby, keeping watch over their flocks by night."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 9,
+    "lines": [
+     [
+      0,
+      "Just then an angel of the Lord stood before them, and the glory of the Lord shone around them, and they were terrified."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 10,
+    "lines": [
+     [
+      0,
+      "But the angel said to them, “Do not be afraid! For behold, I bring you good news of great joy that will be for all the people:"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 11,
+    "lines": [
+     [
+      0,
+      "Today in the city of David a Savior has been born to you. He is Christ the Lord!"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 12,
+    "lines": [
+     [
+      0,
+      "And this will be a sign to you: You will find a baby wrapped in swaddling cloths and lying in a manger.”"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 13,
+    "lines": [
+     [
+      0,
+      "And suddenly there appeared with the angel a great multitude of the heavenly host, praising God and saying:"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 14,
+    "lines": [
+     [
+      1,
+      "“Glory to God in the highest,"
+     ],
+     [
+      2,
+      "and on earth peace to men"
+     ],
+     [
+      2,
+      "on whom His favor rests!”"
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "And she gave birth to her firstborn, a Son. She wrapped Him in swaddling cloths and laid Him in a manger, because there was no room for them in the inn.",
+   "after": "When the angels had left them and gone into heaven, the shepherds said to one another, “Let us go to Bethlehem and see this thing that has happened, which the Lord has made known to us.”"
+  },
+  "headings": [
+   [
+    null,
+    "The Birth of Jesus"
+   ],
+   [
+    null,
+    "(Matthew 1:18–25)"
+   ],
+   [
+    7,
+    "The Shepherds and the Angels"
+   ]
+  ]
+ },
+ {
+  "id": "god-so-loved",
+  "title": "For God So Loved the World",
+  "book": "44JHNBSB.usfm",
+  "chapter": 3,
+  "ranges": [
+   [
+    16,
+    17
+   ]
+  ],
+  "verses": [
+   {
+    "v": 16,
+    "lines": [
+     [
+      0,
+      "For God so loved the world that He gave His one and only Son, that everyone who believes in Him shall not perish but have eternal life."
+     ]
+    ],
+    "notes": [
+     "Or only begotten or unique; also in verse 18"
+    ]
+   },
+   {
+    "v": 17,
+    "lines": [
+     [
+      0,
+      "For God did not send His Son into the world to condemn the world, but to save the world through Him."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "that everyone who believes in Him may have eternal life.",
+   "after": "Whoever believes in Him is not condemned, but whoever does not believe has already been condemned, because he has not believed in the name of Godʼs one and only Son."
+  },
+  "headings": [
+   [
+    null,
+    "Jesus and Nicodemus"
+   ],
+   [
+    null,
+    "(Genesis 22:1–10; Romans 5:6–11)"
+   ]
+  ]
+ },
+ {
+  "id": "come-to-me",
+  "title": "Come to Me",
+  "book": "41MATBSB.usfm",
+  "chapter": 11,
+  "ranges": [
+   [
+    28,
+    30
+   ]
+  ],
+  "verses": [
+   {
+    "v": 28,
+    "lines": [
+     [
+      0,
+      "Come to Me, all you who are weary and burdened, and I will give you rest."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 29,
+    "lines": [
+     [
+      0,
+      "Take My yoke upon you and learn from Me, for I am gentle and humble in heart, and you will find rest for your souls."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 30,
+    "lines": [
+     [
+      0,
+      "For My yoke is easy and My burden is light.”"
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "All things have been entrusted to Me by My Father. No one knows the Son except the Father, and no one knows the Father except the Son and those to whom the Son chooses to reveal Him.",
+   "after": ""
+  },
+  "headings": [
+   [
+    null,
+    "Johnʼs Inquiry"
+   ],
+   [
+    null,
+    "(Luke 7:18–23)"
+   ]
+  ]
+ },
+ {
+  "id": "greatest-commandment",
+  "title": "The Greatest Commandment",
+  "book": "42MRKBSB.usfm",
+  "chapter": 12,
+  "ranges": [
+   [
+    28,
+    31
+   ]
+  ],
+  "verses": [
+   {
+    "v": 28,
+    "lines": [
+     [
+      0,
+      "Now one of the scribes had come up and heard their debate. Noticing how well Jesus had answered them, he asked Him, “Which commandment is the most important of all?”"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 29,
+    "lines": [
+     [
+      0,
+      "Jesus replied, “This is the most important: ‘Hear O Israel, the Lord our God, the Lord is One."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 30,
+    "lines": [
+     [
+      0,
+      "Love the Lord your God with all your heart and with all your soul and with all your mind and with all your strength.’"
+     ]
+    ],
+    "notes": [
+     "\\+xt Deuteronomy 6:4–5\\+xt*"
+    ]
+   },
+   {
+    "v": 31,
+    "lines": [
+     [
+      0,
+      "The second is this: ‘Love your neighbor as yourself.’ No other commandment is greater than these.”"
+     ]
+    ],
+    "notes": [
+     "\\+xt Leviticus 19:18\\+xt*"
+    ]
+   }
+  ],
+  "context": {
+   "before": "He is not the God of the dead, but of the living. You are badly mistaken!”",
+   "after": "“Right, Teacher,” the scribe replied. “You have stated correctly that God is One and there is no other but Him,"
+  },
+  "headings": [
+   [
+    null,
+    "The Parable of the Wicked Tenants"
+   ],
+   [
+    null,
+    "(Matthew 21:33–46; Luke 20:9–18)"
+   ],
+   [
+    27,
+    "The Greatest Commandment"
+   ],
+   [
+    27,
+    "(Deuteronomy 6:1–19; Matthew 22:34–40)"
+   ]
+  ]
+ },
+ {
+  "id": "least-of-these",
+  "title": "The Least of These",
+  "book": "41MATBSB.usfm",
+  "chapter": 25,
+  "ranges": [
+   [
+    35,
+    40
+   ]
+  ],
+  "verses": [
+   {
+    "v": 35,
+    "lines": [
+     [
+      0,
+      "For I was hungry and you gave Me something to eat, I was thirsty and you gave Me something to drink, I was a stranger and you took Me in,"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 36,
+    "lines": [
+     [
+      0,
+      "I was naked and you clothed Me, I was sick and you looked after Me, I was in prison and you visited Me.’"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 37,
+    "lines": [
+     [
+      0,
+      "Then the righteous will answer Him, ‘Lord, when did we see You hungry and feed You, or thirsty and give You something to drink?"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 38,
+    "lines": [
+     [
+      0,
+      "When did we see You a stranger and take You in, or naked and clothe You?"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 39,
+    "lines": [
+     [
+      0,
+      "When did we see You sick or in prison and visit You?’"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 40,
+    "lines": [
+     [
+      0,
+      "And the King will reply, ‘Truly I tell you, whatever you did for one of the least of these brothers of Mine, you did for Me.’"
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "Then the King will say to those on His right, ‘Come, you who are blessed by My Father, inherit the kingdom prepared for you from the foundation of the world.",
+   "after": "Then He will say to those on His left, ‘Depart from Me, you who are cursed, into the eternal fire prepared for the devil and his angels."
+  },
+  "headings": [
+   [
+    null,
+    "The Parable of the Ten Virgins"
+   ]
+  ]
+ },
+ {
+  "id": "new-commandment",
+  "title": "A New Commandment",
+  "book": "44JHNBSB.usfm",
+  "chapter": 13,
+  "ranges": [
+   [
+    34,
+    35
+   ]
+  ],
+  "verses": [
+   {
+    "v": 34,
+    "lines": [
+     [
+      0,
+      "A new commandment I give you: Love one another. As I have loved you, so you also must love one another."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 35,
+    "lines": [
+     [
+      0,
+      "By this everyone will know that you are My disciples, if you love one another.”"
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "Little children, I am with you only a little while longer. You will look for Me, and as I said to the Jews, so now I say to you: ‘Where I am going, you cannot come.’",
+   "after": "“Lord, where are You going?” Simon Peter asked. Jesus answered, “Where I am going, you cannot follow Me now, but you will follow later.”"
+  },
+  "headings": [
+   [
+    null,
+    "Jesus Washes His Disciplesʼ Feet"
+   ],
+   [
+    35,
+    "Jesus Predicts Peterʼs Denial"
+   ],
+   [
+    35,
+    "(Matthew 26:31–35; Mark 14:27–31; Luke 22:31–38)"
+   ]
+  ]
+ },
+ {
+  "id": "vine-and-branches",
+  "title": "The Vine and the Branches",
+  "book": "44JHNBSB.usfm",
+  "chapter": 15,
+  "ranges": [
+   [
+    4,
+    5
+   ]
+  ],
+  "verses": [
+   {
+    "v": 4,
+    "lines": [
+     [
+      0,
+      "Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 5,
+    "lines": [
+     [
+      0,
+      "I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "You are already clean because of the word I have spoken to you.",
+   "after": "If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned."
+  },
+  "headings": [
+   [
+    null,
+    "Jesus the True Vine"
+   ],
+   [
+    null,
+    "(Isaiah 27:1–13)"
+   ]
+  ]
+ },
+ {
+  "id": "resurrection-and-life",
+  "title": "The Resurrection and the Life",
+  "book": "44JHNBSB.usfm",
+  "chapter": 11,
+  "ranges": [
+   [
+    25,
+    26
+   ]
+  ],
+  "verses": [
+   {
+    "v": 25,
+    "lines": [
+     [
+      0,
+      "Jesus said to her, “I am the resurrection and the life. Whoever believes in Me will live, even though he dies."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 26,
+    "lines": [
+     [
+      0,
+      "And everyone who lives and believes in Me will never die. Do you believe this?”"
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "Martha replied, “I know that he will rise again in the resurrection at the last day.”",
+   "after": "“Yes, Lord,” she answered, “I believe that You are the Christ, the Son of God, who was to come into the world.”"
+  },
+  "headings": [
+   [
+    null,
+    "The Death of Lazarus"
+   ]
+  ]
  }
 ]

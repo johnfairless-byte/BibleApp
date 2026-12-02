@@ -37,6 +37,15 @@ PASSAGES = [
  ("new-covenant","A New Covenant","24JERBSB.usfm",31,[(31,33)]),
  ("loving-devotion","The LORD’s Loving Devotion","25LAMBSB.usfm",3,[(22,24)]),
  ("let-justice-roll","Let Justice Roll","30AMOBSB.usfm",5,[(21,24)]),
+ ("magnificat","The Magnificat","43LUKBSB.usfm",1,[(46,53)]),
+ ("shepherds-in-the-fields","Shepherds in the Fields","43LUKBSB.usfm",2,[(8,14)]),
+ ("god-so-loved","For God So Loved the World","44JHNBSB.usfm",3,[(16,17)]),
+ ("come-to-me","Come to Me","41MATBSB.usfm",11,[(28,30)]),
+ ("greatest-commandment","The Greatest Commandment","42MRKBSB.usfm",12,[(28,31)]),
+ ("least-of-these","The Least of These","41MATBSB.usfm",25,[(35,40)]),
+ ("new-commandment","A New Commandment","44JHNBSB.usfm",13,[(34,35)]),
+ ("vine-and-branches","The Vine and the Branches","44JHNBSB.usfm",15,[(4,5)]),
+ ("resurrection-and-life","The Resurrection and the Life","44JHNBSB.usfm",11,[(25,26)]),
 ]
 def chapter(path, c):
     t = open(path, encoding="utf-8").read()

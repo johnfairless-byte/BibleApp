@@ -74,6 +74,15 @@ note). Answers stay on the device until the tester taps Share my feedback.
 | 33 | A New Covenant | Jeremiah 31:31–33 |
 | 34 | The LORD’s Loving Devotion | Lamentations 3:22–24 |
 | 35 | Let Justice Roll | Amos 5:21–24 |
+| 36 | The Magnificat (draft) | Luke 1:46–53 |
+| 37 | Shepherds in the Fields (draft) | Luke 2:8–14 |
+| 38 | For God So Loved the World (draft) | John 3:16–17 |
+| 39 | Come to Me (draft) | Matthew 11:28–30 |
+| 40 | The Greatest Commandment (draft) | Mark 12:28–31 |
+| 41 | The Least of These (draft) | Matthew 25:35–40 |
+| 42 | A New Commandment (draft) | John 13:34–35 |
+| 43 | The Vine and the Branches (draft) | John 15:4–5 |
+| 44 | The Resurrection and the Life (draft) | John 11:25–26 |
 
 New passages start as drafts (`"draft": true` in `content/sessions.json`).
 Drafts appear on the review page but not in the live app. After review,
