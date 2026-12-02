@@ -124,8 +124,14 @@ function windowOf(a, size) { if (a.length <= size) return a; const i = Math.floo
 function spotItem(p, c) {
   const wrong = pickOne(c.distractors);
   const right = tidy(c.text.replace('___', c.answer)), altered = tidy(c.text.replace('___', wrong));
-  // Show the shortest stretch of text that holds the line: a first-letters chunk if one does, else the whole line.
-  const host = chunks(p).find(l => l.includes(right)) || lines(p).map(l => l[1]).find(l => l.includes(right));
+  // Show the shortest stretch of text that holds the line: one first-letters chunk if it fits, else the fewest
+  // neighboring chunks that hold it (a blank can straddle a chunk break), else the whole line.
+  const ch = chunks(p);
+  let host = null;
+  for (let n = 1; n <= 3 && !host; n++) {
+    for (let i = 0; i + n <= ch.length && !host; i++) { const t = ch.slice(i, i + n).join(' '); if (t.includes(right)) host = t; }
+  }
+  host = host || lines(p).map(l => l[1]).find(l => l.includes(right));
   return {pid: p.id, line: host ? host.replace(right, altered) : altered, wrong, right: c.answer};
 }
 function matchSet(p, n = 4) {

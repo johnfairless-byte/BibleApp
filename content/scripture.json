@@ -4059,5 +4059,657 @@
     "The Death of Lazarus"
    ]
   ]
+ },
+ {
+  "id": "pentecost",
+  "title": "Pentecost",
+  "book": "45ACTBSB.usfm",
+  "chapter": 2,
+  "ranges": [
+   [
+    1,
+    4
+   ]
+  ],
+  "verses": [
+   {
+    "v": 1,
+    "lines": [
+     [
+      0,
+      "When the day of Pentecost came, they were all together in one place."
+     ]
+    ],
+    "notes": [
+     "That is, Shavuot, the late spring feast of pilgrimage to Jerusalem; it is also known as the Feast of Harvest (see \\+xt Exodus 23:16\\+xt*) or the Feast of Weeks (see \\+xt Exodus 34:22\\+xt*)."
+    ]
+   },
+   {
+    "v": 2,
+    "lines": [
+     [
+      0,
+      "Suddenly a sound like a mighty rushing wind came from heaven and filled the whole house where they were sitting."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 3,
+    "lines": [
+     [
+      0,
+      "They saw tongues like flames of fire that separated and came to rest on each of them."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 4,
+    "lines": [
+     [
+      0,
+      "And they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit enabled them."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "",
+   "after": "Now there were dwelling in Jerusalem God-fearing Jews from every nation under heaven."
+  },
+  "headings": [
+   [
+    null,
+    "The Holy Spirit at Pentecost"
+   ],
+   [
+    null,
+    "(Genesis 11:1–9; Leviticus 23:15–22)"
+   ]
+  ]
+ },
+ {
+  "id": "be-transformed",
+  "title": "Be Transformed",
+  "book": "46ROMBSB.usfm",
+  "chapter": 12,
+  "ranges": [
+   [
+    1,
+    2
+   ]
+  ],
+  "verses": [
+   {
+    "v": 1,
+    "lines": [
+     [
+      0,
+      "Therefore I urge you, brothers, on account of Godʼs mercy, to offer your bodies as living sacrifices, holy and pleasing to God, which is your spiritual service of worship."
+     ]
+    ],
+    "notes": [
+     "Or your reasonable service"
+    ]
+   },
+   {
+    "v": 2,
+    "lines": [
+     [
+      0,
+      "Do not be conformed to this world, but be transformed by the renewing of your mind. Then you will be able to test and approve what is the good, pleasing, and perfect will of God."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "",
+   "after": "For by the grace given me I say to every one of you: Do not think of yourself more highly than you ought, but think of yourself with sober judgment, according to the measure of faith God has given you."
+  },
+  "headings": [
+   [
+    null,
+    "Living Sacrifices"
+   ],
+   [
+    null,
+    "(1 Corinthians 3:16–23; 1 Corinthians 6:18–20)"
+   ]
+  ]
+ },
+ {
+  "id": "new-creation",
+  "title": "A New Creation",
+  "book": "482COBSB.usfm",
+  "chapter": 5,
+  "ranges": [
+   [
+    17,
+    18
+   ]
+  ],
+  "verses": [
+   {
+    "v": 17,
+    "lines": [
+     [
+      0,
+      "Therefore if anyone is in Christ, he is a new creation. The old has passed away. Behold, the new has come!"
+     ]
+    ],
+    "notes": [
+     "Or a new creature"
+    ]
+   },
+   {
+    "v": 18,
+    "lines": [
+     [
+      0,
+      "All this is from God, who reconciled us to Himself through Christ and gave us the ministry of reconciliation:"
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "So from now on we regard no one according to the flesh. Although we once regarded Christ in this way, we do so no longer.",
+   "after": "that God was reconciling the world to Himself in Christ, not counting menʼs trespasses against them. And He has committed to us the message of reconciliation."
+  },
+  "headings": [
+   [
+    null,
+    "Our Eternal Dwelling"
+   ],
+   [
+    null,
+    "(Romans 8:18–27)"
+   ]
+  ]
+ },
+ {
+  "id": "mind-of-christ",
+  "title": "The Mind of Christ",
+  "book": "51PHPBSB.usfm",
+  "chapter": 2,
+  "ranges": [
+   [
+    5,
+    11
+   ]
+  ],
+  "verses": [
+   {
+    "v": 5,
+    "lines": [
+     [
+      0,
+      "Let this mind be in you which was also in Christ Jesus:"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 6,
+    "lines": [
+     [
+      1,
+      "Who, existing in the form of God,"
+     ],
+     [
+      2,
+      "did not consider equality with God"
+     ],
+     [
+      2,
+      "something to be grasped,"
+     ]
+    ],
+    "notes": [
+     "Or something to be exploited"
+    ]
+   },
+   {
+    "v": 7,
+    "lines": [
+     [
+      1,
+      "but emptied Himself,"
+     ],
+     [
+      2,
+      "taking the form of a servant,"
+     ],
+     [
+      2,
+      "being made in human likeness."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 8,
+    "lines": [
+     [
+      1,
+      "And being found in appearance as a man,"
+     ],
+     [
+      2,
+      "He humbled Himself"
+     ],
+     [
+      1,
+      "and became obedient to death—"
+     ],
+     [
+      2,
+      "even death on a cross."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 9,
+    "lines": [
+     [
+      1,
+      "Therefore God exalted Him to the highest place"
+     ],
+     [
+      2,
+      "and gave Him the name above all names,"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 10,
+    "lines": [
+     [
+      1,
+      "that at the name of Jesus every knee should bow,"
+     ],
+     [
+      2,
+      "in heaven and on earth and under the earth,"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 11,
+    "lines": [
+     [
+      1,
+      "and every tongue confess that Jesus Christ is Lord,"
+     ],
+     [
+      2,
+      "to the glory of God the Father."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "Each of you should look not only to your own interests, but also to the interests of others.",
+   "after": "Therefore, my beloved, just as you have always obeyed, not only in my presence, but now even more in my absence, continue to work out your salvation with fear and trembling."
+  },
+  "headings": [
+   [
+    null,
+    "One in Christ"
+   ],
+   [
+    null,
+    "(Ephesians 2:11–18)"
+   ],
+   [
+    4,
+    "The Mind of Christ"
+   ],
+   [
+    4,
+    "(Isaiah 52:13–15)"
+   ],
+   [
+    11,
+    "Lights in the World"
+   ],
+   [
+    11,
+    "(Matthew 5:13–16)"
+   ]
+  ]
+ },
+ {
+  "id": "rejoice-in-the-lord",
+  "title": "Rejoice in the Lord",
+  "book": "51PHPBSB.usfm",
+  "chapter": 4,
+  "ranges": [
+   [
+    4,
+    7
+   ]
+  ],
+  "verses": [
+   {
+    "v": 4,
+    "lines": [
+     [
+      0,
+      "Rejoice in the Lord always. I will say it again: Rejoice!"
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 5,
+    "lines": [
+     [
+      0,
+      "Let your gentleness be apparent to all. The Lord is near."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 6,
+    "lines": [
+     [
+      0,
+      "Be anxious for nothing, but in everything, by prayer and petition, with thanksgiving, present your requests to God."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 7,
+    "lines": [
+     [
+      0,
+      "And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "Yes, and I ask you, my true yokefellow, to help these women who have labored with me for the gospel, along with Clement and the rest of my fellow workers, whose names are in the Book of Life.",
+   "after": "Finally, brothers, whatever is true, whatever is honorable, whatever is right, whatever is pure, whatever is lovely, whatever is admirable—if anything is excellent or praiseworthy—think on these things."
+  },
+  "headings": [
+   [
+    null,
+    "Rejoice in the Lord"
+   ]
+  ]
+ },
+ {
+  "id": "clothe-yourselves",
+  "title": "Clothe Yourselves with Love",
+  "book": "52COLBSB.usfm",
+  "chapter": 3,
+  "ranges": [
+   [
+    12,
+    14
+   ]
+  ],
+  "verses": [
+   {
+    "v": 12,
+    "lines": [
+     [
+      0,
+      "Therefore, as the elect of God, holy and beloved, clothe yourselves with hearts of compassion, kindness, humility, gentleness, and patience."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 13,
+    "lines": [
+     [
+      0,
+      "Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 14,
+    "lines": [
+     [
+      0,
+      "And over all these virtues put on love, which is the bond of perfect unity."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "Here there is no Greek or Jew, circumcised or uncircumcised, barbarian, Scythian, slave, or free, but Christ is all and is in all.",
+   "after": "Let the peace of Christ rule in your hearts, for to this you were called as members of one body. And be thankful."
+  },
+  "headings": [
+   [
+    null,
+    "Put On the New Self"
+   ],
+   [
+    null,
+    "(Ephesians 4:17–32)"
+   ]
+  ]
+ },
+ {
+  "id": "let-us-love",
+  "title": "Let Us Love One Another",
+  "book": "631JNBSB.usfm",
+  "chapter": 4,
+  "ranges": [
+   [
+    7,
+    12
+   ]
+  ],
+  "verses": [
+   {
+    "v": 7,
+    "lines": [
+     [
+      0,
+      "Beloved, let us love one another, because love comes from God. Everyone who loves has been born of God and knows God."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 8,
+    "lines": [
+     [
+      0,
+      "Whoever does not love does not know God, because God is love."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 9,
+    "lines": [
+     [
+      0,
+      "This is how Godʼs love was revealed among us: God sent His one and only Son into the world, so that we might live through Him."
+     ]
+    ],
+    "notes": [
+     "Or only begotten or unique"
+    ]
+   },
+   {
+    "v": 10,
+    "lines": [
+     [
+      0,
+      "And love consists in this: not that we loved God, but that He loved us and sent His Son as the atoning sacrifice for our sins."
+     ]
+    ],
+    "notes": [
+     "Or as a propitiation"
+    ]
+   },
+   {
+    "v": 11,
+    "lines": [
+     [
+      0,
+      "Beloved, if God so loved us, we also ought to love one another."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 12,
+    "lines": [
+     [
+      0,
+      "No one has ever seen God; but if we love one another, God remains in us, and His love is perfected in us."
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "We are from God. Whoever knows God listens to us; whoever is not from God does not listen to us. That is how we know the Spirit of truth and the spirit of deception.",
+   "after": "By this we know that we remain in Him, and He in us: He has given us of His Spirit."
+  },
+  "headings": [
+   [
+    null,
+    "Testing the Spirits"
+   ],
+   [
+    6,
+    "Love Comes from God"
+   ]
+  ]
+ },
+ {
+  "id": "all-things-new",
+  "title": "All Things New",
+  "book": "67REVBSB.usfm",
+  "chapter": 21,
+  "ranges": [
+   [
+    1,
+    5
+   ]
+  ],
+  "verses": [
+   {
+    "v": 1,
+    "lines": [
+     [
+      0,
+      "Then I saw a new heaven and a new earth, for the first heaven and earth had passed away, and the sea was no more."
+     ]
+    ],
+    "notes": [
+     "See \\+xt Isaiah 65:17\\+xt* and \\+xt Isaiah 66:22\\+xt* (see also LXX)."
+    ]
+   },
+   {
+    "v": 2,
+    "lines": [
+     [
+      0,
+      "I saw the holy city, the new Jerusalem, coming down out of heaven from God, prepared as a bride adorned for her husband."
+     ]
+    ],
+    "notes": []
+   },
+   {
+    "v": 3,
+    "lines": [
+     [
+      0,
+      "And I heard a loud voice from the throne saying:"
+     ],
+     [
+      1,
+      "“Behold, the dwelling place of God is with man,"
+     ],
+     [
+      2,
+      "and He will dwell with them."
+     ],
+     [
+      1,
+      "They will be His people,"
+     ],
+     [
+      2,
+      "and God Himself will be with them as their God."
+     ]
+    ],
+    "notes": [
+     "SBL, NE, WH, and BYZ God Himself will be with them."
+    ]
+   },
+   {
+    "v": 4,
+    "lines": [
+     [
+      1,
+      "‘He will wipe away every tear from their eyes,’"
+     ],
+     [
+      2,
+      "and there will be no more death"
+     ],
+     [
+      1,
+      "or mourning or crying or pain,"
+     ],
+     [
+      2,
+      "for the former things have passed away.”"
+     ]
+    ],
+    "notes": [
+     "\\+xt Isaiah 25:8\\+xt*."
+    ]
+   },
+   {
+    "v": 5,
+    "lines": [
+     [
+      0,
+      "And the One seated on the throne said, “Behold, I make all things new.” Then He said, “Write this down, for these words are faithful and true.”"
+     ]
+    ],
+    "notes": []
+   }
+  ],
+  "context": {
+   "before": "",
+   "after": "And He told me, “It is done! I am the Alpha and the Omega, the Beginning and the End. To the thirsty I will give freely from the spring of the water of life."
+  },
+  "headings": [
+   [
+    null,
+    "A New Heaven and a New Earth"
+   ],
+   [
+    null,
+    "(Isaiah 65:17–25)"
+   ]
+  ]
  }
 ]

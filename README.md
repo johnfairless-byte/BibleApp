@@ -83,6 +83,14 @@ note). Answers stay on the device until the tester taps Share my feedback.
 | 42 | A New Commandment (draft) | John 13:34–35 |
 | 43 | The Vine and the Branches (draft) | John 15:4–5 |
 | 44 | The Resurrection and the Life (draft) | John 11:25–26 |
+| 45 | Pentecost (draft) | Acts 2:1–4 |
+| 46 | Be Transformed (draft) | Romans 12:1–2 |
+| 47 | A New Creation (draft) | 2 Corinthians 5:17–18 |
+| 48 | The Mind of Christ (draft) | Philippians 2:5–11 |
+| 49 | Rejoice in the Lord (draft) | Philippians 4:4–7 |
+| 50 | Clothe Yourselves with Love (draft) | Colossians 3:12–14 |
+| 51 | Let Us Love One Another (draft) | 1 John 4:7–12 |
+| 52 | All Things New (draft) | Revelation 21:1–5 |
 
 New passages start as drafts (`"draft": true` in `content/sessions.json`).
 Drafts appear on the review page but not in the live app. After review,

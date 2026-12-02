@@ -5954,5 +5954,1095 @@
     "question": "Whom do I miss, and how can I hold hope and grief together today?"
    }
   ]
+ },
+ {
+  "id": "pentecost",
+  "week": 45,
+  "draft": true,
+  "title": "Pentecost",
+  "ref": "Acts 2:1–4",
+  "settle": "Jesus has been taken up from His followers’ sight (Acts 1:9), promising, “you will receive power when the Holy Spirit comes upon you” (Acts 1:8). They wait in Jerusalem, praying together: the apostles, the women, Mary the mother of Jesus, and His brothers (Acts 1:14).",
+  "notes": [
+   {
+    "phrase": "When the day of Pentecost came",
+    "text": "“Pentecost” means “fiftieth.” The BSB footnote explains that this is Shavuot, the Feast of Weeks or of Harvest, counted fifty days in the law (Leviticus 23:15–16). It was a Jewish pilgrimage feast, which is why Jerusalem was full of “God-fearing Jews from every nation under heaven” (Acts 2:5).",
+    "sources": [
+     "Leviticus 23:15–16",
+     "Acts 2:5"
+    ]
+   },
+   {
+    "phrase": "they were all together in one place",
+    "text": "Just before this, the group praying together included women as well as men (Acts 1:14). The Spirit comes to a community gathered and waiting, not to one hero alone.",
+    "sources": [
+     "Acts 1:14"
+    ]
+   },
+   {
+    "phrase": "a sound like a mighty rushing wind",
+    "text": "In Greek, the words for wind, breath, and spirit are closely related: “wind” here is pnoē, and “Spirit” in verse 4 is pneuma. Jesus made the same link: “The wind blows where it wishes… So it is with everyone born of the Spirit” (John 3:8).",
+    "sources": [
+     "John 3:8"
+    ]
+   },
+   {
+    "phrase": "They saw tongues like flames of fire",
+    "text": "Fire often marks God’s presence, as at Mount Sinai, when “the LORD had descended on it in fire” (Exodus 19:18). Notice the word “like”: Luke reaches for comparisons to describe something beyond words.",
+    "sources": [
+     "Exodus 19:18"
+    ]
+   },
+   {
+    "phrase": "came to rest on each of them",
+    "text": "Not only on the leaders: on each one. Peter soon explains with the prophet Joel: “I will pour out My Spirit on all people. Your sons and daughters will prophesy” (Acts 2:17).",
+    "sources": [
+     "Acts 2:17"
+    ]
+   },
+   {
+    "phrase": "began to speak in other tongues",
+    "kind": "care",
+    "text": "Here the “other tongues” are languages the crowd understands: “each one heard them speaking his own language” (Acts 2:6). Christians differ about speaking in tongues today; Pentecostal and charismatic churches practice it, and many others do not. Many readers see this day as the reverse of Babel, where languages divided people (Genesis 11:9): here people of many languages hear one message.",
+    "sources": [
+     "Acts 2:6",
+     "Genesis 11:9"
+    ]
+   }
+  ],
+  "check": [
+   {
+    "q": "What does “Pentecost” mean?",
+    "options": [
+     "Fiftieth",
+     "Harvest",
+     "Spirit"
+    ],
+    "answer": 0,
+    "explain": "The Feast of Weeks came fifty days after the count began (Leviticus 23:16)."
+   },
+   {
+    "q": "What signs come with the Spirit in this passage?",
+    "options": [
+     "A sound like wind and tongues like fire",
+     "Thunder and an earthquake",
+     "A dove and a voice from heaven"
+    ],
+    "answer": 0,
+    "explain": "A sound “like a mighty rushing wind” and “tongues like flames of fire.”"
+   }
+  ],
+  "cloze": [
+   {
+    "text": "When the day of ___ came,",
+    "answer": "Pentecost",
+    "distractors": [
+     "Passover",
+     "Sabbath"
+    ]
+   },
+   {
+    "text": "they were all together in one ___.",
+    "answer": "place",
+    "distractors": [
+     "room",
+     "voice"
+    ]
+   },
+   {
+    "text": "Suddenly a sound like a mighty rushing ___ came from heaven",
+    "answer": "wind",
+    "distractors": [
+     "storm",
+     "river"
+    ]
+   },
+   {
+    "text": "They saw tongues like flames of ___",
+    "answer": "fire",
+    "distractors": [
+     "light",
+     "gold"
+    ]
+   },
+   {
+    "text": "and began to speak in other ___ as the Spirit enabled them.",
+    "answer": "tongues",
+    "distractors": [
+     "words",
+     "voices"
+    ]
+   }
+  ],
+  "order": [
+   "When the day of Pentecost came",
+   "they were all together in one place",
+   "Suddenly a sound like a mighty rushing wind came from heaven",
+   "and filled the whole house where they were sitting",
+   "They saw tongues like flames of fire",
+   "that separated and came to rest on each of them",
+   "And they were all filled with the Holy Spirit",
+   "and began to speak in other tongues"
+  ],
+  "carry": [
+   {
+    "line": "they were all together in one place",
+    "question": "Whom could I gather with, or reach out to, today?"
+   },
+   {
+    "line": "came to rest on each of them",
+    "question": "What gift has God given me to share today?"
+   },
+   {
+    "line": "as the Spirit enabled them",
+    "question": "Where do I need God’s help to do what I can’t do alone?"
+   }
+  ]
+ },
+ {
+  "id": "be-transformed",
+  "week": 46,
+  "draft": true,
+  "title": "Be Transformed",
+  "ref": "Romans 12:1–2",
+  "settle": "Paul has spent eleven chapters on God’s mercy, ending in praise: “For from Him and through Him and to Him are all things” (Romans 11:36). Now he turns to how to live.",
+  "notes": [
+   {
+    "phrase": "Therefore I urge you, brothers, on account of God’s mercy",
+    "text": "“Therefore” points back to everything before. The call to live differently rests on mercy already given, not on earning it. “Brothers” (adelphoi) was used for mixed groups of men and women, and the church in Rome included women such as Phoebe and Prisca (Romans 16:1–3).",
+    "sources": [
+     "Romans 16:1–3"
+    ]
+   },
+   {
+    "phrase": "holy and pleasing to God",
+    "text": "Paul borrows the language of temple offerings and applies it to ordinary life. Worship is not only what happens in a sanctuary; it is work, meals, rest, and care for others, offered to God.",
+    "sources": []
+   },
+   {
+    "phrase": "which is your spiritual service of worship",
+    "text": "“Spiritual” is logikos, which can also mean reasonable or fitting; the BSB footnote gives “your reasonable service,” the older wording. “Worship” (latreia) was the word for service in the temple. Both senses are in play: worship that engages the whole person, mind included.",
+    "sources": []
+   },
+   {
+    "phrase": "Do not be conformed to this world",
+    "text": "“Conformed” means to take on the shape or pattern of something. “World” here is aiōn, “this age”: not the created world, which God loves, but the habits and pressures of the present time.",
+    "sources": []
+   },
+   {
+    "phrase": "but be transformed by the renewing of your mind",
+    "text": "“Transformed” is metamorphoō, the root of “metamorphosis.” The same verb describes Jesus being “transfigured” (Matthew 17:2). In Greek it is an ongoing command: keep being transformed. Change works from the inside out, and it takes time.",
+    "sources": [
+     "Matthew 17:2"
+    ]
+   },
+   {
+    "phrase": "to offer your bodies as living sacrifices",
+    "kind": "care",
+    "text": "This verse has sometimes been used to push people to give until they break, or to treat their bodies with contempt. Paul says the opposite: the body is part of worship, and a living sacrifice stays alive. Offering yourself to God includes rest and care. “Test and approve” in verse 2 also invites thoughtful discernment, not blind conformity to any group.",
+    "sources": []
+   }
+  ],
+  "check": [
+   {
+    "q": "What does “Therefore” point back to?",
+    "options": [
+     "God’s mercy, described in the chapters before",
+     "A list of rules",
+     "The temple sacrifices"
+    ],
+    "answer": 0,
+    "explain": "The call to live differently rests on mercy already given."
+   },
+   {
+    "q": "Which English word comes from the Greek behind “transformed”?",
+    "options": [
+     "Metamorphosis",
+     "Transfusion",
+     "Translation"
+    ],
+    "answer": 0,
+    "explain": "Metamorphoō: a change from the inside out."
+   }
+  ],
+  "cloze": [
+   {
+    "text": "to offer your bodies as living ___,",
+    "answer": "sacrifices",
+    "distractors": [
+     "offerings",
+     "temples"
+    ]
+   },
+   {
+    "text": "holy and ___ to God,",
+    "answer": "pleasing",
+    "distractors": [
+     "faithful",
+     "given"
+    ]
+   },
+   {
+    "text": "Do not be ___ to this world,",
+    "answer": "conformed",
+    "distractors": [
+     "chained",
+     "bound"
+    ]
+   },
+   {
+    "text": "but be transformed by the renewing of your ___.",
+    "answer": "mind",
+    "distractors": [
+     "heart",
+     "spirit"
+    ]
+   },
+   {
+    "text": "the good, pleasing, and ___ will of God.",
+    "answer": "perfect",
+    "distractors": [
+     "holy",
+     "gracious"
+    ]
+   }
+  ],
+  "order": [
+   "Therefore I urge you, brothers",
+   "to offer your bodies as living sacrifices",
+   "holy and pleasing to God",
+   "which is your spiritual service of worship",
+   "Do not be conformed to this world",
+   "but be transformed by the renewing of your mind",
+   "Then you will be able to test and approve",
+   "what is the good, pleasing, and perfect will of God"
+  ],
+  "carry": [
+   {
+    "line": "be transformed by the renewing of your mind",
+    "question": "What thought could I let God renew today?"
+   },
+   {
+    "line": "Do not be conformed to this world",
+    "question": "Where am I just going along with the crowd?"
+   },
+   {
+    "line": "offer your bodies as living sacrifices",
+    "question": "How could my ordinary work today be an offering?"
+   }
+  ]
+ },
+ {
+  "id": "new-creation",
+  "week": 47,
+  "draft": true,
+  "title": "A New Creation",
+  "ref": "2 Corinthians 5:17–18",
+  "settle": "Paul writes again to the church in Corinth (week 6). He has just said, “from now on we regard no one according to the flesh” (2 Corinthians 5:16): no one is to be sized up by worldly standards anymore.",
+  "notes": [
+   {
+    "phrase": "Therefore if anyone is in Christ",
+    "text": "“In Christ” is one of Paul’s favorite phrases: life lived within Christ and shared with others. “Anyone” opens the door wide.",
+    "sources": []
+   },
+   {
+    "phrase": "he is a new creation",
+    "text": "The Greek has no “he is”; it says, in effect, “if anyone is in Christ: new creation!” It can describe the person (the BSB footnote gives “a new creature”) or something larger: where anyone is in Christ, God’s new creation has begun. “New” is kainos, the word in “new commandment” (John 13:34, week 42).",
+    "sources": []
+   },
+   {
+    "phrase": "The old has passed away. Behold, the new has come!",
+    "text": "Paul echoes Isaiah: “Do not call to mind the former things… Behold, I am about to do something new” (Isaiah 43:18–19), from the same chapter as week 32.",
+    "sources": [
+     "Isaiah 43:18–19"
+    ]
+   },
+   {
+    "phrase": "All this is from God",
+    "text": "The change is God’s work, not a self-improvement project. It is received before it is lived.",
+    "sources": []
+   },
+   {
+    "phrase": "who reconciled us to Himself through Christ",
+    "text": "“Reconcile” (katallassō) means to restore a broken relationship, to turn estranged people back into friends. Here God makes the first move.",
+    "sources": []
+   },
+   {
+    "phrase": "and gave us the ministry of reconciliation",
+    "kind": "care",
+    "text": "The next verse says God was “not counting men’s trespasses against them” (2 Corinthians 5:19). That is God’s choice; it is not a demand that people who have been harmed act as if nothing happened. Between people, real reconciliation includes truth, repair, and safety. Being made new is also no reason to look down on others: Paul has just said we “regard no one according to the flesh.”",
+    "sources": [
+     "2 Corinthians 5:19",
+     "2 Corinthians 5:16"
+    ]
+   }
+  ],
+  "check": [
+   {
+    "q": "What does “reconcile” mean?",
+    "options": [
+     "To restore a broken relationship",
+     "To pay a fine",
+     "To forget the past"
+    ],
+    "answer": 0,
+    "explain": "Katallassō: to turn estranged people back into friends."
+   },
+   {
+    "q": "According to verse 18, who makes the first move?",
+    "options": [
+     "God",
+     "We do",
+     "The church’s leaders"
+    ],
+    "answer": 0,
+    "explain": "“All this is from God, who reconciled us to Himself.”"
+   }
+  ],
+  "cloze": [
+   {
+    "text": "he is a new ___.",
+    "answer": "creation",
+    "distractors": [
+     "person",
+     "beginning"
+    ]
+   },
+   {
+    "text": "The ___ has passed away.",
+    "answer": "old",
+    "distractors": [
+     "past",
+     "world"
+    ]
+   },
+   {
+    "text": "Behold, the ___ has come!",
+    "answer": "new",
+    "distractors": [
+     "day",
+     "light"
+    ]
+   },
+   {
+    "text": "who ___ us to Himself through Christ",
+    "answer": "reconciled",
+    "distractors": [
+     "called",
+     "drew"
+    ]
+   },
+   {
+    "text": "and gave us the ministry of ___:",
+    "answer": "reconciliation",
+    "distractors": [
+     "peace",
+     "mercy"
+    ]
+   }
+  ],
+  "order": [
+   "Therefore if anyone is in Christ",
+   "he is a new creation",
+   "The old has passed away",
+   "Behold, the new has come!",
+   "All this is from God",
+   "who reconciled us to Himself through Christ",
+   "and gave us the ministry of reconciliation"
+  ],
+  "carry": [
+   {
+    "line": "if anyone is in Christ, he is a new creation",
+    "question": "Where could I let God start something new in me today?"
+   },
+   {
+    "line": "The old has passed away.",
+    "question": "What old regret or grudge could I set down today?"
+   },
+   {
+    "line": "gave us the ministry of reconciliation",
+    "question": "Where could I take one step toward peace with someone?"
+   }
+  ]
+ },
+ {
+  "id": "mind-of-christ",
+  "week": 48,
+  "draft": true,
+  "title": "The Mind of Christ",
+  "ref": "Philippians 2:5–11",
+  "settle": "Paul writes from prison (Philippians 1:13) to a church he loves. He has just urged them, “in humility consider others more important than yourselves” (Philippians 2:3). Then he points to Christ.",
+  "notes": [
+   {
+    "phrase": "Let this mind be in you which was also in Christ Jesus",
+    "text": "“Mind” here is a way of thinking, an attitude. Many scholars think the lines that follow are an early Christian hymn that Paul quotes or wrote himself; they fall into balanced pairs, and the BSB sets them as poetry.",
+    "sources": []
+   },
+   {
+    "phrase": "Who, existing in the form of God",
+    "text": "“Form” is morphē. The same word returns in “the form of a servant,” and the two lines mirror each other: from the form of God to the form of a servant.",
+    "sources": []
+   },
+   {
+    "phrase": "did not consider equality with God something to be grasped",
+    "text": "The Greek word is rare, and its sense is debated: something to grasp at, or something to use for one’s own advantage (the BSB footnote gives “something to be exploited”). Some readers contrast Christ with Adam and Eve, who were tempted to “be like God” (Genesis 3:5).",
+    "sources": [
+     "Genesis 3:5"
+    ]
+   },
+   {
+    "phrase": "but emptied Himself",
+    "text": "“Emptied” is kenoō. Christians have long discussed what Christ emptied Himself of; the next line answers in part: “taking the form of a servant.” Status and privilege are set aside for the sake of others.",
+    "sources": []
+   },
+   {
+    "phrase": "even death on a cross",
+    "text": "Crucifixion was a Roman punishment meant to shame, used for slaves and rebels. This is the hymn’s lowest point, and then it turns: “Therefore God exalted Him.”",
+    "sources": []
+   },
+   {
+    "phrase": "that at the name of Jesus every knee should bow",
+    "kind": "care",
+    "text": "These lines echo Isaiah, where God says, “Every knee will bow before Me” (Isaiah 45:23). The hymn celebrates humility honored by God; it has sometimes been used to justify forcing faith on others, which turns it upside down. Christians also differ on what this final scene means for all people, from a day of judgment to a hope that all will at last be reconciled to God.",
+    "sources": [
+     "Isaiah 45:23"
+    ]
+   }
+  ],
+  "check": [
+   {
+    "q": "What attitude does the passage describe in Christ?",
+    "options": [
+     "Humility: He emptied Himself and took the form of a servant",
+     "Ambition: He grasped at power",
+     "Distance: He stayed apart from people"
+    ],
+    "answer": 0,
+    "explain": "The hymn moves from the form of God to the form of a servant."
+   },
+   {
+    "q": "Which prophet’s words does “every knee should bow” echo?",
+    "options": [
+     "Isaiah",
+     "Jeremiah",
+     "Amos"
+    ],
+    "answer": 0,
+    "explain": "“Every knee will bow before Me” (Isaiah 45:23)."
+   }
+  ],
+  "cloze": [
+   {
+    "text": "Let this ___ be in you which was also in Christ Jesus:",
+    "answer": "mind",
+    "distractors": [
+     "heart",
+     "love"
+    ]
+   },
+   {
+    "text": "but ___ Himself,",
+    "answer": "emptied",
+    "distractors": [
+     "gave",
+     "offered"
+    ]
+   },
+   {
+    "text": "taking the form of a ___,",
+    "answer": "servant",
+    "distractors": [
+     "stranger",
+     "shepherd"
+    ]
+   },
+   {
+    "text": "and became obedient to ___—",
+    "answer": "death",
+    "distractors": [
+     "God",
+     "love"
+    ]
+   },
+   {
+    "text": "and every tongue confess that Jesus Christ is ___,",
+    "answer": "Lord",
+    "distractors": [
+     "King",
+     "risen"
+    ]
+   }
+  ],
+  "order": [
+   "Let this mind be in you which was also in Christ Jesus",
+   "Who, existing in the form of God",
+   "did not consider equality with God something to be grasped",
+   "but emptied Himself, taking the form of a servant",
+   "He humbled Himself and became obedient to death",
+   "Therefore God exalted Him to the highest place",
+   "that at the name of Jesus every knee should bow",
+   "and every tongue confess that Jesus Christ is Lord"
+  ],
+  "carry": [
+   {
+    "line": "Let this mind be in you which was also in Christ Jesus",
+    "question": "What would humility look like in one conversation today?"
+   },
+   {
+    "line": "taking the form of a servant",
+    "question": "How could I serve someone today without being asked?"
+   },
+   {
+    "line": "He humbled Himself",
+    "question": "Where could I let go of needing to be first?"
+   }
+  ]
+ },
+ {
+  "id": "rejoice-in-the-lord",
+  "week": 49,
+  "draft": true,
+  "title": "Rejoice in the Lord",
+  "ref": "Philippians 4:4–7",
+  "settle": "Paul is “in chains for Christ” as he writes (Philippians 1:13). He has just urged two women of the church, Euodia and Syntyche, “to agree with each other in the Lord” (Philippians 4:2).",
+  "notes": [
+   {
+    "phrase": "Rejoice in the Lord always.",
+    "text": "Paul writes this from prison. The joy he means is not a feeling on demand but a confidence rooted “in the Lord,” which circumstances cannot take away. A few lines later he says, “I have learned to be content regardless of my circumstances” (Philippians 4:11).",
+    "sources": [
+     "Philippians 4:11"
+    ]
+   },
+   {
+    "phrase": "Let your gentleness be apparent to all.",
+    "text": "“Gentleness” (epieikēs) suggests being reasonable and not insisting on your own way. “To all” means everyone, not only fellow believers.",
+    "sources": []
+   },
+   {
+    "phrase": "The Lord is near.",
+    "text": "This can mean near in time, coming soon, or near in place, close at hand. Both may be meant. The psalm says, “The LORD is near to all who call on Him” (Psalm 145:18).",
+    "sources": [
+     "Psalm 145:18"
+    ]
+   },
+   {
+    "phrase": "Be anxious for nothing",
+    "text": "“Be anxious” is merimnaō, to worry, the word Jesus uses in “do not worry about your life” (Matthew 6:25). Paul’s answer to worry is not willpower but prayer.",
+    "sources": [
+     "Matthew 6:25"
+    ]
+   },
+   {
+    "phrase": "with thanksgiving, present your requests to God",
+    "text": "Thanks comes along with the requests, not only after the answers. Nothing is too small to bring: “in everything.”",
+    "sources": []
+   },
+   {
+    "phrase": "the peace of God, which surpasses all understanding, will guard your hearts",
+    "kind": "care",
+    "text": "These verses are a comfort, not a diagnosis. Anxiety disorders and depression are real health conditions, not signs of weak faith, and prayer belongs together with good medical and counseling care. The promise is that God’s peace will “guard” (phroureō), like a sentry keeping watch, not that every hard feeling will vanish.",
+    "sources": []
+   }
+  ],
+  "check": [
+   {
+    "q": "Where was Paul when he wrote “Rejoice in the Lord always”?",
+    "options": [
+     "In chains, as a prisoner",
+     "Traveling freely by ship",
+     "At home in Jerusalem"
+    ],
+    "answer": 0,
+    "explain": "He was “in chains for Christ” (Philippians 1:13)."
+   },
+   {
+    "q": "What does Paul offer in place of anxiety?",
+    "options": [
+     "Prayer, with thanksgiving",
+     "Trying harder not to feel it",
+     "Keeping busy"
+    ],
+    "answer": 0,
+    "explain": "“In everything, by prayer and petition, with thanksgiving, present your requests to God.”"
+   }
+  ],
+  "cloze": [
+   {
+    "text": "Rejoice in the Lord ___.",
+    "answer": "always",
+    "distractors": [
+     "daily",
+     "together"
+    ]
+   },
+   {
+    "text": "Let your ___ be apparent to all.",
+    "answer": "gentleness",
+    "distractors": [
+     "kindness",
+     "goodness"
+    ]
+   },
+   {
+    "text": "The Lord is ___.",
+    "answer": "near",
+    "distractors": [
+     "good",
+     "here"
+    ]
+   },
+   {
+    "text": "Be ___ for nothing,",
+    "answer": "anxious",
+    "distractors": [
+     "afraid",
+     "sorry"
+    ]
+   },
+   {
+    "text": "And the peace of God, which surpasses all ___,",
+    "answer": "understanding",
+    "distractors": [
+     "knowledge",
+     "wisdom"
+    ]
+   }
+  ],
+  "order": [
+   "Rejoice in the Lord always",
+   "Let your gentleness be apparent to all",
+   "The Lord is near",
+   "Be anxious for nothing",
+   "but in everything, by prayer and petition, with thanksgiving",
+   "present your requests to God",
+   "And the peace of God, which surpasses all understanding",
+   "will guard your hearts and your minds in Christ Jesus"
+  ],
+  "carry": [
+   {
+    "line": "Rejoice in the Lord always.",
+    "question": "What is one gift I could thank God for today, even in a hard moment?"
+   },
+   {
+    "line": "The Lord is near.",
+    "question": "Where do I need to remember that God is close today?"
+   },
+   {
+    "line": "by prayer and petition, with thanksgiving, present your requests to God",
+    "question": "What worry could I turn into a prayer right now?"
+   }
+  ]
+ },
+ {
+  "id": "clothe-yourselves",
+  "week": 50,
+  "draft": true,
+  "title": "Clothe Yourselves with Love",
+  "ref": "Colossians 3:12–14",
+  "settle": "This letter bears Paul’s name; scholars differ on whether he wrote it himself or a close follower wrote in his name. It has just said that in Christ “there is no Greek or Jew, circumcised or uncircumcised, barbarian, Scythian, slave, or free” (Colossians 3:11). Now it describes how such a mixed community can live together.",
+  "notes": [
+   {
+    "phrase": "Therefore, as the elect of God, holy and beloved",
+    "text": "The call begins with who you already are: chosen, holy, and loved. The way of life that follows grows out of being loved, not the other way around.",
+    "sources": []
+   },
+   {
+    "phrase": "clothe yourselves with hearts of compassion",
+    "text": "The letter has just spoken of putting on “the new self” (Colossians 3:10), and Galatians says the baptized “have clothed yourselves with Christ” (Galatians 3:27). “Hearts of compassion” translates a word for the inner organs, where Greek speakers placed deep feeling: compassion felt in the gut.",
+    "sources": [
+     "Colossians 3:10",
+     "Galatians 3:27"
+    ]
+   },
+   {
+    "phrase": "kindness, humility, gentleness, and patience",
+    "text": "Kindness, gentleness, and patience are also in the fruit of the Spirit (Galatians 5:22–23, week 14). “Humility” is the word in Philippians 2:3, just before the hymn of week 48. Like clothes, these are put on day by day.",
+    "sources": [
+     "Galatians 5:22–23",
+     "Philippians 2:3"
+    ]
+   },
+   {
+    "phrase": "Bear with one another and forgive any complaint you may have against someone else",
+    "text": "Bearing with each other means making room for differences and annoyances, in a church of very different people (Colossians 3:11). When Peter asked how often to forgive, Jesus answered, “not just seven times, but seventy-seven times!” (Matthew 18:22).",
+    "sources": [
+     "Matthew 18:21–22"
+    ]
+   },
+   {
+    "phrase": "put on love, which is the bond of perfect unity",
+    "text": "“Bond” (sundesmos) is something that ties things together. Love is the last garment, the one that holds all the others in place.",
+    "sources": []
+   },
+   {
+    "phrase": "Forgive as the Lord forgave you.",
+    "kind": "care",
+    "text": "Forgiveness is not the same as excusing harm, keeping silent about abuse, or staying in danger. It can take time, and it can go together with boundaries and with seeking justice. The measure, “as the Lord forgave you,” begins with what we have received.",
+    "sources": []
+   }
+  ],
+  "check": [
+   {
+    "q": "What holds all the other virtues together?",
+    "options": [
+     "Love, the bond of perfect unity",
+     "Patience",
+     "Humility"
+    ],
+    "answer": 0,
+    "explain": "“Over all these virtues put on love.”"
+   },
+   {
+    "q": "What picture does the passage use for practicing these virtues?",
+    "options": [
+     "Putting on clothes",
+     "Planting a garden",
+     "Building a house"
+    ],
+    "answer": 0,
+    "explain": "“Clothe yourselves… put on love.”"
+   }
+  ],
+  "cloze": [
+   {
+    "text": "clothe yourselves with hearts of ___,",
+    "answer": "compassion",
+    "distractors": [
+     "mercy",
+     "courage"
+    ]
+   },
+   {
+    "text": "kindness, ___, gentleness, and patience.",
+    "answer": "humility",
+    "distractors": [
+     "honesty",
+     "wisdom"
+    ]
+   },
+   {
+    "text": "Bear with one another and ___ any complaint",
+    "answer": "forgive",
+    "distractors": [
+     "settle",
+     "forget"
+    ]
+   },
+   {
+    "text": "Forgive as the Lord ___ you.",
+    "answer": "forgave",
+    "distractors": [
+     "loved",
+     "taught"
+    ]
+   },
+   {
+    "text": "And over all these virtues put on ___,",
+    "answer": "love",
+    "distractors": [
+     "peace",
+     "faith"
+    ]
+   }
+  ],
+  "order": [
+   "Therefore, as the elect of God, holy and beloved",
+   "clothe yourselves with hearts of compassion",
+   "kindness, humility, gentleness, and patience",
+   "Bear with one another",
+   "and forgive any complaint you may have against someone else",
+   "Forgive as the Lord forgave you",
+   "And over all these virtues put on love",
+   "which is the bond of perfect unity"
+  ],
+  "carry": [
+   {
+    "line": "clothe yourselves with hearts of compassion",
+    "question": "What could I put on today, along with my clothes?"
+   },
+   {
+    "line": "Bear with one another",
+    "question": "With whom could I be more patient today?"
+   },
+   {
+    "line": "over all these virtues put on love",
+    "question": "How could love hold my day together?"
+   }
+  ]
+ },
+ {
+  "id": "let-us-love",
+  "week": 51,
+  "draft": true,
+  "title": "Let Us Love One Another",
+  "ref": "1 John 4:7–12",
+  "settle": "This letter, long linked with John’s Gospel, was written to a community that had been through a painful split: “They went out from us” (1 John 2:19). The writer calls the readers “my little children” (1 John 2:1) and writes to them about love.",
+  "notes": [
+   {
+    "phrase": "Beloved, let us love one another",
+    "text": "“Beloved” (agapētoi) comes from the same root as “love” (agapē): the writer addresses people already loved before asking them to love. The words echo Jesus’ new commandment (John 13:34, week 42).",
+    "sources": [
+     "John 13:34"
+    ]
+   },
+   {
+    "phrase": "because love comes from God",
+    "text": "Love starts with God, not with us. “Everyone who loves… knows God”: here, knowing God shows up in how we love more than in what we can explain.",
+    "sources": []
+   },
+   {
+    "phrase": "because God is love",
+    "text": "One of the shortest descriptions of God in the Bible, and the letter says it again in verse 16. It does not say that love is God; it says that love is who God is.",
+    "sources": [
+     "1 John 4:16"
+    ]
+   },
+   {
+    "phrase": "God sent His one and only Son into the world",
+    "text": "These words echo John 3:16 (week 38), with the same word, monogenēs; the BSB footnote again gives “only begotten or unique.”",
+    "sources": [
+     "John 3:16"
+    ]
+   },
+   {
+    "phrase": "No one has ever seen God",
+    "text": "John’s Gospel says the same (John 1:18). The letter adds something striking: the unseen God “remains in us” when we love one another, using the word “remain” from the vine and the branches (week 43).",
+    "sources": [
+     "John 1:18"
+    ]
+   },
+   {
+    "phrase": "the atoning sacrifice for our sins",
+    "kind": "care",
+    "text": "The BSB footnote gives “Or as a propitiation.” Christians understand atonement in several ways: some emphasize Christ bearing the penalty for sin, and others God’s love overcoming sin and death, or Christ’s self-giving example. The verse itself puts the weight on love: “not that we loved God, but that He loved us.”",
+    "sources": []
+   }
+  ],
+  "check": [
+   {
+    "q": "According to verse 10, what is love?",
+    "options": [
+     "Not that we loved God, but that He loved us",
+     "Our love for God, offered first",
+     "Keeping every rule"
+    ],
+    "answer": 0,
+    "explain": "Love begins with God’s love for us."
+   },
+   {
+    "q": "According to verse 12, how does the unseen God remain in us?",
+    "options": [
+     "When we love one another",
+     "When we see visions",
+     "When we keep apart from others"
+    ],
+    "answer": 0,
+    "explain": "“If we love one another, God remains in us.”"
+   }
+  ],
+  "cloze": [
+   {
+    "text": "Everyone who loves has been ___ of God",
+    "answer": "born",
+    "distractors": [
+     "loved",
+     "chosen"
+    ]
+   },
+   {
+    "text": "because God is ___.",
+    "answer": "love",
+    "distractors": [
+     "near",
+     "good"
+    ]
+   },
+   {
+    "text": "so that we might ___ through Him.",
+    "answer": "live",
+    "distractors": [
+     "walk",
+     "rise"
+    ]
+   },
+   {
+    "text": "No one has ever ___ God;",
+    "answer": "seen",
+    "distractors": [
+     "known",
+     "heard"
+    ]
+   },
+   {
+    "text": "and His love is ___ in us.",
+    "answer": "perfected",
+    "distractors": [
+     "shown",
+     "found"
+    ]
+   }
+  ],
+  "order": [
+   "Beloved, let us love one another",
+   "because love comes from God",
+   "Whoever does not love does not know God",
+   "because God is love",
+   "God sent His one and only Son into the world",
+   "not that we loved God, but that He loved us",
+   "Beloved, if God so loved us, we also ought to love one another",
+   "No one has ever seen God"
+  ],
+  "carry": [
+   {
+    "line": "Beloved, let us love one another",
+    "question": "Whom could I love today, starting from being loved?"
+   },
+   {
+    "line": "God is love.",
+    "question": "How would my day change if I trusted this fully?"
+   },
+   {
+    "line": "if we love one another, God remains in us",
+    "question": "Where could someone see God through my love today?"
+   }
+  ]
+ },
+ {
+  "id": "all-things-new",
+  "week": 52,
+  "draft": true,
+  "title": "All Things New",
+  "ref": "Revelation 21:1–5",
+  "settle": "Revelation was written by a man named John, on the island of Patmos “because of the word of God” (Revelation 1:9), to churches under pressure. After many visions of struggle, the book ends with this one.",
+  "notes": [
+   {
+    "phrase": "Then I saw a new heaven and a new earth",
+    "text": "John echoes Isaiah: “I will create new heavens and a new earth” (Isaiah 65:17). “New” is kainos, the word in “new creation” (week 47). The hope is not escape from the earth but a new earth.",
+    "sources": [
+     "Isaiah 65:17"
+    ]
+   },
+   {
+    "phrase": "and the sea was no more",
+    "text": "In the Bible the sea often pictures chaos and danger: the dark “deep” of Genesis 1:2, and the beast “rising out of the sea” (Revelation 13:1). Its absence means nothing threatening is left.",
+    "sources": [
+     "Genesis 1:2",
+     "Revelation 13:1"
+    ]
+   },
+   {
+    "phrase": "the new Jerusalem, coming down out of heaven from God",
+    "text": "The city comes down. The picture is not people rising up and away, but God’s home coming to earth.",
+    "sources": []
+   },
+   {
+    "phrase": "the dwelling place of God is with man",
+    "text": "“Dwelling place” is skēnē, a tent, and “dwell” is skēnoō, to pitch a tent, the word in John 1:14: the Word “made His dwelling among us” (week 7). It fulfills an old promise: “I will make My dwelling place among you… and you will be My people” (Leviticus 26:11–12). “Man” means humankind.",
+    "sources": [
+     "John 1:14",
+     "Leviticus 26:11–12"
+    ]
+   },
+   {
+    "phrase": "He will wipe away every tear from their eyes",
+    "text": "This quotes Isaiah 25:8 (BSB footnote). God doesn’t pretend the tears never happened; God wipes them away, personally.",
+    "sources": [
+     "Isaiah 25:8"
+    ]
+   },
+   {
+    "phrase": "Behold, I make all things new.",
+    "kind": "care",
+    "text": "Revelation has often been read as a timetable for the end of the world, and its images have been used to frighten. Many readers across traditions read it instead as picture language of hope for people who were suffering. God makes “all things new,” not all new things: the world is renewed, not thrown away. That gives a reason to care for the earth and its people now.",
+    "sources": []
+   }
+  ],
+  "check": [
+   {
+    "q": "Where does the holy city come from in this vision?",
+    "options": [
+     "Down out of heaven from God",
+     "Up from the earth",
+     "Across the sea"
+    ],
+    "answer": 0,
+    "explain": "God’s home comes to earth."
+   },
+   {
+    "q": "Which prophet’s promise does “a new heaven and a new earth” echo?",
+    "options": [
+     "Isaiah",
+     "Jonah",
+     "Hosea"
+    ],
+    "answer": 0,
+    "explain": "“I will create new heavens and a new earth” (Isaiah 65:17)."
+   }
+  ],
+  "cloze": [
+   {
+    "text": "Then I saw a new heaven and a new ___,",
+    "answer": "earth",
+    "distractors": [
+     "world",
+     "city"
+    ]
+   },
+   {
+    "text": "I saw the holy city, the new ___,",
+    "answer": "Jerusalem",
+    "distractors": [
+     "Eden",
+     "Zion"
+    ]
+   },
+   {
+    "text": "Behold, the ___ place of God is with man,",
+    "answer": "dwelling",
+    "distractors": [
+     "resting",
+     "meeting"
+    ]
+   },
+   {
+    "text": "He will wipe away every ___ from their eyes,",
+    "answer": "tear",
+    "distractors": [
+     "fear",
+     "sorrow"
+    ]
+   },
+   {
+    "text": "Behold, I make all things ___.",
+    "answer": "new",
+    "distractors": [
+     "right",
+     "well"
+    ]
+   }
+  ],
+  "order": [
+   "Then I saw a new heaven and a new earth",
+   "and the sea was no more",
+   "I saw the holy city, the new Jerusalem",
+   "coming down out of heaven from God",
+   "Behold, the dwelling place of God is with man",
+   "He will wipe away every tear from their eyes",
+   "and there will be no more death",
+   "Behold, I make all things new"
+  ],
+  "carry": [
+   {
+    "line": "Behold, I make all things new.",
+    "question": "What in my life or my neighborhood needs a new beginning?"
+   },
+   {
+    "line": "He will wipe away every tear from their eyes",
+    "question": "Whose tears could I help wipe away today?"
+   },
+   {
+    "line": "the dwelling place of God is with man",
+    "question": "Where could I notice God close by today?"
+   }
+  ]
  }
 ]
