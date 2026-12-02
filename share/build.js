@@ -37,16 +37,21 @@ function decodeSlice(img, x0, x1) {
   // The passage list comes from the live app, so the handouts never drift from it.
   const live = JSON.parse(fs.readFileSync(path.join(DIR, '../app/passages.json'), 'utf8')).passages;
   const esc = t => String(t).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
-  const NUMBER = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve', 'Thirteen', 'Fourteen',
-    'Fifteen', 'Sixteen', 'Seventeen', 'Eighteen', 'Nineteen', 'Twenty', 'Twenty-one', 'Twenty-two', 'Twenty-three', 'Twenty-four', 'Twenty-five',
-    'Twenty-six', 'Twenty-seven', 'Twenty-eight'];
+  // Spells out the passage count for the heading ("Thirty-three passages"), up to ninety-nine.
+  const ONES = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve', 'Thirteen',
+    'Fourteen', 'Fifteen', 'Sixteen', 'Seventeen', 'Eighteen', 'Nineteen'];
+  const TENS = ['', '', 'Twenty', 'Thirty', 'Forty', 'Fifty', 'Sixty', 'Seventy', 'Eighty', 'Ninety'];
+  const spell = n => n < 20 ? ONES[n] : TENS[Math.floor(n / 10)] + (n % 10 ? '-' + ONES[n % 10].toLowerCase() : '');
   // Passages grouped by section of the year: each section's name, its weeks, and its titles in one flowing line.
   const SECTIONS = [[1, 14, 'Foundations'], [15, 21, 'God and Israel'], [22, 28, 'Psalms and wisdom'], [29, 35, 'The prophets’ hope'],
     [36, 44, 'The Gospels'], [45, 52, 'The church and the hope ahead']];
   const groups = SECTIONS.map(([a, z, name]) => {
     const ps = live.filter(p => p.week >= a && p.week <= z);
     if (!ps.length) return '';
-    const weeks = ps.length === 1 ? `week ${ps[0].week}` : `weeks ${ps[0].week}–${ps.at(-1).week}`;
+    // Week label lists exactly the published weeks, as compact runs: "weeks 29, 32–35".
+    const runs = [];
+    ps.forEach(p => { const r = runs.at(-1); if (r && p.week === r[1] + 1) r[1] = p.week; else runs.push([p.week, p.week]); });
+    const weeks = (ps.length === 1 ? 'week ' : 'weeks ') + runs.map(([x, y]) => x === y ? `${x}` : `${x}–${y}`).join(', ');
     return `<div class="grp"><p class="gh">${esc(name)} <span>· ${weeks}</span></p><p class="gt">${ps.map(p => `<span>${esc(p.title)}</span>`).join('<i>·</i> ')}</p></div>`;
   }).join('');
   const unplaced = live.filter(p => !SECTIONS.some(([a, z]) => p.week >= a && p.week <= z));
@@ -55,7 +60,7 @@ function decodeSlice(img, x0, x1) {
   for (const job of JOBS) {
     const html = fs.readFileSync(path.join(DIR, job.src), 'utf8').replace('<!--QR-->', svg)
       .replace('<!--PASSAGES-->', groups)
-      .replace('<!--COUNT-->', NUMBER[live.length] || String(live.length));
+      .replace('<!--COUNT-->', spell(live.length));
     const tmp = path.join(DIR, '.built-' + job.src);
     fs.writeFileSync(tmp, html);
     const page = await browser.newPage({viewport: {width: job.width, height: job.height}, deviceScaleFactor: 2});

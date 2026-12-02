@@ -7062,7 +7062,11 @@
      "Be still and know that I am God",
      "I will be exalted among the nations",
      "The LORD of Hosts is with us"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
@@ -8227,6 +8231,1499 @@
      "review": {
       "status": "approved",
       "reviewed": "2026-12-01"
+     }
+    }
+   ]
+  },
+  {
+   "id": "swords-into-plowshares",
+   "week": 29,
+   "draft": false,
+   "title": "Swords into Plowshares",
+   "ref": "Isaiah 2:2–4",
+   "leadIn": null,
+   "superscription": null,
+   "settle": "Isaiah opens a vision “concerning Judah and Jerusalem” (Isaiah 2:1): a picture of the world as it could be. Micah gives almost the same words (Micah 4:1–3).",
+   "verses": [
+    {
+     "v": 2,
+     "lines": [
+      [
+       1,
+       "In the last days the mountain of the house of the LORD"
+      ],
+      [
+       2,
+       "will be established as the chief of the mountains;"
+      ],
+      [
+       1,
+       "it will be raised above the hills,"
+      ],
+      [
+       2,
+       "and all nations will stream to it."
+      ]
+     ],
+     "notes": []
+    },
+    {
+     "v": 3,
+     "lines": [
+      [
+       1,
+       "And many peoples will come and say:"
+      ],
+      [
+       1,
+       "“Come, let us go up to the mountain of the LORD,"
+      ],
+      [
+       2,
+       "to the house of the God of Jacob."
+      ],
+      [
+       1,
+       "He will teach us His ways"
+      ],
+      [
+       2,
+       "so that we may walk in His paths.”"
+      ],
+      [
+       1,
+       "For the law will go forth from Zion,"
+      ],
+      [
+       2,
+       "and the word of the LORD from Jerusalem."
+      ]
+     ],
+     "notes": []
+    },
+    {
+     "v": 4,
+     "lines": [
+      [
+       1,
+       "Then He will judge between the nations"
+      ],
+      [
+       2,
+       "and arbitrate for many peoples."
+      ],
+      [
+       1,
+       "They will beat their swords into plowshares"
+      ],
+      [
+       2,
+       "and their spears into pruning hooks."
+      ],
+      [
+       1,
+       "Nation will no longer take up the sword against nation,"
+      ],
+      [
+       2,
+       "nor train anymore for war."
+      ]
+     ],
+     "notes": []
+    }
+   ],
+   "notes": [
+    {
+     "id": "swords-into-plowshares/note/1",
+     "phrase": "In the last days the mountain of the house of the LORD",
+     "text": "The temple mount in Jerusalem was not an especially high hill. In this vision it becomes “the chief of the mountains,” not by height but because the world comes there to learn.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "swords-into-plowshares/note/2",
+     "phrase": "and all nations will stream to it",
+     "text": "Water flows downhill; here the nations flow uphill. People are drawn toward God’s teaching, not forced.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "swords-into-plowshares/note/3",
+     "phrase": "He will teach us His ways so that we may walk in His paths",
+     "text": "The nations come as students. Peace begins with learning a different way to live.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "swords-into-plowshares/note/4",
+     "phrase": "Then He will judge between the nations",
+     "text": "“Judge” here means to settle disputes, as an arbiter would. When conflicts are resolved fairly, weapons are no longer needed.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "swords-into-plowshares/note/5",
+     "phrase": "They will beat their swords into plowshares",
+     "text": "Weapons are not just destroyed but remade into farm tools: the metal of war becomes the means of feeding people. The prophet Joel turns the image around in a call to battle, “Beat your plowshares into swords” (Joel 3:10); Isaiah’s vision points the other way.",
+     "sources": [
+      "Joel 3:10"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "swords-into-plowshares/note/6",
+     "phrase": "nor train anymore for war",
+     "kind": "care",
+     "text": "This is a vision of the future, not yet the world we live in, and Christians disagree about how it should shape life now: some refuse all violence, while others see it as a hope beyond present duties. Either way, it names God’s goal, a world that no longer learns war.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    }
+   ],
+   "check": [
+    {
+     "id": "swords-into-plowshares/check/1",
+     "q": "What do the nations do with their swords?",
+     "options": [
+      "Beat them into plowshares",
+      "Bury them in the ground",
+      "Give them to the king"
+     ],
+     "answer": 0,
+     "explain": "Weapons become farm tools: the metal of war is used to grow food.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "swords-into-plowshares/check/2",
+     "q": "Which other prophet gives almost the same words?",
+     "options": [
+      "Micah",
+      "Amos",
+      "Jonah"
+     ],
+     "answer": 0,
+     "explain": "Micah 4:1–3 repeats this vision almost word for word.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    }
+   ],
+   "cloze": [
+    {
+     "id": "swords-into-plowshares/cloze/1",
+     "text": "and all nations will ___ to it.",
+     "answer": "stream",
+     "distractors": [
+      "come",
+      "bow"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "swords-into-plowshares/cloze/2",
+     "text": "He will teach us His ___",
+     "answer": "ways",
+     "distractors": [
+      "laws",
+      "words"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "swords-into-plowshares/cloze/3",
+     "text": "so that we may walk in His ___.",
+     "answer": "paths",
+     "distractors": [
+      "light",
+      "truth"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "swords-into-plowshares/cloze/4",
+     "text": "They will beat their swords into ___",
+     "answer": "plowshares",
+     "distractors": [
+      "shovels",
+      "anchors"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "swords-into-plowshares/cloze/5",
+     "text": "nor train anymore for ___.",
+     "answer": "war",
+     "distractors": [
+      "battle",
+      "harm"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    }
+   ],
+   "order": {
+    "id": "swords-into-plowshares/order/1",
+    "phrases": [
+     "In the last days the mountain of the house of the LORD",
+     "will be established as the chief of the mountains",
+     "and all nations will stream to it",
+     "Come, let us go up to the mountain of the LORD",
+     "He will teach us His ways",
+     "They will beat their swords into plowshares",
+     "and their spears into pruning hooks",
+     "Nation will no longer take up the sword against nation"
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
+   },
+   "carry": [
+    {
+     "id": "swords-into-plowshares/carry/1",
+     "line": "They will beat their swords into plowshares",
+     "question": "What could I turn from a weapon into a tool today, even a word?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "swords-into-plowshares/carry/2",
+     "line": "He will teach us His ways",
+     "question": "What might God be trying to teach me this week?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "swords-into-plowshares/carry/3",
+     "line": "nor train anymore for war",
+     "question": "Where could I lower my guard and make peace today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "called-by-name",
+   "week": 32,
+   "draft": false,
+   "title": "Called by Name",
+   "ref": "Isaiah 43:1–3",
+   "leadIn": null,
+   "superscription": null,
+   "settle": "These words speak to Israel in exile, with Babylon named a few verses later (Isaiah 43:14). The chapter before ends with the people in flames and not understanding (Isaiah 42:25). Then comes “But now.”",
+   "verses": [
+    {
+     "v": 1,
+     "lines": [
+      [
+       1,
+       "But now this is what the LORD says—"
+      ],
+      [
+       2,
+       "He who created you, O Jacob,"
+      ],
+      [
+       2,
+       "and He who formed you, O Israel:"
+      ],
+      [
+       1,
+       "“Do not fear, for I have redeemed you;"
+      ],
+      [
+       2,
+       "I have called you by your name; you are Mine!"
+      ]
+     ],
+     "notes": []
+    },
+    {
+     "v": 2,
+     "lines": [
+      [
+       1,
+       "When you pass through the waters,"
+      ],
+      [
+       2,
+       "I will be with you;"
+      ],
+      [
+       1,
+       "and when you go through the rivers,"
+      ],
+      [
+       2,
+       "they will not overwhelm you."
+      ],
+      [
+       1,
+       "When you walk through the fire,"
+      ],
+      [
+       2,
+       "you will not be scorched;"
+      ],
+      [
+       2,
+       "the flames will not set you ablaze."
+      ]
+     ],
+     "notes": []
+    },
+    {
+     "v": 3,
+     "lines": [
+      [
+       1,
+       "For I am the LORD your God,"
+      ],
+      [
+       2,
+       "the Holy One of Israel, your Savior;"
+      ],
+      [
+       1,
+       "I give Egypt for your ransom,"
+      ],
+      [
+       2,
+       "Cush and Seba in your place."
+      ]
+     ],
+     "notes": [
+      "That is, the upper Nile region"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "id": "called-by-name/note/1",
+     "phrase": "He who created you, O Jacob, and He who formed you, O Israel",
+     "text": "“Created” and “formed” are the verbs of Genesis 1 and 2 (Genesis 2:7). The God who made the world speaks to the people as their own maker.",
+     "sources": [
+      "Genesis 2:7"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "called-by-name/note/2",
+     "phrase": "Do not fear, for I have redeemed you",
+     "text": "“Redeem” is the work of the kinsman-redeemer: the relative who buys back family land or frees family from slavery, as Boaz does in Ruth (Ruth 4:14). God acts as Israel’s next of kin.",
+     "sources": [
+      "Ruth 4:14"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "called-by-name/note/3",
+     "phrase": "I have called you by your name; you are Mine!",
+     "text": "To be called by name is to be known personally, not counted in a crowd. “You are Mine” is the language of belonging.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "called-by-name/note/4",
+     "phrase": "When you pass through the waters, I will be with you",
+     "text": "God does not promise there will be no waters or fire, only presence in them. The waters may recall Israel crossing the sea out of Egypt.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "called-by-name/note/5",
+     "phrase": "the Holy One of Israel, your Savior",
+     "text": "“The Holy One of Israel” appears 26 times in Isaiah, and only 6 times in the rest of the Bible. Here the Holy One is also the Savior who comes close.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "called-by-name/note/6",
+     "phrase": "I give Egypt for your ransom, Cush and Seba in your place",
+     "kind": "care",
+     "text": "This line is hard: other nations seem to be given up in Israel’s place. It is poetry about how precious Israel is (“you are precious and honored in My sight,” Isaiah 43:4), not a ranking of whose lives matter. Elsewhere Isaiah’s hope reaches every nation (Isaiah 2:2, week 29).",
+     "sources": [
+      "Isaiah 43:4",
+      "Isaiah 2:2"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    }
+   ],
+   "check": [
+    {
+     "id": "called-by-name/check/1",
+     "q": "What does “redeem” mean in Hebrew here?",
+     "options": [
+      "To act as next of kin who buys back or frees family",
+      "To judge a case",
+      "To build a house"
+     ],
+     "answer": 0,
+     "explain": "It is the kinsman-redeemer’s word, as with Boaz in the book of Ruth.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "called-by-name/check/2",
+     "q": "What does God promise about the waters and the fire?",
+     "options": [
+      "“I will be with you” in them",
+      "That they will never come",
+      "That they will be short"
+     ],
+     "answer": 0,
+     "explain": "The promise is presence, not a life without trouble.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    }
+   ],
+   "cloze": [
+    {
+     "id": "called-by-name/cloze/1",
+     "text": "He who ___ you, O Jacob,",
+     "answer": "created",
+     "distractors": [
+      "called",
+      "chosen"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "called-by-name/cloze/2",
+     "text": "Do not fear, for I have ___ you;",
+     "answer": "redeemed",
+     "distractors": [
+      "forgiven",
+      "chosen"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "called-by-name/cloze/3",
+     "text": "I have called you by your ___; you are Mine!",
+     "answer": "name",
+     "distractors": [
+      "side",
+      "grace"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "called-by-name/cloze/4",
+     "text": "When you pass through the ___,",
+     "answer": "waters",
+     "distractors": [
+      "valley",
+      "desert"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "called-by-name/cloze/5",
+     "text": "When you walk through the ___,",
+     "answer": "fire",
+     "distractors": [
+      "storm",
+      "night"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    }
+   ],
+   "order": {
+    "id": "called-by-name/order/1",
+    "phrases": [
+     "He who created you, O Jacob",
+     "and He who formed you, O Israel",
+     "Do not fear, for I have redeemed you",
+     "I have called you by your name; you are Mine!",
+     "When you pass through the waters",
+     "I will be with you",
+     "When you walk through the fire",
+     "the Holy One of Israel, your Savior"
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
+   },
+   "carry": [
+    {
+     "id": "called-by-name/carry/1",
+     "line": "I have called you by your name; you are Mine!",
+     "question": "Who could I call by name today and remind they belong?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "called-by-name/carry/2",
+     "line": "When you pass through the waters, I will be with you",
+     "question": "What deep water am I passing through, and can I trust I’m not alone?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "called-by-name/carry/3",
+     "line": "Do not fear",
+     "question": "What fear could I name and hand over today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-covenant",
+   "week": 33,
+   "draft": false,
+   "title": "A New Covenant",
+   "ref": "Jeremiah 31:31–33",
+   "leadIn": null,
+   "superscription": null,
+   "settle": "Jeremiah lived through the fall of Jerusalem and the exile. In the middle of that disaster, these chapters promise restoration: “the days are coming, declares the LORD, when I will restore from captivity My people” (Jeremiah 30:3).",
+   "verses": [
+    {
+     "v": 31,
+     "lines": [
+      [
+       1,
+       "Behold, the days are coming, declares the LORD,"
+      ],
+      [
+       2,
+       "when I will make a new covenant"
+      ],
+      [
+       1,
+       "with the house of Israel"
+      ],
+      [
+       2,
+       "and with the house of Judah."
+      ]
+     ],
+     "notes": []
+    },
+    {
+     "v": 32,
+     "lines": [
+      [
+       1,
+       "It will not be like the covenant"
+      ],
+      [
+       2,
+       "I made with their fathers"
+      ],
+      [
+       1,
+       "when I took them by the hand"
+      ],
+      [
+       2,
+       "to lead them out of the land of Egypt—"
+      ],
+      [
+       1,
+       "a covenant they broke,"
+      ],
+      [
+       2,
+       "though I was a husband to them,”"
+      ],
+      [
+       1,
+       "declares the LORD."
+      ]
+     ],
+     "notes": [
+      "Hebrew; LXX for they did not abide in My covenant, and I disregarded them; see also Syriac."
+     ]
+    },
+    {
+     "v": 33,
+     "lines": [
+      [
+       1,
+       "“But this is the covenant I will make with the house of Israel"
+      ],
+      [
+       2,
+       "after those days, declares the LORD."
+      ],
+      [
+       1,
+       "I will put My law in their minds"
+      ],
+      [
+       2,
+       "and inscribe it on their hearts."
+      ],
+      [
+       1,
+       "And I will be their God,"
+      ],
+      [
+       2,
+       "and they will be My people."
+      ]
+     ],
+     "notes": []
+    }
+   ],
+   "notes": [
+    {
+     "id": "new-covenant/note/1",
+     "phrase": "Behold, the days are coming, declares the LORD",
+     "text": "The promise looks ahead from a time of ruin. “Declares the LORD” comes three times in three verses, marking this as God’s own word.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "new-covenant/note/2",
+     "phrase": "with the house of Israel and with the house of Judah",
+     "text": "The covenant is promised to the whole people, the divided kingdoms of Israel and Judah together.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "new-covenant/note/3",
+     "phrase": "a covenant they broke, though I was a husband to them",
+     "text": "God’s faithfulness is pictured as a marriage, and the broken covenant as a broken marriage. The ancient Greek translation reads this line differently, as the BSB footnote notes.",
+     "sources": [
+      "BSB footnote on Jeremiah 31:32"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "new-covenant/note/4",
+     "phrase": "I will put My law in their minds and inscribe it on their hearts",
+     "text": "The law is not thrown out; it is written on the heart. God’s teaching becomes part of who people are.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "new-covenant/note/5",
+     "phrase": "And I will be their God, and they will be My people",
+     "text": "This is the covenant’s oldest promise, repeated through Israel’s story (compare Exodus 19:5–6). The next verse adds, “they will all know Me,” and “I will forgive their iniquities and will remember their sins no more” (Jeremiah 31:34).",
+     "sources": [
+      "Exodus 19:5–6",
+      "Jeremiah 31:34"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "new-covenant/note/6",
+     "phrase": "when I will make a new covenant",
+     "kind": "care",
+     "text": "Hebrews quotes this passage and says the new covenant makes the first one “obsolete” (Hebrews 8:8, 13), and for centuries Christians read it as God replacing the Jewish people. Paul writes that “God’s gifts and His call are irrevocable” (Romans 11:29), and many churches today affirm that God’s covenant with the Jewish people endures. Jeremiah’s promise is spoken to the house of Israel and the house of Judah.",
+     "sources": [
+      "Hebrews 8:8, 13",
+      "Romans 11:29"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    }
+   ],
+   "check": [
+    {
+     "id": "new-covenant/check/1",
+     "q": "Where does God promise to write the law?",
+     "options": [
+      "On their hearts",
+      "On new stone tablets",
+      "On the temple walls"
+     ],
+     "answer": 0,
+     "explain": "“I will put My law in their minds and inscribe it on their hearts.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "new-covenant/check/2",
+     "q": "To whom is the new covenant promised in Jeremiah?",
+     "options": [
+      "The house of Israel and the house of Judah",
+      "Only the priests",
+      "Only the nations outside Israel"
+     ],
+     "answer": 0,
+     "explain": "The promise is spoken to the whole people of Israel and Judah.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    }
+   ],
+   "cloze": [
+    {
+     "id": "new-covenant/cloze/1",
+     "text": "when I will make a new ___",
+     "answer": "covenant",
+     "distractors": [
+      "temple",
+      "kingdom"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "new-covenant/cloze/2",
+     "text": "when I took them by the ___",
+     "answer": "hand",
+     "distractors": [
+      "arm",
+      "word"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "new-covenant/cloze/3",
+     "text": "I will put My ___ in their minds",
+     "answer": "law",
+     "distractors": [
+      "word",
+      "spirit"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "new-covenant/cloze/4",
+     "text": "and inscribe it on their ___.",
+     "answer": "hearts",
+     "distractors": [
+      "hands",
+      "doors"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "new-covenant/cloze/5",
+     "text": "And I will be their God, and they will be My ___.",
+     "answer": "people",
+     "distractors": [
+      "children",
+      "flock"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    }
+   ],
+   "order": {
+    "id": "new-covenant/order/1",
+    "phrases": [
+     "Behold, the days are coming",
+     "when I will make a new covenant",
+     "with the house of Israel",
+     "It will not be like the covenant",
+     "I made with their fathers",
+     "I will put My law in their minds",
+     "and inscribe it on their hearts",
+     "And I will be their God"
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
+   },
+   "carry": [
+    {
+     "id": "new-covenant/carry/1",
+     "line": "inscribe it on their hearts",
+     "question": "What part of God’s way do I want written on my heart, not just in my head?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "new-covenant/carry/2",
+     "line": "I will be their God, and they will be My people",
+     "question": "Where do I most need to remember I belong to God?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "new-covenant/carry/3",
+     "line": "a new covenant",
+     "question": "Where could I use a fresh start, and could I ask for one?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "loving-devotion",
+   "week": 34,
+   "draft": false,
+   "title": "The LORD’s Loving Devotion",
+   "ref": "Lamentations 3:22–24",
+   "leadIn": null,
+   "superscription": null,
+   "settle": "Lamentations mourns the fall of Jerusalem: “How lonely lies the city, once so full of people!” (Lamentations 1:1). Just before these verses the poet says, “Yet I call this to mind, and therefore I have hope” (Lamentations 3:21).",
+   "verses": [
+    {
+     "v": 22,
+     "lines": [
+      [
+       1,
+       "Because of the loving devotion of the LORD we are not consumed,"
+      ],
+      [
+       2,
+       "for His mercies never fail."
+      ]
+     ],
+     "notes": [
+      "Forms of the Hebrew chesed are translated here and in most cases throughout the Scriptures as loving devotion; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant."
+     ]
+    },
+    {
+     "v": 23,
+     "lines": [
+      [
+       1,
+       "They are new every morning;"
+      ],
+      [
+       2,
+       "great is Your faithfulness!"
+      ]
+     ],
+     "notes": []
+    },
+    {
+     "v": 24,
+     "lines": [
+      [
+       1,
+       "“The LORD is my portion,” says my soul,"
+      ],
+      [
+       2,
+       "“therefore I will hope in Him.”"
+      ]
+     ],
+     "notes": []
+    }
+   ],
+   "notes": [
+    {
+     "id": "loving-devotion/note/1",
+     "phrase": "Because of the loving devotion of the LORD we are not consumed",
+     "text": "“Loving devotion” is hesed, God’s steadfast love. The BSB’s own footnote explains that its meaning includes love, goodness, kindness, faithfulness, mercy, and loyalty to a covenant.",
+     "sources": [
+      "BSB footnote on Lamentations 3:22"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "loving-devotion/note/2",
+     "phrase": "for His mercies never fail",
+     "text": "The Hebrew word for “mercies” is related to the word for womb: a love as close as a mother’s.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "loving-devotion/note/3",
+     "phrase": "They are new every morning",
+     "text": "“New” here is the same Hebrew word as in Jeremiah’s “new covenant” (week 33). God’s mercy doesn’t run out overnight; each morning brings a fresh supply.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "loving-devotion/note/4",
+     "phrase": "great is Your faithfulness!",
+     "text": "Here the poet turns from speaking about God to speaking to God. In the middle of grief, the lament becomes a prayer.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "loving-devotion/note/5",
+     "phrase": "The LORD is my portion",
+     "text": "A portion was a share of land, a family’s inheritance. The priests had no land; God told Aaron, “I am your portion” (Numbers 18:20). To call the LORD your portion is to say that even if everything else is lost, this remains.",
+     "sources": [
+      "Numbers 18:20"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "loving-devotion/note/6",
+     "phrase": "therefore I will hope in Him",
+     "kind": "care",
+     "text": "These verses sit in the middle of a book of grief, and the laments go on after them. Hope here does not cancel sorrow or hurry past it; the word for “hope” also means to wait. The poem is alphabetical, and each of these three verses begins with the same Hebrew letter, as if grief were being given order, one letter at a time.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    }
+   ],
+   "check": [
+    {
+     "id": "loving-devotion/check/1",
+     "q": "What does the BSB footnote say hesed includes?",
+     "options": [
+      "Love, goodness, kindness, faithfulness, mercy, and covenant loyalty",
+      "Only forgiveness",
+      "Only judgment"
+     ],
+     "answer": 0,
+     "explain": "The footnote gives the whole range of meaning behind “loving devotion.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "loving-devotion/check/2",
+     "q": "What was a “portion”?",
+     "options": [
+      "A share of land, a family’s inheritance",
+      "A serving of bread",
+      "A part of the temple"
+     ],
+     "answer": 0,
+     "explain": "The priests had no land; God was their portion (Numbers 18:20).",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    }
+   ],
+   "cloze": [
+    {
+     "id": "loving-devotion/cloze/1",
+     "text": "Because of the loving devotion of the LORD we are not ___,",
+     "answer": "consumed",
+     "distractors": [
+      "forgotten",
+      "afraid"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "loving-devotion/cloze/2",
+     "text": "for His mercies never ___.",
+     "answer": "fail",
+     "distractors": [
+      "end",
+      "change"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "loving-devotion/cloze/3",
+     "text": "They are new every ___;",
+     "answer": "morning",
+     "distractors": [
+      "evening",
+      "hour"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "loving-devotion/cloze/4",
+     "text": "great is Your ___!",
+     "answer": "faithfulness",
+     "distractors": [
+      "goodness",
+      "mercy"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "loving-devotion/cloze/5",
+     "text": "The LORD is my ___,",
+     "answer": "portion",
+     "distractors": [
+      "shepherd",
+      "strength"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    }
+   ],
+   "order": {
+    "id": "loving-devotion/order/1",
+    "phrases": [
+     "Because of the loving devotion of the LORD",
+     "we are not consumed",
+     "for His mercies never fail",
+     "They are new every morning",
+     "great is Your faithfulness!",
+     "The LORD is my portion",
+     "says my soul",
+     "therefore I will hope in Him"
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
+   },
+   "carry": [
+    {
+     "id": "loving-devotion/carry/1",
+     "line": "They are new every morning",
+     "question": "What new mercy could I notice this morning, or tomorrow morning?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "loving-devotion/carry/2",
+     "line": "great is Your faithfulness!",
+     "question": "Where has God been faithful to me, even in a hard season?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "loving-devotion/carry/3",
+     "line": "The LORD is my portion",
+     "question": "If I lost much, what would remain?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "let-justice-roll",
+   "week": 35,
+   "draft": false,
+   "title": "Let Justice Roll",
+   "ref": "Amos 5:21–24",
+   "leadIn": null,
+   "superscription": null,
+   "settle": "Amos was a herdsman and a tender of fig trees whom God sent to prophesy to Israel (Amos 7:14–15). He spoke in a time when the needy were sold “for a pair of sandals” (Amos 2:6).",
+   "verses": [
+    {
+     "v": 21,
+     "lines": [
+      [
+       1,
+       "I hate, I despise your feasts!"
+      ],
+      [
+       2,
+       "I cannot stand the stench of your solemn assemblies."
+      ]
+     ],
+     "notes": []
+    },
+    {
+     "v": 22,
+     "lines": [
+      [
+       1,
+       "Even though you offer Me burnt offerings and grain offerings,"
+      ],
+      [
+       2,
+       "I will not accept them;"
+      ],
+      [
+       1,
+       "for your peace offerings of fattened cattle"
+      ],
+      [
+       2,
+       "I will have no regard."
+      ]
+     ],
+     "notes": []
+    },
+    {
+     "v": 23,
+     "lines": [
+      [
+       1,
+       "Take away from Me the noise of your songs!"
+      ],
+      [
+       2,
+       "I will not listen to the music of your harps."
+      ]
+     ],
+     "notes": []
+    },
+    {
+     "v": 24,
+     "lines": [
+      [
+       1,
+       "But let justice roll on like a river,"
+      ],
+      [
+       2,
+       "and righteousness like an ever-flowing stream."
+      ]
+     ],
+     "notes": []
+    }
+   ],
+   "notes": [
+    {
+     "id": "let-justice-roll/note/1",
+     "phrase": "I hate, I despise your feasts!",
+     "text": "The words are shocking: God rejects Israel’s own festivals. The trouble is not worship itself but worship cut off from how people are treated.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "let-justice-roll/note/2",
+     "phrase": "Even though you offer Me burnt offerings and grain offerings",
+     "text": "Every kind of offering is named and refused. No amount of religious activity makes up for injustice.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "let-justice-roll/note/3",
+     "phrase": "Take away from Me the noise of your songs!",
+     "text": "Even the music becomes “noise” to God when it covers over wrongdoing. Amos spoke to people whose worship went on while the poor were trampled (Amos 2:6–7).",
+     "sources": [
+      "Amos 2:6–7"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "let-justice-roll/note/4",
+     "phrase": "But let justice roll on like a river",
+     "text": "Justice is mishpat, the word in Micah 6:8 (week 5). Like a river, justice isn’t meant to trickle now and then; it is meant to keep flowing.",
+     "sources": [
+      "Micah 6:8"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "let-justice-roll/note/5",
+     "phrase": "and righteousness like an ever-flowing stream",
+     "text": "The Hebrew pictures a wadi, a streambed that runs dry in the summer heat. Amos imagines one that never runs dry. Martin Luther King Jr. drew on this verse in his 1963 “I Have a Dream” speech.",
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "let-justice-roll/note/6",
+     "phrase": "I will not accept them",
+     "kind": "care",
+     "text": "Amos speaks to his own people, and his words apply to every community’s worship, including Christian worship today. The point is not that prayer and song don’t matter, but that they belong with justice: “establish justice in the gate” (Amos 5:15).",
+     "sources": [
+      "Amos 5:15"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    }
+   ],
+   "check": [
+    {
+     "id": "let-justice-roll/check/1",
+     "q": "Why does God reject the festivals in this passage?",
+     "options": [
+      "Because worship went on without justice",
+      "Because the songs were too loud",
+      "Because the offerings were too small"
+     ],
+     "answer": 0,
+     "explain": "Worship and justice belong together.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "let-justice-roll/check/2",
+     "q": "What is the “ever-flowing stream” in Hebrew?",
+     "options": [
+      "A streambed that usually runs dry, but here never does",
+      "A great sea",
+      "A temple fountain"
+     ],
+     "answer": 0,
+     "explain": "A wadi fills in the rainy season and dries in summer. This one never runs dry.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    }
+   ],
+   "cloze": [
+    {
+     "id": "let-justice-roll/cloze/1",
+     "text": "I hate, I ___ your feasts!",
+     "answer": "despise",
+     "distractors": [
+      "reject",
+      "refuse"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "let-justice-roll/cloze/2",
+     "text": "I cannot stand the ___ of your solemn assemblies.",
+     "answer": "stench",
+     "distractors": [
+      "sound",
+      "pride"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "let-justice-roll/cloze/3",
+     "text": "Take away from Me the ___ of your songs!",
+     "answer": "noise",
+     "distractors": [
+      "words",
+      "pride"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "let-justice-roll/cloze/4",
+     "text": "But let justice roll on like a ___,",
+     "answer": "river",
+     "distractors": [
+      "flood",
+      "storm"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "let-justice-roll/cloze/5",
+     "text": "and righteousness like an ever-flowing ___.",
+     "answer": "stream",
+     "distractors": [
+      "spring",
+      "fountain"
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    }
+   ],
+   "order": {
+    "id": "let-justice-roll/order/1",
+    "phrases": [
+     "I hate, I despise your feasts!",
+     "I cannot stand the stench of your solemn assemblies",
+     "Even though you offer Me burnt offerings",
+     "I will not accept them",
+     "Take away from Me the noise of your songs!",
+     "I will not listen to the music of your harps",
+     "But let justice roll on like a river",
+     "and righteousness like an ever-flowing stream"
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
+   },
+   "carry": [
+    {
+     "id": "let-justice-roll/carry/1",
+     "line": "let justice roll on like a river",
+     "question": "What is one fair thing I can do today, so justice keeps flowing?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "let-justice-roll/carry/2",
+     "line": "righteousness like an ever-flowing stream",
+     "question": "Where could I be consistent in doing right, not just now and then?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
+    },
+    {
+     "id": "let-justice-roll/carry/3",
+     "line": "Take away from Me the noise of your songs!",
+     "question": "Do my worship and my daily life tell the same story?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
      }
     }
    ]

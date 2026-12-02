@@ -7062,7 +7062,11 @@
      "Be still and know that I am God",
      "I will be exalted among the nations",
      "The LORD of Hosts is with us"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
@@ -8234,7 +8238,7 @@
   {
    "id": "swords-into-plowshares",
    "week": 29,
-   "draft": true,
+   "draft": false,
    "title": "Swords into Plowshares",
    "ref": "Isaiah 2:2–4",
    "leadIn": null,
@@ -8333,25 +8337,41 @@
      "id": "swords-into-plowshares/note/1",
      "phrase": "In the last days the mountain of the house of the LORD",
      "text": "The temple mount in Jerusalem was not an especially high hill. In this vision it becomes “the chief of the mountains,” not by height but because the world comes there to learn.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "swords-into-plowshares/note/2",
      "phrase": "and all nations will stream to it",
      "text": "Water flows downhill; here the nations flow uphill. People are drawn toward God’s teaching, not forced.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "swords-into-plowshares/note/3",
      "phrase": "He will teach us His ways so that we may walk in His paths",
      "text": "The nations come as students. Peace begins with learning a different way to live.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "swords-into-plowshares/note/4",
      "phrase": "Then He will judge between the nations",
      "text": "“Judge” here means to settle disputes, as an arbiter would. When conflicts are resolved fairly, weapons are no longer needed.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "swords-into-plowshares/note/5",
@@ -8359,14 +8379,22 @@
      "text": "Weapons are not just destroyed but remade into farm tools: the metal of war becomes the means of feeding people. The prophet Joel turns the image around in a call to battle, “Beat your plowshares into swords” (Joel 3:10); Isaiah’s vision points the other way.",
      "sources": [
       "Joel 3:10"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "swords-into-plowshares/note/6",
      "phrase": "nor train anymore for war",
      "kind": "care",
      "text": "This is a vision of the future, not yet the world we live in, and Christians disagree about how it should shape life now: some refuse all violence, while others see it as a hope beyond present duties. Either way, it names God’s goal, a world that no longer learns war.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -8379,7 +8407,11 @@
       "Give them to the king"
      ],
      "answer": 0,
-     "explain": "Weapons become farm tools: the metal of war is used to grow food."
+     "explain": "Weapons become farm tools: the metal of war is used to grow food.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "swords-into-plowshares/check/2",
@@ -8390,7 +8422,11 @@
       "Jonah"
      ],
      "answer": 0,
-     "explain": "Micah 4:1–3 repeats this vision almost word for word."
+     "explain": "Micah 4:1–3 repeats this vision almost word for word.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -8401,7 +8437,11 @@
      "distractors": [
       "come",
       "bow"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "swords-into-plowshares/cloze/2",
@@ -8410,7 +8450,11 @@
      "distractors": [
       "laws",
       "words"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "swords-into-plowshares/cloze/3",
@@ -8419,7 +8463,11 @@
      "distractors": [
       "light",
       "truth"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "swords-into-plowshares/cloze/4",
@@ -8428,7 +8476,11 @@
      "distractors": [
       "shovels",
       "anchors"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "swords-into-plowshares/cloze/5",
@@ -8437,7 +8489,11 @@
      "distractors": [
       "battle",
       "harm"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -8451,23 +8507,39 @@
      "They will beat their swords into plowshares",
      "and their spears into pruning hooks",
      "Nation will no longer take up the sword against nation"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "swords-into-plowshares/carry/1",
      "line": "They will beat their swords into plowshares",
-     "question": "What could I turn from a weapon into a tool today, even a word?"
+     "question": "What could I turn from a weapon into a tool today, even a word?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "swords-into-plowshares/carry/2",
      "line": "He will teach us His ways",
-     "question": "What might God be trying to teach me this week?"
+     "question": "What might God be trying to teach me this week?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "swords-into-plowshares/carry/3",
      "line": "nor train anymore for war",
-     "question": "Where could I lower my guard and make peace today?"
+     "question": "Where could I lower my guard and make peace today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
@@ -8555,25 +8627,42 @@
      "text": "Judah’s king has died, but heaven’s throne is not empty. Only the train of God’s robe fills the temple; the BSB footnote gives “the hem of His robe.”",
      "sources": [
       "BSB footnote on Isaiah 6:1"
-     ]
+     ],
+     "review": {
+      "status": "change requested",
+      "reviewed": "2026-12-02",
+      "note": "Marked for change with no wording; held as draft."
+     }
     },
     {
      "id": "call-of-isaiah/note/2",
      "phrase": "Above Him stood seraphim, each having six wings",
      "text": "“Seraphim” is spelled like a Hebrew word for fiery serpents, and many take it to mean “burning ones.” Even these beings cover their faces before God.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "call-of-isaiah/note/3",
      "phrase": "Holy, holy, holy is the LORD of Hosts",
      "text": "Saying a word three times makes it as strong as it can be. These words are still sung in Jewish and Christian worship.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "call-of-isaiah/note/4",
      "phrase": "all the earth is full of His glory",
      "text": "God’s glory isn’t kept inside the temple. It fills the whole earth, ordinary places included.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "call-of-isaiah/note/5",
@@ -8582,7 +8671,11 @@
      "sources": [
       "Isaiah 6:5–7",
       "Genesis 1:26"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "call-of-isaiah/note/6",
@@ -8592,7 +8685,11 @@
      "sources": [
       "Isaiah 6:9",
       "Matthew 13:14–15"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -8605,7 +8702,11 @@
       "He built an altar"
      ],
      "answer": 0,
-     "explain": "Isaiah 6:5–7: he confessed his unclean lips and was made clean."
+     "explain": "Isaiah 6:5–7: he confessed his unclean lips and was made clean.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "call-of-isaiah/check/2",
@@ -8616,7 +8717,11 @@
       "To mark three hours of prayer"
      ],
      "answer": 0,
-     "explain": "Repetition is Hebrew’s way of saying “the most.”"
+     "explain": "Repetition is Hebrew’s way of saying “the most.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -8627,7 +8732,11 @@
      "distractors": [
       "David",
       "Saul"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "call-of-isaiah/cloze/2",
@@ -8636,7 +8745,11 @@
      "distractors": [
       "city",
       "earth"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "call-of-isaiah/cloze/3",
@@ -8645,7 +8758,11 @@
      "distractors": [
       "Israel",
       "glory"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "call-of-isaiah/cloze/4",
@@ -8654,7 +8771,11 @@
      "distractors": [
       "love",
       "light"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "call-of-isaiah/cloze/5",
@@ -8663,7 +8784,11 @@
      "distractors": [
       "Use",
       "Help"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -8677,23 +8802,39 @@
      "all the earth is full of His glory",
      "Whom shall I send?",
      "Here am I. Send me!"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "call-of-isaiah/carry/1",
      "line": "all the earth is full of His glory",
-     "question": "Where might I notice God’s glory in an ordinary place today?"
+     "question": "Where might I notice God’s glory in an ordinary place today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "call-of-isaiah/carry/2",
      "line": "Here am I. Send me!",
-     "question": "Where might I say yes today, even to something small?"
+     "question": "Where might I say yes today, even to something small?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "call-of-isaiah/carry/3",
      "line": "Whom shall I send?",
-     "question": "Is there a need in front of me that I’ve been waiting for someone else to meet?"
+     "question": "Is there a need in front of me that I’ve been waiting for someone else to meet?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
@@ -8783,25 +8924,41 @@
      "text": "Hope arrives as a child, not an army. Just before, the boots and bloodied garments of battle are burned as fuel (Isaiah 9:5).",
      "sources": [
       "Isaiah 9:5"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "unto-us-a-child/note/2",
      "phrase": "and the government will be upon His shoulders",
      "text": "Royal power is pictured as a weight carried on the shoulder. This ruler bears the weight of governing so the people don’t have to.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "unto-us-a-child/note/3",
      "phrase": "Wonderful Counselor, Mighty God",
      "text": "These may be throne names, like titles given to a new king. In Hebrew each is a pair: “a wonder of a counselor” and “God, a mighty one.” Together they say this ruler’s wisdom and strength come from God.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "unto-us-a-child/note/4",
      "phrase": "Everlasting Father, Prince of Peace",
      "text": "“Everlasting Father” pictures a ruler who cares for the people as a father would, without end. “Prince of Peace” uses shalom, the wholeness of the Priestly Blessing (week 4).",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "unto-us-a-child/note/5",
@@ -8809,7 +8966,12 @@
      "text": "This is the same pair Amos asks to “roll on like a river” (Amos 5:24). This kingdom is measured by fairness to the weak, not by conquest.",
      "sources": [
       "Amos 5:24"
-     ]
+     ],
+     "review": {
+      "status": "change requested",
+      "reviewed": "2026-12-02",
+      "note": "Marked for change with no wording; held as draft."
+     }
     },
     {
      "id": "unto-us-a-child/note/6",
@@ -8818,7 +8980,11 @@
      "text": "Christians hear these words as fulfilled in Jesus, as Matthew does with the promise of light just before them (Matthew 4:16). Many scholars think Isaiah first spoke them about a royal child of his own day. Both readings share the hope that God will bring a just and lasting peace.",
      "sources": [
       "Matthew 4:16"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -8831,7 +8997,11 @@
       "The king’s palace"
      ],
      "answer": 0,
-     "explain": "Isaiah 9:5: the gear of war becomes fuel for the fire."
+     "explain": "Isaiah 9:5: the gear of war becomes fuel for the fire.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "unto-us-a-child/check/2",
@@ -8842,7 +9012,11 @@
       "torah"
      ],
      "answer": 0,
-     "explain": "Shalom means wholeness: everything as it should be."
+     "explain": "Shalom means wholeness: everything as it should be.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -8853,7 +9027,11 @@
      "distractors": [
       "king",
       "light"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "unto-us-a-child/cloze/2",
@@ -8862,7 +9040,11 @@
      "distractors": [
       "throne",
       "people"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "unto-us-a-child/cloze/3",
@@ -8871,7 +9053,11 @@
      "distractors": [
       "Savior",
       "Shepherd"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "unto-us-a-child/cloze/4",
@@ -8880,7 +9066,11 @@
      "distractors": [
       "Light",
       "Glory"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "unto-us-a-child/cloze/5",
@@ -8889,7 +9079,11 @@
      "distractors": [
       "mercy",
       "wisdom"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -8903,30 +9097,46 @@
      "Of the increase of His government and peace",
      "there will be no end",
      "The zeal of the LORD of Hosts will accomplish this"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "unto-us-a-child/carry/1",
      "line": "Prince of Peace",
-     "question": "Where is peace most needed in my life or my community today?"
+     "question": "Where is peace most needed in my life or my community today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "unto-us-a-child/carry/2",
      "line": "Wonderful Counselor",
-     "question": "What decision could I bring to God for counsel today?"
+     "question": "What decision could I bring to God for counsel today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "unto-us-a-child/carry/3",
      "line": "there will be no end",
-     "question": "What hope do I need to hold onto for the long haul?"
+     "question": "What hope do I need to hold onto for the long haul?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
   {
    "id": "called-by-name",
    "week": 32,
-   "draft": true,
+   "draft": false,
    "title": "Called by Name",
    "ref": "Isaiah 43:1–3",
    "leadIn": null,
@@ -9025,7 +9235,11 @@
      "text": "“Created” and “formed” are the verbs of Genesis 1 and 2 (Genesis 2:7). The God who made the world speaks to the people as their own maker.",
      "sources": [
       "Genesis 2:7"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "called-by-name/note/2",
@@ -9033,25 +9247,41 @@
      "text": "“Redeem” is the work of the kinsman-redeemer: the relative who buys back family land or frees family from slavery, as Boaz does in Ruth (Ruth 4:14). God acts as Israel’s next of kin.",
      "sources": [
       "Ruth 4:14"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "called-by-name/note/3",
      "phrase": "I have called you by your name; you are Mine!",
      "text": "To be called by name is to be known personally, not counted in a crowd. “You are Mine” is the language of belonging.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "called-by-name/note/4",
      "phrase": "When you pass through the waters, I will be with you",
      "text": "God does not promise there will be no waters or fire, only presence in them. The waters may recall Israel crossing the sea out of Egypt.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "called-by-name/note/5",
      "phrase": "the Holy One of Israel, your Savior",
      "text": "“The Holy One of Israel” appears 26 times in Isaiah, and only 6 times in the rest of the Bible. Here the Holy One is also the Savior who comes close.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "called-by-name/note/6",
@@ -9061,7 +9291,11 @@
      "sources": [
       "Isaiah 43:4",
       "Isaiah 2:2"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -9074,7 +9308,11 @@
       "To build a house"
      ],
      "answer": 0,
-     "explain": "It is the kinsman-redeemer’s word, as with Boaz in the book of Ruth."
+     "explain": "It is the kinsman-redeemer’s word, as with Boaz in the book of Ruth.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "called-by-name/check/2",
@@ -9085,7 +9323,11 @@
       "That they will be short"
      ],
      "answer": 0,
-     "explain": "The promise is presence, not a life without trouble."
+     "explain": "The promise is presence, not a life without trouble.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -9096,7 +9338,11 @@
      "distractors": [
       "called",
       "chosen"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "called-by-name/cloze/2",
@@ -9105,7 +9351,11 @@
      "distractors": [
       "forgiven",
       "chosen"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "called-by-name/cloze/3",
@@ -9114,7 +9364,11 @@
      "distractors": [
       "side",
       "grace"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "called-by-name/cloze/4",
@@ -9123,7 +9377,11 @@
      "distractors": [
       "valley",
       "desert"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "called-by-name/cloze/5",
@@ -9132,7 +9390,11 @@
      "distractors": [
       "storm",
       "night"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -9146,30 +9408,46 @@
      "I will be with you",
      "When you walk through the fire",
      "the Holy One of Israel, your Savior"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "called-by-name/carry/1",
      "line": "I have called you by your name; you are Mine!",
-     "question": "Who could I call by name today and remind they belong?"
+     "question": "Who could I call by name today and remind they belong?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "called-by-name/carry/2",
      "line": "When you pass through the waters, I will be with you",
-     "question": "What deep water am I passing through, and can I trust I’m not alone?"
+     "question": "What deep water am I passing through, and can I trust I’m not alone?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "called-by-name/carry/3",
      "line": "Do not fear",
-     "question": "What fear could I name and hand over today?"
+     "question": "What fear could I name and hand over today?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
   {
    "id": "new-covenant",
    "week": 33,
-   "draft": true,
+   "draft": false,
    "title": "A New Covenant",
    "ref": "Jeremiah 31:31–33",
    "leadIn": null,
@@ -9270,13 +9548,21 @@
      "id": "new-covenant/note/1",
      "phrase": "Behold, the days are coming, declares the LORD",
      "text": "The promise looks ahead from a time of ruin. “Declares the LORD” comes three times in three verses, marking this as God’s own word.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-covenant/note/2",
      "phrase": "with the house of Israel and with the house of Judah",
      "text": "The covenant is promised to the whole people, the divided kingdoms of Israel and Judah together.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-covenant/note/3",
@@ -9284,13 +9570,21 @@
      "text": "God’s faithfulness is pictured as a marriage, and the broken covenant as a broken marriage. The ancient Greek translation reads this line differently, as the BSB footnote notes.",
      "sources": [
       "BSB footnote on Jeremiah 31:32"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-covenant/note/4",
      "phrase": "I will put My law in their minds and inscribe it on their hearts",
      "text": "The law is not thrown out; it is written on the heart. God’s teaching becomes part of who people are.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-covenant/note/5",
@@ -9299,7 +9593,11 @@
      "sources": [
       "Exodus 19:5–6",
       "Jeremiah 31:34"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-covenant/note/6",
@@ -9309,7 +9607,11 @@
      "sources": [
       "Hebrews 8:8, 13",
       "Romans 11:29"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -9322,7 +9624,11 @@
       "On the temple walls"
      ],
      "answer": 0,
-     "explain": "“I will put My law in their minds and inscribe it on their hearts.”"
+     "explain": "“I will put My law in their minds and inscribe it on their hearts.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-covenant/check/2",
@@ -9333,7 +9639,11 @@
       "Only the nations outside Israel"
      ],
      "answer": 0,
-     "explain": "The promise is spoken to the whole people of Israel and Judah."
+     "explain": "The promise is spoken to the whole people of Israel and Judah.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -9344,7 +9654,11 @@
      "distractors": [
       "temple",
       "kingdom"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-covenant/cloze/2",
@@ -9353,7 +9667,11 @@
      "distractors": [
       "arm",
       "word"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-covenant/cloze/3",
@@ -9362,7 +9680,11 @@
      "distractors": [
       "word",
       "spirit"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-covenant/cloze/4",
@@ -9371,7 +9693,11 @@
      "distractors": [
       "hands",
       "doors"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-covenant/cloze/5",
@@ -9380,7 +9706,11 @@
      "distractors": [
       "children",
       "flock"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -9394,30 +9724,46 @@
      "I will put My law in their minds",
      "and inscribe it on their hearts",
      "And I will be their God"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "new-covenant/carry/1",
      "line": "inscribe it on their hearts",
-     "question": "What part of God’s way do I want written on my heart, not just in my head?"
+     "question": "What part of God’s way do I want written on my heart, not just in my head?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-covenant/carry/2",
      "line": "I will be their God, and they will be My people",
-     "question": "Where do I most need to remember I belong to God?"
+     "question": "Where do I most need to remember I belong to God?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "new-covenant/carry/3",
      "line": "a new covenant",
-     "question": "Where could I use a fresh start, and could I ask for one?"
+     "question": "Where could I use a fresh start, and could I ask for one?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
   {
    "id": "loving-devotion",
    "week": 34,
-   "draft": true,
+   "draft": false,
    "title": "The LORD’s Loving Devotion",
    "ref": "Lamentations 3:22–24",
    "leadIn": null,
@@ -9476,25 +9822,41 @@
      "text": "“Loving devotion” is hesed, God’s steadfast love. The BSB’s own footnote explains that its meaning includes love, goodness, kindness, faithfulness, mercy, and loyalty to a covenant.",
      "sources": [
       "BSB footnote on Lamentations 3:22"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "loving-devotion/note/2",
      "phrase": "for His mercies never fail",
      "text": "The Hebrew word for “mercies” is related to the word for womb: a love as close as a mother’s.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "loving-devotion/note/3",
      "phrase": "They are new every morning",
      "text": "“New” here is the same Hebrew word as in Jeremiah’s “new covenant” (week 33). God’s mercy doesn’t run out overnight; each morning brings a fresh supply.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "loving-devotion/note/4",
      "phrase": "great is Your faithfulness!",
      "text": "Here the poet turns from speaking about God to speaking to God. In the middle of grief, the lament becomes a prayer.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "loving-devotion/note/5",
@@ -9502,14 +9864,22 @@
      "text": "A portion was a share of land, a family’s inheritance. The priests had no land; God told Aaron, “I am your portion” (Numbers 18:20). To call the LORD your portion is to say that even if everything else is lost, this remains.",
      "sources": [
       "Numbers 18:20"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "loving-devotion/note/6",
      "phrase": "therefore I will hope in Him",
      "kind": "care",
      "text": "These verses sit in the middle of a book of grief, and the laments go on after them. Hope here does not cancel sorrow or hurry past it; the word for “hope” also means to wait. The poem is alphabetical, and each of these three verses begins with the same Hebrew letter, as if grief were being given order, one letter at a time.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -9522,7 +9892,11 @@
       "Only judgment"
      ],
      "answer": 0,
-     "explain": "The footnote gives the whole range of meaning behind “loving devotion.”"
+     "explain": "The footnote gives the whole range of meaning behind “loving devotion.”",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "loving-devotion/check/2",
@@ -9533,7 +9907,11 @@
       "A part of the temple"
      ],
      "answer": 0,
-     "explain": "The priests had no land; God was their portion (Numbers 18:20)."
+     "explain": "The priests had no land; God was their portion (Numbers 18:20).",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -9544,7 +9922,11 @@
      "distractors": [
       "forgotten",
       "afraid"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "loving-devotion/cloze/2",
@@ -9553,7 +9935,11 @@
      "distractors": [
       "end",
       "change"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "loving-devotion/cloze/3",
@@ -9562,7 +9948,11 @@
      "distractors": [
       "evening",
       "hour"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "loving-devotion/cloze/4",
@@ -9571,7 +9961,11 @@
      "distractors": [
       "goodness",
       "mercy"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "loving-devotion/cloze/5",
@@ -9580,7 +9974,11 @@
      "distractors": [
       "shepherd",
       "strength"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -9594,30 +9992,46 @@
      "The LORD is my portion",
      "says my soul",
      "therefore I will hope in Him"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "loving-devotion/carry/1",
      "line": "They are new every morning",
-     "question": "What new mercy could I notice this morning, or tomorrow morning?"
+     "question": "What new mercy could I notice this morning, or tomorrow morning?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "loving-devotion/carry/2",
      "line": "great is Your faithfulness!",
-     "question": "Where has God been faithful to me, even in a hard season?"
+     "question": "Where has God been faithful to me, even in a hard season?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "loving-devotion/carry/3",
      "line": "The LORD is my portion",
-     "question": "If I lost much, what would remain?"
+     "question": "If I lost much, what would remain?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   },
   {
    "id": "let-justice-roll",
    "week": 35,
-   "draft": true,
+   "draft": false,
    "title": "Let Justice Roll",
    "ref": "Amos 5:21–24",
    "leadIn": null,
@@ -9694,13 +10108,21 @@
      "id": "let-justice-roll/note/1",
      "phrase": "I hate, I despise your feasts!",
      "text": "The words are shocking: God rejects Israel’s own festivals. The trouble is not worship itself but worship cut off from how people are treated.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-justice-roll/note/2",
      "phrase": "Even though you offer Me burnt offerings and grain offerings",
      "text": "Every kind of offering is named and refused. No amount of religious activity makes up for injustice.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-justice-roll/note/3",
@@ -9708,7 +10130,11 @@
      "text": "Even the music becomes “noise” to God when it covers over wrongdoing. Amos spoke to people whose worship went on while the poor were trampled (Amos 2:6–7).",
      "sources": [
       "Amos 2:6–7"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-justice-roll/note/4",
@@ -9716,13 +10142,21 @@
      "text": "Justice is mishpat, the word in Micah 6:8 (week 5). Like a river, justice isn’t meant to trickle now and then; it is meant to keep flowing.",
      "sources": [
       "Micah 6:8"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-justice-roll/note/5",
      "phrase": "and righteousness like an ever-flowing stream",
      "text": "The Hebrew pictures a wadi, a streambed that runs dry in the summer heat. Amos imagines one that never runs dry. Martin Luther King Jr. drew on this verse in his 1963 “I Have a Dream” speech.",
-     "sources": []
+     "sources": [],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-justice-roll/note/6",
@@ -9731,7 +10165,11 @@
      "text": "Amos speaks to his own people, and his words apply to every community’s worship, including Christian worship today. The point is not that prayer and song don’t matter, but that they belong with justice: “establish justice in the gate” (Amos 5:15).",
      "sources": [
       "Amos 5:15"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "check": [
@@ -9744,7 +10182,11 @@
       "Because the offerings were too small"
      ],
      "answer": 0,
-     "explain": "Worship and justice belong together."
+     "explain": "Worship and justice belong together.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-justice-roll/check/2",
@@ -9755,7 +10197,11 @@
       "A temple fountain"
      ],
      "answer": 0,
-     "explain": "A wadi fills in the rainy season and dries in summer. This one never runs dry."
+     "explain": "A wadi fills in the rainy season and dries in summer. This one never runs dry.",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "cloze": [
@@ -9766,7 +10212,11 @@
      "distractors": [
       "reject",
       "refuse"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-justice-roll/cloze/2",
@@ -9775,7 +10225,11 @@
      "distractors": [
       "sound",
       "pride"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-justice-roll/cloze/3",
@@ -9784,7 +10238,11 @@
      "distractors": [
       "words",
       "pride"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-justice-roll/cloze/4",
@@ -9793,7 +10251,11 @@
      "distractors": [
       "flood",
       "storm"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-justice-roll/cloze/5",
@@ -9802,7 +10264,11 @@
      "distractors": [
       "spring",
       "fountain"
-     ]
+     ],
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ],
    "order": {
@@ -9816,23 +10282,39 @@
      "I will not listen to the music of your harps",
      "But let justice roll on like a river",
      "and righteousness like an ever-flowing stream"
-    ]
+    ],
+    "review": {
+     "status": "approved",
+     "reviewed": "2026-12-02"
+    }
    },
    "carry": [
     {
      "id": "let-justice-roll/carry/1",
      "line": "let justice roll on like a river",
-     "question": "What is one fair thing I can do today, so justice keeps flowing?"
+     "question": "What is one fair thing I can do today, so justice keeps flowing?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-justice-roll/carry/2",
      "line": "righteousness like an ever-flowing stream",
-     "question": "Where could I be consistent in doing right, not just now and then?"
+     "question": "Where could I be consistent in doing right, not just now and then?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     },
     {
      "id": "let-justice-roll/carry/3",
      "line": "Take away from Me the noise of your songs!",
-     "question": "Do my worship and my daily life tell the same story?"
+     "question": "Do my worship and my daily life tell the same story?",
+     "review": {
+      "status": "approved",
+      "reviewed": "2026-12-02"
+     }
     }
    ]
   }

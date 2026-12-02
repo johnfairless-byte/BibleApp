@@ -279,6 +279,143 @@
   "status": "approved",
   "reviewed": "2026-12-01"
  },
+ "call-of-isaiah/carry/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "call-of-isaiah/carry/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "call-of-isaiah/carry/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "call-of-isaiah/check/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "call-of-isaiah/check/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "call-of-isaiah/cloze/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "call-of-isaiah/cloze/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "call-of-isaiah/cloze/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "call-of-isaiah/cloze/4": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "call-of-isaiah/cloze/5": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "call-of-isaiah/note/1": {
+  "status": "change requested",
+  "reviewed": "2026-12-02",
+  "note": "Marked for change with no wording; held as draft."
+ },
+ "call-of-isaiah/note/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "call-of-isaiah/note/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "call-of-isaiah/note/4": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "call-of-isaiah/note/5": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "call-of-isaiah/note/6": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "call-of-isaiah/order/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "called-by-name/carry/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "called-by-name/carry/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "called-by-name/carry/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "called-by-name/check/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "called-by-name/check/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "called-by-name/cloze/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "called-by-name/cloze/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "called-by-name/cloze/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "called-by-name/cloze/4": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "called-by-name/cloze/5": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "called-by-name/note/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "called-by-name/note/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "called-by-name/note/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "called-by-name/note/4": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "called-by-name/note/5": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "called-by-name/note/6": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "called-by-name/order/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
  "clean-heart/carry/1": {
   "status": "approved",
   "reviewed": "2026-12-01"
@@ -547,6 +684,10 @@
  "god-is-our-refuge/note/6": {
   "status": "approved",
   "reviewed": "2026-12-01"
+ },
+ "god-is-our-refuge/order/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
  },
  "good-news-to-the-poor/carry/1": {
   "status": "approved",
@@ -820,6 +961,74 @@
   "status": "approved",
   "reviewed": "2026-12-01"
  },
+ "let-justice-roll/carry/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "let-justice-roll/carry/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "let-justice-roll/carry/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "let-justice-roll/check/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "let-justice-roll/check/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "let-justice-roll/cloze/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "let-justice-roll/cloze/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "let-justice-roll/cloze/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "let-justice-roll/cloze/4": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "let-justice-roll/cloze/5": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "let-justice-roll/note/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "let-justice-roll/note/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "let-justice-roll/note/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "let-justice-roll/note/4": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "let-justice-roll/note/5": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "let-justice-roll/note/6": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "let-justice-roll/order/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
  "lords-prayer/carry/1": {
   "status": "approved",
   "reviewed": "2026-12-01"
@@ -961,6 +1170,74 @@
   "status": "approved",
   "reviewed": "2026-12-01"
  },
+ "loving-devotion/carry/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "loving-devotion/carry/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "loving-devotion/carry/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "loving-devotion/check/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "loving-devotion/check/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "loving-devotion/cloze/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "loving-devotion/cloze/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "loving-devotion/cloze/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "loving-devotion/cloze/4": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "loving-devotion/cloze/5": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "loving-devotion/note/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "loving-devotion/note/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "loving-devotion/note/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "loving-devotion/note/4": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "loving-devotion/note/5": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "loving-devotion/note/6": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "loving-devotion/order/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
  "micah-6/carry/1": {
   "status": "approved",
   "reviewed": "2026-12-01"
@@ -1029,6 +1306,74 @@
  "micah-6/order/1": {
   "status": "approved",
   "reviewed": "2026-12-01"
+ },
+ "new-covenant/carry/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "new-covenant/carry/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "new-covenant/carry/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "new-covenant/check/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "new-covenant/check/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "new-covenant/cloze/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "new-covenant/cloze/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "new-covenant/cloze/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "new-covenant/cloze/4": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "new-covenant/cloze/5": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "new-covenant/note/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "new-covenant/note/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "new-covenant/note/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "new-covenant/note/4": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "new-covenant/note/5": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "new-covenant/note/6": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "new-covenant/order/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
  },
  "nothing-can-separate-us/carry/1": {
   "status": "approved",
@@ -1512,6 +1857,74 @@
   "status": "approved",
   "reviewed": "2026-12-01"
  },
+ "swords-into-plowshares/carry/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "swords-into-plowshares/carry/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "swords-into-plowshares/carry/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "swords-into-plowshares/check/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "swords-into-plowshares/check/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "swords-into-plowshares/cloze/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "swords-into-plowshares/cloze/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "swords-into-plowshares/cloze/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "swords-into-plowshares/cloze/4": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "swords-into-plowshares/cloze/5": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "swords-into-plowshares/note/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "swords-into-plowshares/note/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "swords-into-plowshares/note/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "swords-into-plowshares/note/4": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "swords-into-plowshares/note/5": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "swords-into-plowshares/note/6": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "swords-into-plowshares/order/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
  "the-word/carry/1": {
   "status": "approved",
   "reviewed": "2026-12-01"
@@ -1716,6 +2129,75 @@
  "two-paths/order/1": {
   "status": "approved",
   "reviewed": "2026-12-01"
+ },
+ "unto-us-a-child/carry/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "unto-us-a-child/carry/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "unto-us-a-child/carry/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "unto-us-a-child/check/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "unto-us-a-child/check/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "unto-us-a-child/cloze/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "unto-us-a-child/cloze/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "unto-us-a-child/cloze/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "unto-us-a-child/cloze/4": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "unto-us-a-child/cloze/5": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "unto-us-a-child/note/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "unto-us-a-child/note/2": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "unto-us-a-child/note/3": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "unto-us-a-child/note/4": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "unto-us-a-child/note/5": {
+  "status": "change requested",
+  "reviewed": "2026-12-02",
+  "note": "Marked for change with no wording; held as draft."
+ },
+ "unto-us-a-child/note/6": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
+ },
+ "unto-us-a-child/order/1": {
+  "status": "approved",
+  "reviewed": "2026-12-02"
  },
  "wings-like-eagles/carry/1": {
   "status": "approved",

@@ -21,9 +21,11 @@ const LABELS = ['First reading', 'Day 3 review', 'Day 7 review', 'Refresher'];
 const BLANKS_MODE = ['Choose the missing word', 'Choose from five', 'Type the missing word'];
 const FEELINGS = ['Fresh', 'Fine', 'Same as last week'];
 const MIX_AFTER = 6;   // suggest a mixed review after this many passage sessions
-const NUMBER = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve',
-  'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
-const count_words = n => NUMBER[n] || String(n);
+// Spells out counts ("thirty-three passages") up to ninety-nine.
+const ONES = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen',
+  'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
+const TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
+const count_words = n => n < 20 ? ONES[n] : n < 100 ? TENS[Math.floor(n / 10)] + (n % 10 ? '-' + ONES[n % 10] : '') : String(n);
 
 let DATA = null, P = {};
 let store = load();
