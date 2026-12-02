@@ -200,3 +200,23 @@ npm install --no-save qrcode jsqr pngjs
 ```bash
 node share/build.js
 ```
+
+## Group guides
+
+`share/biblelearn-group-guide-<section>.pdf` is a printable guide that helps
+small groups meet around the app: two pages on how to meet (rhythms, a
+seven-step meeting, and notes for whoever is leading), then one page per
+passage with the BSB text, first letters for saying it together, the note
+phrases, the "Reading with care" note, carry lines, discussion questions, and
+a prayer suggestion.
+
+The questions and prayers are in `content/group-guide.json`, one entry per
+section of the year. New guides start with `"draft": true`, which prints a
+draft notice until they are approved. Build with `node share/guide.js` (or
+`node share/guide.js foundations`). The build stops if a passage in the
+section has no questions or isn't live yet, if anything in quotation marks
+doesn't match the passage or its reviewed notes, or if a page overflows.
+
+| Guide | Weeks | Status |
+|---|---|---|
+| Foundations | 1–14 | Draft |

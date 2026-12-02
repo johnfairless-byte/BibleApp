@@ -1,0 +1,125 @@
+{
+ "about": "Group guides: discussion questions and prayer prompts for small groups, one guide per section of the year. Built into printable PDFs by share/guide.js. Anything in quotation marks must match the passage text or its reviewed notes; the build checks this. New guides start with \"draft\": true until the owner approves them.",
+ "guides": [
+  {
+   "id": "foundations",
+   "name": "Foundations",
+   "weeks": [1, 14],
+   "draft": true,
+   "passages": {
+    "lords-prayer": {
+     "talk": [
+      "The prayer is plural from its first word: “Our Father,” “give us,” “forgive us.” What changes when you pray it knowing others are praying it with you?",
+      "Which line is hardest for you to pray honestly right now, and why?",
+      "Churches say “debts,” “trespasses,” or “sins.” What does each word bring out that the others might miss?"
+     ],
+     "pray": "Pray the Lord’s Prayer together slowly, pausing after each line for a moment of silence."
+    },
+    "psalm-23": {
+     "talk": [
+      "The psalm moves from green pastures to a dark valley to a full table. Where are you in that journey right now?",
+      "In the valley, the psalm stops talking about God and starts talking to God: “for You are with me.” Why might that shift matter?",
+      "Who has been a shepherd to you, someone who led you to rest or walked with you through a hard time?"
+     ],
+     "pray": "Read the psalm aloud together. Then name, silently or aloud, one place where you need the Shepherd’s company this week."
+    },
+    "beatitudes": {
+     "talk": [
+      "Which of these blessings is easiest for you to hear, and which is hardest to believe?",
+      "Jesus calls people blessed who mourn, who are meek, and who are persecuted. Who around us fits those descriptions, and how could we treat them as blessed?",
+      "What is the difference between a peacekeeper and a peacemaker in your family, workplace, or neighborhood?"
+     ],
+     "pray": "Pray for people you know in three of the blessings: those who mourn, those who hunger for things to be set right, and those working for peace."
+    },
+    "priestly-blessing": {
+     "talk": [
+      "Have you ever been blessed by name, by a parent, a pastor, or a friend? What was it like?",
+      "The blessing pictures God’s face turned toward you. When have you felt seen in that way, or longed to be?",
+      "The care note calls this blessing a gift that belongs first to Israel. How could we receive it with gratitude to its first owners?"
+     ],
+     "pray": "Turn to the person beside you and speak the blessing over them, using their name if they are comfortable with that."
+    },
+    "micah-6": {
+     "talk": [
+      "The worshipper keeps offering more and more. Where are we tempted to offer God something big instead of something simple and hard?",
+      "Of acting justly, loving mercy, and walking humbly, which comes most naturally to you, and which least?",
+      "What would acting justly look like in our town this month, especially for someone with less power?"
+     ],
+     "pray": "Pray for one situation of injustice you know of, near or far, and for the courage to do one fair thing this week."
+    },
+    "love-is-patient": {
+     "talk": [
+      "Paul wrote this to a church in conflict, not to a couple on their wedding day. How does that change the way you hear it?",
+      "Try putting your own name in place of “love” in verses 4 and 5. Where does it ring true, and where does it sting?",
+      "What is the difference between bearing with someone and putting up with harm?"
+     ],
+     "pray": "Pray for one relationship that needs patience or kindness this week, and for wisdom where love means setting a limit."
+    },
+    "the-word": {
+     "talk": [
+      "John begins “In the beginning,” just as Genesis does. Why might he start the story of Jesus at the creation of the world?",
+      "The verb can mean the darkness has not overcome the light, or has not understood it. Which do you most need to hear this week?",
+      "The Word “made His dwelling among us.” Where do you most need God close to ordinary life right now?"
+     ],
+     "pray": "If you can, light a candle and sit for a minute in silence. Then pray for the places of darkness you know."
+    },
+    "psalm-121": {
+     "talk": [
+      "The psalm begins with a question. What are the “hills” in your life right now: the things you face, or the places you look for help?",
+      "The psalm promises God’s keeping, not an easy road. How do you hold that together with the hard things that have happened to you or to people you love?",
+      "This may have been a song for pilgrims. What journeys are people in this group setting out on, or coming home from?"
+     ],
+     "pray": "Pray the psalm over one another as a blessing for the week’s comings and goings."
+    },
+    "ruth-1": {
+     "talk": [
+      "Ruth chooses loyalty when Naomi has nothing to offer her. Who has stayed with you like that, and who might need that from you?",
+      "Ruth is a foreigner choosing a new people. Who are the newcomers around us, and how could we welcome them?",
+      "These words are often read at weddings, but they were first spoken between two widows. How does knowing that change them for you?"
+     ],
+     "pray": "Pray for people who are far from home, newly widowed, or alone, and for those who have stayed faithfully beside them."
+    },
+    "a-time-for-everything": {
+     "talk": [
+      "Which pair best describes the season you are in right now?",
+      "The poem says there is “a time to weep and a time to laugh.” Has anyone ever rushed you out of a season, or have you rushed someone else?",
+      "How can we tell when it is “a time to be silent” and when it is “a time to speak”?"
+     ],
+     "pray": "Go around the group and name your season in a word or two. Then pray for one another by name."
+    },
+    "wings-like-eagles": {
+     "talk": [
+      "Just before these verses, Israel complains that its way is hidden from God. When have you felt that way?",
+      "The promise moves from soaring to running to walking. Which of the three describes your faith these days?",
+      "In practice, how is waiting on God different from worrying?"
+     ],
+     "pray": "Pray for people in the group, or people you know, who are tired, ill, or worn out, and for strength enough for the next step."
+    },
+    "good-news-to-the-poor": {
+     "talk": [
+      "Jesus chose a reading about the poor, the captives, the blind, and the oppressed to describe His work. If He read it in our town today, whom would it describe?",
+      "Jesus says, “Today this Scripture is fulfilled in your hearing.” What good news could happen today, among the people in this room?",
+      "The scene begins with a weekly habit: the synagogue on the Sabbath. What habits keep you near God and God’s people?"
+     ],
+     "pray": "Pray for people in our community who are poor, imprisoned, sick, or oppressed, and ask how this group might bring them good news."
+    },
+    "nothing-can-separate-us": {
+     "talk": [
+      "Paul names death and life, the present and the future, and more. Which item on his list do you most need to hear about?",
+      "Paul had just named trouble, famine, and danger. How can a promise like this sit alongside real suffering without making light of it?",
+      "Who needs to hear from you this week that they are loved?"
+     ],
+     "pray": "Read the two verses aloud together. Then pray in silence for someone who feels cut off from love."
+    },
+    "fruit-of-the-spirit": {
+     "talk": [
+      "Fruit grows; it isn’t manufactured. Which of the nine qualities do you see growing in someone else in this group?",
+      "Which quality do you find hardest to show when you are tired or stressed?",
+      "How can we talk about this list without turning it into a checklist for judging ourselves or one another?"
+     ],
+     "pray": "Pray for one another by name, asking for the quality each person most needs in this season."
+    }
+   }
+  }
+ ]
+}

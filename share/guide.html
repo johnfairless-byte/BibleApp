@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BibleLearn: group guide</title>
+<!-- Source for the group guides (biblelearn-group-guide-<section>.pdf), one US Letter page per passage
+     after two pages of introduction. Filled in by share/guide.js from app/passages.json and
+     content/group-guide.json. Rebuild with: node share/guide.js -->
+<style>
+@font-face{font-family:"EB Garamond";src:url(../app/fonts/eb-garamond-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:"EB Garamond";src:url(../app/fonts/eb-garamond-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:"EB Garamond";src:url(../app/fonts/eb-garamond-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic}
+@font-face{font-family:Figtree;src:url(../app/fonts/figtree-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Figtree;src:url(../app/fonts/figtree-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Figtree;src:url(../app/fonts/figtree-latin-700-normal.woff2) format("woff2");font-weight:700}
+@page{size:Letter;margin:0}
+:root{--ink:#141a33;--mute:#4f5675;--lap:#2445c9;--lapsoft:#e9edfc;--gold:#a87b12;--goldsoft:#fbf3df;--line:#d7dcec}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff;color:var(--ink);font:10pt/1.42 Figtree,system-ui,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:8.5in;height:11in;padding:.55in .6in .42in;display:flex;flex-direction:column;overflow:hidden;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto;break-after:auto}
+p{margin:0}
+.draft{background:var(--goldsoft);border:1pt solid #e7cf8f;border-radius:8pt;padding:7pt 10pt;font-size:9pt;margin:10pt 0 0}
+.draft b{color:var(--gold)}
+.tagd{display:inline-block;font:600 6.8pt Figtree;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);border:.75pt solid #e0c47a;border-radius:3pt;padding:0 3pt;margin-left:5pt;vertical-align:1pt}
+footer{margin-top:auto;padding-top:7pt;border-top:.75pt solid var(--line);font-size:8pt;color:var(--mute);display:flex;justify-content:space-between}
+
+/* Introduction */
+.brand{display:flex;align-items:center;gap:12pt;padding-bottom:12pt;border-bottom:2pt solid var(--lap)}
+.brand img{width:.55in;height:.55in;border-radius:8pt}
+.brand h1{font:600 28pt/1 "EB Garamond",serif;letter-spacing:-.02em;margin:0}
+.brand .tag{font:italic 400 13.5pt/1.2 "EB Garamond",serif;color:var(--mute);margin:3pt 0 0}
+.title{margin:16pt 0 0}
+.title h2{font:600 30pt/1 "EB Garamond",serif;margin:0;letter-spacing:-.01em}
+.title p{font:italic 400 14pt/1.3 "EB Garamond",serif;color:var(--mute);margin:4pt 0 0}
+h3{font:600 10.5pt Figtree;color:var(--lap);margin:14pt 0 4pt;letter-spacing:.01em}
+.lede{font:500 13pt/1.42 "EB Garamond",serif}
+.intro p+p{margin-top:5pt}
+table{border-collapse:collapse;width:100%}
+.tbl td,.tbl th{text-align:left;vertical-align:top;padding:4pt 8pt 4pt 0;border-bottom:.75pt solid var(--line)}
+.tbl th{font:600 8.5pt Figtree;color:var(--mute);border-bottom:1pt solid var(--line)}
+.tbl td:first-child{font-weight:600;white-space:nowrap}
+.tbl .min{color:var(--mute);white-space:nowrap}
+ul.lead{margin:0;padding-left:13pt}
+ul.lead li{margin-bottom:4pt}
+.contents td{padding:3pt 8pt 3pt 0;border-bottom:.75pt solid var(--line)}
+.contents td:first-child{color:var(--gold);font-weight:600;width:.45in}
+.contents .t{font:500 12pt/1.2 "EB Garamond",serif}
+.contents .r{color:var(--mute)}
+.contents .pg{text-align:right;color:var(--mute);padding-right:0}
+
+/* Passage pages */
+.ph{display:flex;align-items:flex-end;justify-content:space-between;gap:12pt;padding-bottom:8pt;border-bottom:1.5pt solid var(--lap)}
+.ph .wk{font:600 8.5pt Figtree;color:var(--gold);letter-spacing:.08em;text-transform:uppercase}
+.ph h2{font:600 22pt/1.05 "EB Garamond",serif;margin:2pt 0 0}
+.ph .ref{font:italic 400 13pt "EB Garamond",serif;color:var(--mute);white-space:nowrap}
+.cols{display:grid;grid-template-columns:3.25in 1fr;gap:.3in;margin-top:12pt;flex:1;min-height:0}
+.text{font:500 11.2pt/1.45 "EB Garamond",serif}
+.text p{margin:0 0 4pt}
+.text .po{margin:0;padding-left:12pt;text-indent:-12pt}
+.text .po+p:not(.po){margin-top:4pt}
+.text .po.i2{padding-left:24pt}
+.text sup{font:600 6.5pt Figtree;color:var(--gold);margin-right:2pt;vertical-align:3pt}
+.text .lead{font-style:italic;font-weight:400;color:var(--mute)}
+.text .sup2{font:italic 400 10pt "EB Garamond",serif;color:var(--mute)}
+.letters{margin-top:10pt;padding-top:8pt;border-top:.75pt solid var(--line)}
+.letters .ltxt{font:500 10pt/1.5 "EB Garamond",serif;color:var(--ink);letter-spacing:.04em;word-spacing:.08em}
+.letters .ltxt sup{font:600 6pt Figtree;color:var(--gold);margin-right:2pt;letter-spacing:0}
+.letters .ltxt i{font-style:normal;color:var(--gold);padding:0 1pt}
+h4{font:600 9pt Figtree;color:var(--lap);margin:0 0 3pt;letter-spacing:.02em;text-transform:uppercase}
+.side section+section{margin-top:9pt}
+.side .hint{color:var(--mute);font-size:9pt;margin-bottom:3pt}
+.phr{margin:0;padding:0;list-style:none;font:italic 400 10.5pt/1.3 "EB Garamond",serif}
+.phr li{padding-left:9pt;text-indent:-9pt}
+.phr li::before{content:"·";color:var(--gold);font-style:normal;font-weight:600;margin-right:4pt}
+.care{background:var(--lapsoft);border-radius:7pt;padding:7pt 9pt;font-size:9.3pt}
+ol.talk{margin:0;padding-left:14pt}
+ol.talk li{margin-bottom:3pt}
+.carry{margin:0;padding:0;list-style:none}
+.carry li{margin-bottom:3pt}
+.carry b{font:600 10.5pt/1.25 "EB Garamond",serif}
+.carry span{color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="page intro">
+  <div class="brand">
+    <img src="../app/icons/icon-192.png" alt="">
+    <div><h1>BibleLearn</h1><p class="tag">A guide for groups</p></div>
+  </div>
+  <div class="title"><h2><!--NAME--></h2><p><!--SPAN--></p></div>
+  <!--DRAFT-->
+  <h3>Why meet</h3>
+  <p class="lede">BibleLearn is made for the gaps in a day, so most of it happens alone. Scripture was never meant to stay there. This guide helps a few people who use the app meet to say the words together, hear how they landed in someone else’s week, and pray.</p>
+  <h3>How it works</h3>
+  <p>Each person does the week’s session in the app on their own: the first reading, then the reviews on day 3 and day 7. Then the group meets. No one needs to have finished every session, and no one needs the app to take part: each page of this guide prints the passage in full.</p>
+  <h3>Choose a rhythm</h3>
+  <table class="tbl">
+    <tr><th>Rhythm</th><th>Each meeting covers</th><th>This section takes</th></tr>
+    <!--PLAN-->
+  </table>
+  <h3>A meeting in seven steps, about 30 to 45 minutes</h3>
+  <table class="tbl">
+    <tr><td>Gather</td><td>A minute of quiet to arrive, as in the app’s first step.</td><td class="min">2 min</td></tr>
+    <tr><td>Say it together</td><td>Read the passage aloud together, then try it from the first letters. Anyone can read from the page.</td><td class="min">5 min</td></tr>
+    <tr><td>What stuck</td><td>Which note surprised you, helped you, or bothered you? The note phrases are listed on each page.</td><td class="min">5–10 min</td></tr>
+    <tr><td>Reading with care</td><td>Read the care note aloud and talk about it. This is often the richest conversation.</td><td class="min">5–10 min</td></tr>
+    <tr><td>Talk about it</td><td>Choose one or two of the questions. There is no need to use them all.</td><td class="min">10 min</td></tr>
+    <tr><td>Carry stories</td><td>Where did your carry line show up this week, or where did it not?</td><td class="min">5–10 min</td></tr>
+    <tr><td>Pray</td><td>Use the prayer suggestion, or pray in your own way.</td><td class="min">5 min</td></tr>
+  </table>
+  <footer><span>BibleLearn.pro · <!--NAME--> group guide</span><span>1</span></footer>
+</div>
+
+<div class="page intro">
+  <h3 style="margin-top:0">For whoever is leading</h3>
+  <ul class="lead">
+    <li><b>Take turns.</b> The leader doesn’t need to be an expert or the pastor. The notes do the teaching; the leader keeps time and makes room for everyone.</li>
+    <li><b>An invitation, not a test.</b> Saying the passage together is for encouragement. Read from the page, use the first letters, or simply listen.</li>
+    <li><b>“Pass” is always a fine answer.</b> No one has to speak, read, or pray aloud.</li>
+    <li><b>Differences are welcome.</b> Christians read these passages in different ways, and the notes describe the differences without taking sides. The goal is understanding, not winning.</li>
+    <li><b>What is shared here stays here.</b></li>
+    <li><b>When something serious comes up,</b> such as harm, abuse, or thoughts of self-harm, follow up privately and help the person reach a pastor, a counselor, or other help. In the US, anyone can call or text 988, the Suicide and Crisis Lifeline.</li>
+    <li><b>End on time,</b> so people want to come back.</li>
+  </ul>
+  <h3>When you meet less often</h3>
+  <p>When a meeting covers two or more passages, say together the one the group chooses, read the care notes and talk about one or two of them, and invite carry stories from any of the weeks. If you meet monthly, the app’s mixed review is a good warm-up the day before.</p>
+  <h3>Even smaller: two people</h3>
+  <p>A pair can do this without a meeting at all. Once a week, text each other your carry line and one sentence about where it showed up.</p>
+  <h3>The passages</h3>
+  <table class="contents"><!--CONTENTS--></table>
+  <footer><span>BibleLearn.pro · <!--NAME--> group guide</span><span>2</span></footer>
+</div>
+<!--PAGES-->
+</body>
+</html>
