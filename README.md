@@ -226,3 +226,7 @@ doesn't match the passage or its reviewed notes, or if a page overflows.
 | Guide | Weeks | Status |
 |---|---|---|
 | Foundations | 1–14 | Approved (open to pastor cohort feedback) |
+
+Open task: guides for the other five sections (weeks 15–52) wait until the
+pastor advisory cohort has reviewed the Foundations guide, so their feedback
+shapes the rest.
