@@ -56,7 +56,14 @@ def phrases(p):
                 else: parts.append(cur)
             for part in parts:
                 out += split_long(part)
-    return out
+    # A phrase of one or two words ("forever.") is said with the line before it, if that stays short.
+    merged = []
+    for x in out:
+        if merged and len(x.split()) <= 2 and len(merged[-1].split()) + len(x.split()) <= 14:
+            merged[-1] += " " + x
+        else:
+            merged.append(x)
+    return merged
 
 def say_ref(ref):
     """'Matthew 6:9–13' -> 'Matthew, chapter 6, verses 9 through 13'."""

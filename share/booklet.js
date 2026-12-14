@@ -31,6 +31,9 @@ const LETTERS = 'abcde';
 const checkOrder = c => order(c.id, c.options.length);
 const bank = p => [...new Set(p.cloze.flatMap(c => [c.answer, ...c.distractors]))].sort((a, b) => a.localeCompare(b, 'en', {sensitivity: 'base'}));
 
+// Ends a phrase as a sentence, US style: nothing added after . ? or !, and a period goes inside a
+// closing quotation mark ("with me." not "with me".).
+const sentence = s => /[.?!…]["”’]?$/.test(s) ? s : /["”’]$/.test(s) ? s.slice(0, -1) + '.' + s.slice(-1) : s + '.';
 const foot = (n, label) => `<footer><span>${n}</span><span>${label}</span></footer>`;
 const pageClass = n => `page${n % 2 ? '' : ' even'}`;
 
@@ -56,8 +59,8 @@ function weekPages(p, sec, n) {
 </div>`,
     `<div class="${pageClass(n + 1)}">
   <div class="rh"><span class="t">Understand</span><span class="ref2">${esc(p.ref)}</span></div>
-  <div class="notes">${p.notes.filter(x => x !== care).map(x => `<p class="note"><i>${esc(x.phrase)}.</i> ${esc(x.text)}</p>`).join('')}
-    <div class="care"><h4>Reading with care</h4><p><i>${esc(care.phrase)}.</i> ${esc(care.text)}</p></div></div>
+  <div class="notes">${p.notes.filter(x => x !== care).map(x => `<p class="note"><i>${esc(sentence(x.phrase))}</i> ${esc(x.text)}</p>`).join('')}
+    <div class="care"><h4>Reading with care</h4><p><i>${esc(sentence(care.phrase))}</i> ${esc(care.text)}</p></div></div>
   ${foot(n + 1, label)}
 </div>`,
     `<div class="${pageClass(n + 2)}">
@@ -70,7 +73,7 @@ function weekPages(p, sec, n) {
     <p class="bank">${bank(p).map(esc).join(' · ')}</p>
     <ol class="blanks">${blanks}</ol>
   </section>
-  ${foot(n + 2, 'Answers on page <!--ANS-->')}
+  ${foot(n + 2, `Answers on page <!--ANS-${p.week}-->`)}
 </div>`,
     `<div class="${pageClass(n + 3)}">
   ${head}
@@ -86,20 +89,24 @@ function weekPages(p, sec, n) {
 </div>`];
 }
 
-function answers(ps, n) {
+// Answers, a few weeks to a page; the credits close the last answers page.
+const ANSWER_WEEKS_PER_PAGE = 5;
+function answers(ps, n, first, last) {
   return `<div class="${pageClass(n)} ans">
-  <h2>Answers</h2>
+  ${first ? '<h2>Answers</h2>' : '<h2>Answers, continued</h2>'}
   ${ps.map(p => `<h3>Week ${p.week} · ${esc(p.title)}</h3>
-    ${p.check.map((c, i) => { const j = checkOrder(c).indexOf(c.answer); return `<p><b>Day 1, question ${i + 1}:</b> ${LETTERS[j]}) ${esc(c.options[c.answer])}. <span class="ex">${esc(c.explain)}</span></p>`; }).join('')}
+    ${p.check.map((c, i) => { const j = checkOrder(c).indexOf(c.answer); return `<p><b>Day 1, question ${i + 1}:</b> ${LETTERS[j]}) ${esc(sentence(c.options[c.answer]))} <span class="ex">${esc(c.explain)}</span></p>`; }).join('')}
     <p><b>Day 3:</b> ${p.cloze.map((c, i) => `${i + 1}. ${esc(c.answer)}`).join(' · ')}</p>`).join('')}
-  <div class="credits">
+  ${last ? `<div class="credits">
     <p>Scripture quotations are from the Berean Standard Bible (BSB), dedicated to the public domain.</p>
     <p>Notes on Greek and Hebrew words draw on STEPBible.org data (Tyndale House, Cambridge), CC BY 4.0.</p>
     <p>BibleLearn.pro · free, with no account, no ads, and no tracking.</p>
-  </div>
+  </div>` : ''}
   ${foot(n, 'BibleLearn · Answers')}
 </div>`;
 }
+// Ruled pages for notes fill out the booklet to a multiple of four pages, so it folds.
+const notesPage = n => `<div class="${pageClass(n)} lined"><h2>Notes</h2><div class="rules">${'<i></i>'.repeat(22)}</div>${foot(n, 'BibleLearn · Notes')}</div>`;
 
 function intro(ps, sec, all, sample) {
   const days = [
@@ -186,9 +193,12 @@ async function render(browser, html, name) {
   const ps = weeks ? all.filter(p => weeks.includes(p.week)) : all;
   const pages = intro(ps, sec, all, !!weeks);
   ps.forEach(p => pages.push(...weekPages(p, sec, pages.length + 1)));
-  const ansAt = pages.length + 1;
-  pages.push(answers(ps, ansAt));
-  const html = template.replace('<!--PAGES-->', pages.join('\n').replaceAll('<!--ANS-->', String(ansAt)));
+  const chunks = [];
+  for (let i = 0; i < ps.length; i += ANSWER_WEEKS_PER_PAGE) chunks.push(ps.slice(i, i + ANSWER_WEEKS_PER_PAGE));
+  const ansPage = {};
+  chunks.forEach((c, i) => { const n = pages.length + 1; c.forEach(p => { ansPage[p.week] = n; }); pages.push(answers(c, n, i === 0, i === chunks.length - 1)); });
+  while (pages.length % 4) pages.push(notesPage(pages.length + 1));
+  const html = template.replace('<!--PAGES-->', pages.join('\n').replace(/<!--ANS-(\d+)-->/g, (_, w) => String(ansPage[w])));
   const out = path.join(DIR, `biblelearn-booklet-${secId}${weeks ? '-sample' : ''}.pdf`);
   const {page, done} = await render(browser, html, 'booklet');
   await page.pdf({path: out, printBackground: true, preferCSSPageSize: true, width: '5.5in', height: '8.5in'});

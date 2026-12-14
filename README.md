@@ -251,7 +251,7 @@ shared with the group guides.
 
 | Booklet | Weeks | Status |
 |---|---|---|
-| Foundations | 1–14 | Sample (weeks 1 and 2) for review |
+| Foundations | 1–14 | Complete: 64 pages, with three answers pages and two notes pages; audio QR codes to come |
 
 ## Audio scripts
 
@@ -262,4 +262,7 @@ whole passage once more. The words come from `app/passages.json`, so the
 script matches the BSB text exactly; verse numbers and quotation marks are
 left out because they aren't spoken. Run
 `python3 tools/audio_script.py lords-prayer` (or `--all`).
+
+Scripts are written for Foundations, weeks 1–14. Each phrase in Track 2 is
+three to fourteen words; one- and two-word lines are said with the line before.
 
