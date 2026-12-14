@@ -252,3 +252,14 @@ shared with the group guides.
 | Booklet | Weeks | Status |
 |---|---|---|
 | Foundations | 1–14 | Sample (weeks 1 and 2) for review |
+
+## Audio scripts
+
+`tools/audio_script.py` writes a recording script for a passage's weekly audio
+to `share/audio-scripts/`: Track 1 reads the passage slowly; Track 2 leads the
+listener phrase by phrase, with timed silences to repeat each phrase, then the
+whole passage once more. The words come from `app/passages.json`, so the
+script matches the BSB text exactly; verse numbers and quotation marks are
+left out because they aren't spoken. Run
+`python3 tools/audio_script.py lords-prayer` (or `--all`).
+
