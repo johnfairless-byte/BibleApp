@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BibleLearn: study booklet</title>
+<!-- Source for the study booklets (biblelearn-booklet-<section>.pdf): half-letter pages (5.5 x 8.5 in),
+     four pages (two spreads) per week. Filled in by share/booklet.js from app/passages.json. -->
+<style>
+@font-face{font-family:"EB Garamond";src:url(../app/fonts/eb-garamond-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:"EB Garamond";src:url(../app/fonts/eb-garamond-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:"EB Garamond";src:url(../app/fonts/eb-garamond-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic}
+@font-face{font-family:Figtree;src:url(../app/fonts/figtree-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Figtree;src:url(../app/fonts/figtree-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Figtree;src:url(../app/fonts/figtree-latin-700-normal.woff2) format("woff2");font-weight:700}
+@page{size:5.5in 8.5in;margin:0}
+:root{--ink:#141a33;--mute:#4f5675;--lap:#2445c9;--lapsoft:#e9edfc;--gold:#a87b12;--goldsoft:#fbf3df;--line:#d7dcec}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff;color:var(--ink);font:8.8pt/1.4 Figtree,system-ui,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+p{margin:0}
+/* Pages: odd pages sit on the right of a spread, so their inner (binding) margin is on the left. */
+.page{width:5.5in;height:8.5in;padding:.48in .42in .36in .55in;display:flex;flex-direction:column;overflow:hidden;page-break-after:always;break-after:page}
+.page.even{padding:.48in .55in .36in .42in}
+.page:last-child{page-break-after:auto;break-after:auto}
+footer{margin-top:auto;padding-top:5pt;border-top:.6pt solid var(--line);font-size:7pt;color:var(--mute);display:flex;justify-content:space-between}
+.even footer{flex-direction:row-reverse}
+
+/* Cover */
+.cover{padding:.7in .6in .5in;justify-content:flex-start}
+.cover .brand{display:flex;align-items:center;gap:9pt}
+.cover .brand img{width:.42in;height:.42in;border-radius:7pt}
+.cover .brand b{font:600 17pt "EB Garamond",serif}
+.cover h1{font:600 40pt/1 "EB Garamond",serif;margin:1.3in 0 0;letter-spacing:-.01em}
+.cover .sub{font:italic 400 15pt/1.3 "EB Garamond",serif;color:var(--mute);margin-top:8pt}
+.cover .rule{border-top:1.5pt solid var(--lap);width:1.2in;margin:22pt 0}
+.cover .tag{font:500 12.5pt/1.4 "EB Garamond",serif;max-width:3.6in}
+.cover .sample{margin-top:18pt;background:var(--goldsoft);border:1pt solid #e7cf8f;border-radius:7pt;padding:6pt 9pt;font-size:8.3pt}
+.cover .sample b{color:var(--gold)}
+.cover .foot{border-top:none;font-size:8pt}
+
+/* Introduction */
+h2{font:600 17pt/1.1 "EB Garamond",serif;margin:0 0 8pt}
+h3{font:600 8.6pt Figtree;color:var(--lap);margin:11pt 0 3pt;letter-spacing:.02em}
+.intro .lede{font:500 11pt/1.42 "EB Garamond",serif}
+.days{margin:6pt 0 0;padding:0;list-style:none;border-top:.6pt solid var(--line)}
+.days li{display:grid;grid-template-columns:.95in 1fr;gap:6pt;padding:5pt 0;border-bottom:.6pt solid var(--line)}
+.days b{font-weight:600}
+.days small{display:block;color:var(--mute);font-size:7.6pt}
+.contents{width:100%;border-collapse:collapse;margin-top:3pt}
+.contents td{padding:2.2pt 6pt 2.2pt 0;border-bottom:.6pt solid var(--line);vertical-align:baseline}
+.contents td:first-child{color:var(--gold);font-weight:600;width:.3in}
+.contents .t{font:500 10.5pt/1.2 "EB Garamond",serif}
+.contents .r{color:var(--mute);font-size:7.8pt;text-align:right;white-space:nowrap}
+
+/* Week, left page: the passage and the notes */
+.wh{display:flex;justify-content:space-between;align-items:flex-end;gap:8pt;padding-bottom:5pt;border-bottom:1.2pt solid var(--lap)}
+.wh .wk{font:600 7pt Figtree;color:var(--gold);letter-spacing:.08em;text-transform:uppercase}
+.wh h2{font-size:16pt;margin:1pt 0 0}
+.wh .ref{font:italic 400 10.5pt "EB Garamond",serif;color:var(--mute);white-space:nowrap}
+.settle{font:italic 400 10.5pt/1.4 "EB Garamond",serif;color:var(--mute);margin:9pt 0 9pt}
+.text{font:500 12.2pt/1.42 "EB Garamond",serif}
+.text p{margin:0 0 5pt}
+.text .po{margin:0;padding-left:13pt;text-indent:-13pt}
+.text .po.i2{padding-left:26pt}
+.text .po+p:not(.po){margin-top:5pt}
+.text sup{font:600 6.4pt Figtree;color:var(--gold);margin-right:2pt;vertical-align:3pt}
+.text .lead{font-style:italic;font-weight:400;color:var(--mute)}
+.text .sup2{font:italic 400 9.4pt "EB Garamond",serif;color:var(--mute)}
+h4{font:600 7.2pt Figtree;color:var(--lap);margin:0 0 2pt;letter-spacing:.07em;text-transform:uppercase}
+.notes{margin-top:8pt}
+.ref2{font:italic 400 10pt "EB Garamond",serif;color:var(--mute)}
+.note{margin:0 0 6pt;font-size:9pt;line-height:1.42}
+.note i,.care i{font:italic 400 10.4pt "EB Garamond",serif;color:var(--ink)}
+.care{background:var(--lapsoft);border-radius:6pt;padding:6pt 8pt;margin-top:8pt;font-size:9pt;line-height:1.42}
+.care h4{margin-bottom:1pt}
+
+/* Week, right page: three days of practice */
+.rh{display:flex;justify-content:space-between;align-items:center;padding-bottom:5pt;border-bottom:1.2pt solid var(--lap)}
+.rh .t{font:600 12pt "EB Garamond",serif}
+.ticks{display:flex;gap:8pt;font-size:7.4pt;color:var(--mute)}
+.ticks span::before{content:"";display:inline-block;width:7pt;height:7pt;border:.8pt solid var(--mute);border-radius:1.5pt;margin-right:3pt;vertical-align:-1pt}
+.day{margin-top:12pt}
+.day .how{color:var(--mute);font-size:8.6pt;margin-bottom:5pt}
+.q{margin:0 0 7pt;font-size:9.2pt}
+.q b{font-weight:600}
+.opts{display:grid;gap:2pt;margin:3pt 0 0 10pt;font-size:9pt}
+.opts span::before{content:"";display:inline-block;width:6.5pt;height:6.5pt;border:.8pt solid var(--mute);border-radius:50%;margin-right:3pt;vertical-align:-1pt}
+.listen{display:flex;gap:9pt;align-items:center;margin-top:auto;padding-top:10pt}
+.listen+footer{margin-top:8pt}
+.qrph{width:.55in;height:.55in;border:1pt dashed #b9c0d6;border-radius:5pt;display:grid;place-items:center;font-size:6.3pt;color:var(--mute);text-align:center;line-height:1.15;flex:none}
+.listen p{font-size:8.6pt;color:var(--mute)}
+.bank{font:italic 400 11pt/1.4 "EB Garamond",serif;color:var(--mute);margin-bottom:5pt;word-spacing:3pt}
+ol.blanks{margin:0;padding-left:15pt;font:500 11.6pt/1.9 "EB Garamond",serif}
+.gap{display:inline-block;min-width:1in;border-bottom:.7pt solid var(--ink);margin:0 2pt}
+.ltxt{font:500 11.4pt/1.6 "EB Garamond",serif;letter-spacing:.05em;word-spacing:.1em}
+.ltxt sup{font:600 6.2pt Figtree;color:var(--gold);margin-right:2pt;letter-spacing:0}
+.ltxt i{font-style:normal;color:var(--gold);padding:0 1pt}
+.carry{margin:0;padding:0;list-style:none}
+.carry li{margin-bottom:5pt;font-size:9pt;line-height:1.35}
+.carry b{font:600 11pt/1.25 "EB Garamond",serif}
+.carry span{color:var(--mute)}
+.write{margin-top:8pt;font-size:8.6pt;color:var(--mute)}
+.write i{display:block;border-bottom:.6pt solid #b9c0d6;height:20pt}
+
+/* Answers */
+.ans h3{margin-top:10pt}
+.ans p{margin:0 0 2.5pt;font-size:8.2pt}
+.ans .ex{color:var(--mute)}
+.credits{margin-top:12pt;padding-top:6pt;border-top:.6pt solid var(--line);font-size:7.6pt;color:var(--mute)}
+.credits p+p{margin-top:2pt}
+</style>
+</head>
+<body>
+<!--PAGES-->
+</body>
+</html>

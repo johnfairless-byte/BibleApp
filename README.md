@@ -230,3 +230,25 @@ doesn't match the passage or its reviewed notes, or if a page overflows.
 Open task: guides for the other five sections (weeks 15–52) wait until the
 pastor advisory cohort has reviewed the Foundations guide, so their feedback
 shapes the rest.
+
+## Study booklets
+
+`share/biblelearn-booklet-<section>.pdf` is a printed study booklet for one
+section of the year, on half-letter pages (5.5 x 8.5 in) that fold into a
+stapled booklet. Each week takes four pages, two spreads: the passage facing
+its six notes, then day 1 (two questions) and day 3 (fill in the blanks from a
+word bank) facing day 7 (say it from the first letters) and the carry lines.
+Answers are at the back. Every exercise comes from the passage's reviewed
+items; answer choices are shuffled once, by a fixed seed, so the right answer
+isn't always first. A dashed box marks where each week's audio QR code will go.
+
+Build with `node share/booklet.js foundations` (the whole section) or
+`node share/booklet.js foundations --weeks 1,2` (a sample). The build stops if
+a page overflows or the page count isn't a multiple of four.
+`FIT=all node share/booklet.js` checks that every live passage's four pages
+fit. `share/print-common.js` holds the passage layout and first-letters rule
+shared with the group guides.
+
+| Booklet | Weeks | Status |
+|---|---|---|
+| Foundations | 1–14 | Sample (weeks 1 and 2) for review |
